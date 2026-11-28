@@ -77,7 +77,7 @@ bool header(const char* label, bool* closeable = nullptr);
 void begin_disabled(bool enabled);
 void end_disabled();
 
-void progress(float percentage);
+void progress(const char* title, float percentage);
 
 struct PropTable
 {

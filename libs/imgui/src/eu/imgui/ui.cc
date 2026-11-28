@@ -1468,8 +1468,20 @@ void end_disabled()
     ImGui::EndDisabled();
 }
 
-void progress(float percentage)
+void progress(const char* title, float percentage)
 {
+    auto draw = ImGui::GetWindowDrawList();
+    const auto cursor = ImGui::GetCursorPos();
+    ImGui::PushStyleColor(ImGuiCol_Text, internal::rgb(139, 148, 125));
+    ImGui::TextUnformatted(title);
+    ImGui::PopStyleColor();
+    const auto right = ImGui::GetWindowPos().x + ImGui::GetWindowSize().x;
+    const auto percentage_string = fmt::format("{:.1f}%", percentage * 100.0f);
+    const auto& style = ImGui::GetStyle();
+    const auto size = ImGui::CalcTextSize(percentage_string.c_str(), nullptr, false);
+    draw->AddText(ImVec2{right -size.x - style.FramePadding.x, cursor.y + ImGui::GetWindowPos().y}, ImColor{ internal::colors::lime }, percentage_string.c_str());
+
+    // todo(Gustav): replace with custom bar
     ImGui::ProgressBar(percentage);
 }
 

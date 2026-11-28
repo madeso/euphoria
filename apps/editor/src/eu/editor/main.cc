@@ -313,7 +313,7 @@ AppState App::iterate()
             }
         }
 
-        eu::imgui::progress(roughness);
+        eu::imgui::progress("Sample 1", roughness);
 
         eu::imgui::centered_button("Add component");
 
