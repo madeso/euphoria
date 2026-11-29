@@ -314,6 +314,9 @@ AppState App::iterate()
         }
 
         eu::imgui::progress("Sample 1", roughness);
+        eu::imgui::progress("Sample 2", metallic, eu::imgui::ProgressSize::small);
+        eu::imgui::progress("Sample 3", std::nullopt);
+        eu::imgui::progress("Sample 4", std::nullopt, eu::imgui::ProgressSize::small);
 
         eu::imgui::centered_button("Add component");
 

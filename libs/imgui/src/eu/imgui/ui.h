@@ -77,7 +77,11 @@ bool header(const char* label, bool* closeable = nullptr);
 void begin_disabled(bool enabled);
 void end_disabled();
 
-void progress(const char* title, float percentage);
+enum class ProgressSize
+{
+    normal, small
+};
+void progress(const char* title, std::optional<float> percentage, ProgressSize size = ProgressSize::normal);
 
 struct PropTable
 {

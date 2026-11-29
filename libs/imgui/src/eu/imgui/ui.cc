@@ -1238,6 +1238,74 @@ namespace internal
                 return secondary_button_style;
             }
         }
+
+
+        void imgui_custom_progressbar(float fraction, float suggested_height)
+        {
+            ImGuiWindow* window = ImGui::GetCurrentWindow();
+            if (window->SkipItems)
+                return;
+
+            ImGuiContext& g = *GImGui;
+            const ImGuiStyle& style = g.Style;
+
+            ImVec2 pos = window->DC.CursorPos;
+            ImVec2 size = ImGui::CalcItemSize(ImVec2(-FLT_MIN, 0), ImGui::CalcItemWidth(), suggested_height + style.FramePadding.y * 2.0f);
+            ImRect bb(pos, pos + size);
+            ImGui::ItemSize(size, style.FramePadding.y);
+            if (!ImGui::ItemAdd(bb, 0))
+                return;
+
+            // Fraction < 0.0f will display an indeterminate progress bar animation
+            // The value must be animated along with time, so e.g. passing '-1.0f * ImGui::GetTime()' as fraction works.
+            const bool is_indeterminate = (fraction < 0.0f);
+            if (!is_indeterminate)
+            {
+                fraction = ImSaturate(fraction);
+            }
+
+            // Render base
+            {
+                const auto color = is_indeterminate ? rgb(101, 163, 13) : rgb(11, 14, 19);
+                ImGui::RenderFrame(bb.Min, bb.Max, ImColor{ color }, true, style.FrameRounding);
+
+                bb.Expand(ImVec2(-style.FrameBorderSize, -style.FrameBorderSize));
+            }
+
+            // Render bar
+            const auto draw_bar = [&](float fill_n0, float fill_n1)
+                {
+                    const float fill_x0 = ImLerp(bb.Min.x, bb.Max.x, fill_n0);
+                    const float fill_x1 = ImLerp(bb.Min.x, bb.Max.x, fill_n1);
+
+                    if (fill_x0 < fill_x1)
+                    {
+                        constexpr auto color = rgb(132, 204, 22);
+                        ImGui::RenderRectFilledInRangeH(window->DrawList, bb, ImColor{ color }, fill_x0, fill_x1, style.FrameRounding);
+                    }
+                };
+
+            if (is_indeterminate)
+            {
+                constexpr float fill_width_n = 0.11f;
+                for (int i = 0; i < 5; i += 1)
+                {
+                    const auto fr = -fraction + 0.2f * (i - 1);
+                    const auto fract = ImFmod(fr, 1.0f) * (1.0f + fill_width_n) - fill_width_n;
+                    const auto right = ImSaturate(fract + fill_width_n);
+                    const auto left = ImSaturate(fract);
+                    draw_bar(left, right);
+                }
+            }
+            else
+            {
+                // Out of courtesy we accept a NaN fraction without crashing
+                const auto left = 0.0f;
+                const auto right = std::isnan(fraction) ? 0.0f : fraction;
+                draw_bar(left, right);
+            }
+
+        }
     }
 }
 
@@ -1468,7 +1536,8 @@ void end_disabled()
     ImGui::EndDisabled();
 }
 
-void progress(const char* title, float percentage)
+
+void progress(const char* title, std::optional<float> percentage, ProgressSize progress_size)
 {
     auto draw = ImGui::GetWindowDrawList();
     const auto cursor = ImGui::GetCursorPos();
@@ -1476,13 +1545,19 @@ void progress(const char* title, float percentage)
     ImGui::TextUnformatted(title);
     ImGui::PopStyleColor();
     const auto right = ImGui::GetWindowPos().x + ImGui::GetWindowSize().x;
-    const auto percentage_string = fmt::format("{:.1f}%", percentage * 100.0f);
-    const auto& style = ImGui::GetStyle();
-    const auto size = ImGui::CalcTextSize(percentage_string.c_str(), nullptr, false);
-    draw->AddText(ImVec2{right -size.x - style.FramePadding.x, cursor.y + ImGui::GetWindowPos().y}, ImColor{ internal::colors::lime }, percentage_string.c_str());
+    if (percentage.has_value())
+    {
+        const auto percentage_string = fmt::format("{:.1f}%", *percentage * 100.0f);
+        const auto& style = ImGui::GetStyle();
+        const auto size = ImGui::CalcTextSize(percentage_string.c_str(), nullptr, false);
+        draw->AddText(ImVec2{right -size.x - style.FramePadding.x, cursor.y + ImGui::GetWindowPos().y}, ImColor{ internal::colors::lime }, percentage_string.c_str());
+    }
 
     // todo(Gustav): replace with custom bar
-    ImGui::ProgressBar(percentage);
+    const auto height = progress_size == ProgressSize::normal ? 12.0f : 3.0f;
+    ImGui::PushStyleColor(ImGuiCol_Border, internal::rgb(31, 35, 43));
+    internal::imgui_custom_progressbar(percentage.value_or(-0.2f * ImGui::GetTime()), height);
+    ImGui::PopStyleColor();
 }
 
 PropTable::PropTable(PropTable&& r) noexcept
