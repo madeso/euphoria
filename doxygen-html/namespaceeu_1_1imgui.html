@@ -93,6 +93,9 @@ Enumerations</h2></td></tr>
 , <a class="el" href="#ab7edc553ac09fa362d9c9e11b15240e1ab136ee6c797c1a851260b9c1ab5ff414">danger</a>
 , <a class="el" href="#ab7edc553ac09fa362d9c9e11b15240e1af50b3c2aa6125e65df874c95b2df8f9a">toolbar</a>
  }</td></tr>
+<tr class="memitem:aa7acc5fec08f927270f833aec9030bf3" id="r_aa7acc5fec08f927270f833aec9030bf3"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa7acc5fec08f927270f833aec9030bf3">ProgressSize</a> { <a class="el" href="#aa7acc5fec08f927270f833aec9030bf3afea087517c26fadd409bd4b9dc642555">normal</a>
+, <a class="el" href="#aa7acc5fec08f927270f833aec9030bf3aeb5c1399a871211c7e7ed732d15e3a8b">small</a>
+ }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -105,7 +108,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a2055a379b690b5d98ec2e0196f4cf455" id="r_a2055a379b690b5d98ec2e0196f4cf455"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2055a379b690b5d98ec2e0196f4cf455">header</a> (const char *label, bool *closeable=nullptr)</td></tr>
 <tr class="memitem:a110f850b014b891f6c299d59460e3d34" id="r_a110f850b014b891f6c299d59460e3d34"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a110f850b014b891f6c299d59460e3d34">begin_disabled</a> (bool enabled)</td></tr>
 <tr class="memitem:aeb59e0910765c5828147565d66ee3e76" id="r_aeb59e0910765c5828147565d66ee3e76"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeb59e0910765c5828147565d66ee3e76">end_disabled</a> ()</td></tr>
-<tr class="memitem:a3807e7cd887d2067f05186ac9ceb9ab9" id="r_a3807e7cd887d2067f05186ac9ceb9ab9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3807e7cd887d2067f05186ac9ceb9ab9">progress</a> (const char *title, float percentage)</td></tr>
+<tr class="memitem:adcdd3a2a67ade50def4586600cbb2dcc" id="r_adcdd3a2a67ade50def4586600cbb2dcc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adcdd3a2a67ade50def4586600cbb2dcc">progress</a> (const char *title, std::optional&lt; float &gt; percentage, <a class="el" href="#aa7acc5fec08f927270f833aec9030bf3">ProgressSize</a> size=<a class="el" href="#aa7acc5fec08f927270f833aec9030bf3afea087517c26fadd409bd4b9dc642555">ProgressSize::normal</a>)</td></tr>
 </table>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="ab7edc553ac09fa362d9c9e11b15240e1" name="ab7edc553ac09fa362d9c9e11b15240e1"></a>
@@ -220,6 +223,34 @@ Functions</h2></td></tr>
 </table>
 
 <p class="definition">Definition at line <a class="el" href="imgui_2src_2eu_2imgui_2debug_8h_source.html#l00007">7</a> of file <a class="el" href="imgui_2src_2eu_2imgui_2debug_8h_source.html">debug.h</a>.</p>
+
+</div>
+</div>
+<a id="aa7acc5fec08f927270f833aec9030bf3" name="aa7acc5fec08f927270f833aec9030bf3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7acc5fec08f927270f833aec9030bf3">&#9670;&#160;</a></span>ProgressSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#aa7acc5fec08f927270f833aec9030bf3">eu::imgui::ProgressSize</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aa7acc5fec08f927270f833aec9030bf3afea087517c26fadd409bd4b9dc642555" name="aa7acc5fec08f927270f833aec9030bf3afea087517c26fadd409bd4b9dc642555"></a>normal&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aa7acc5fec08f927270f833aec9030bf3aeb5c1399a871211c7e7ed732d15e3a8b" name="aa7acc5fec08f927270f833aec9030bf3aeb5c1399a871211c7e7ed732d15e3a8b"></a>small&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+<p class="definition">Definition at line <a class="el" href="imgui_2src_2eu_2imgui_2ui_8h_source.html#l00080">80</a> of file <a class="el" href="imgui_2src_2eu_2imgui_2ui_8h_source.html">ui.h</a>.</p>
 
 </div>
 </div>
@@ -348,8 +379,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a3807e7cd887d2067f05186ac9ceb9ab9" name="a3807e7cd887d2067f05186ac9ceb9ab9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3807e7cd887d2067f05186ac9ceb9ab9">&#9670;&#160;</a></span>progress()</h2>
+<a id="adcdd3a2a67ade50def4586600cbb2dcc" name="adcdd3a2a67ade50def4586600cbb2dcc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adcdd3a2a67ade50def4586600cbb2dcc">&#9670;&#160;</a></span>progress()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -362,7 +393,12 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>percentage</em></span>&#160;)</td>
+          <td class="paramtype">std::optional&lt; float &gt;</td>          <td class="paramname"><span class="paramname"><em>percentage</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#aa7acc5fec08f927270f833aec9030bf3">ProgressSize</a></td>          <td class="paramname"><span class="paramname"><em>size</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="#aa7acc5fec08f927270f833aec9030bf3afea087517c26fadd409bd4b9dc642555">ProgressSize::normal</a></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

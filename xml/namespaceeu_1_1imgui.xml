@@ -134,6 +134,32 @@
         </inbodydescription>
         <location file="libs/imgui/src/eu/imgui/ui.h" line="67" column="1" bodyfile="libs/imgui/src/eu/imgui/ui.h" bodystart="68" bodyend="70"/>
       </memberdef>
+      <memberdef kind="enum" id="namespaceeu_1_1imgui_1aa7acc5fec08f927270f833aec9030bf3" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>ProgressSize</name>
+        <qualifiedname>eu::imgui::ProgressSize</qualifiedname>
+        <enumvalue id="namespaceeu_1_1imgui_1aa7acc5fec08f927270f833aec9030bf3afea087517c26fadd409bd4b9dc642555" prot="public">
+          <name>normal</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1imgui_1aa7acc5fec08f927270f833aec9030bf3aeb5c1399a871211c7e7ed732d15e3a8b" prot="public">
+          <name>small</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/imgui/src/eu/imgui/ui.h" line="80" column="1" bodyfile="libs/imgui/src/eu/imgui/ui.h" bodystart="81" bodyend="83"/>
+      </memberdef>
     </sectiondef>
     <sectiondef kind="func">
       <memberdef kind="function" id="namespaceeu_1_1imgui_1a3fcd3b4f33593d5e59a2c78a1cbcc0ab" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
@@ -319,10 +345,10 @@
         </inbodydescription>
         <location file="libs/imgui/src/eu/imgui/ui.h" line="78" column="6" declfile="libs/imgui/src/eu/imgui/ui.h" declline="78" declcolumn="6"/>
       </memberdef>
-      <memberdef kind="function" id="namespaceeu_1_1imgui_1a3807e7cd887d2067f05186ac9ceb9ab9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespaceeu_1_1imgui_1adcdd3a2a67ade50def4586600cbb2dcc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void eu::imgui::progress</definition>
-        <argsstring>(const char *title, float percentage)</argsstring>
+        <argsstring>(const char *title, std::optional&lt; float &gt; percentage, ProgressSize size=ProgressSize::normal)</argsstring>
         <name>progress</name>
         <qualifiedname>eu::imgui::progress</qualifiedname>
         <param>
@@ -330,8 +356,13 @@
           <declname>title</declname>
         </param>
         <param>
-          <type>float</type>
+          <type>std::optional&lt; float &gt;</type>
           <declname>percentage</declname>
+        </param>
+        <param>
+          <type><ref refid="namespaceeu_1_1imgui_1aa7acc5fec08f927270f833aec9030bf3" kindref="member">ProgressSize</ref></type>
+          <declname>size</declname>
+          <defval><ref refid="namespaceeu_1_1imgui_1aa7acc5fec08f927270f833aec9030bf3afea087517c26fadd409bd4b9dc642555" kindref="member">ProgressSize::normal</ref></defval>
         </param>
         <briefdescription>
         </briefdescription>
@@ -339,7 +370,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/imgui/src/eu/imgui/ui.h" line="80" column="6" declfile="libs/imgui/src/eu/imgui/ui.h" declline="80" declcolumn="6"/>
+        <location file="libs/imgui/src/eu/imgui/ui.h" line="84" column="6" declfile="libs/imgui/src/eu/imgui/ui.h" declline="84" declcolumn="6"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
