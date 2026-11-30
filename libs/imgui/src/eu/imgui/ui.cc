@@ -542,24 +542,31 @@ namespace internal
             ButtonStateColor active;
         };
 
-        bool styled_button(const ButtonColor& color, const char* label, const std::optional<ImVec2>& button_size = std::nullopt, bool interactive = true)
+        constexpr ButtonStateColor readonly_state = ButtonStateColor{
+                .background = rgb(22, 25, 29),
+                .text = rgb(51, 60, 72), // colors::text_label_enabled // hrm...?
+                .border = rgb(29, 32, 39)
+        };
+
+        bool styled_button(const ButtonColor& color, const char* label, const std::optional<ImVec2>& button_size = std::nullopt, bool is_interactive = true)
         {
             const ImVec2 label_size = ImGui::CalcTextSize(label, nullptr, true);
             const ImVec2 size = button_size.value_or(calc_button_size(label_size));
             const auto pos = ImGui::GetCursorScreenPos();
-            const auto ret = ImGui::InvisibleButton(label, size) && interactive;
+            const auto ret = ImGui::InvisibleButton(label, size) && is_interactive;
             const auto min = ImGui::GetItemRectMin();
             const auto max = ImGui::GetItemRectMax();
 
             const auto& style = ImGui::GetStyle();
-            const auto is_active = interactive && ImGui::IsItemActive();
-            const auto is_hover = interactive && ImGui::IsItemHovered();
+            const auto is_active = is_interactive && ImGui::IsItemActive();
+            const auto is_hover = is_interactive && ImGui::IsItemHovered();
             auto* draw = ImGui::GetWindowDrawList();
 
             const auto is_enabled = enabled_var();
 
             const auto& state_color =
                 is_enabled == false ? color.disabled :
+                is_interactive == false ? readonly_state :
                 is_active ? color.active :
                 is_hover ? color.hover : color.idle;
 
@@ -583,7 +590,7 @@ namespace internal
                 draw->AddRect(min, max, ImColor{ *border }, style.ChildRounding);
             }
 
-            if (interactive)
+            if (is_interactive)
             {
                 set_hover_cursor();
             }
@@ -645,9 +652,9 @@ namespace internal
             ImGui::PushMultiItemsWidths(3, full_width - 3 * button_size.x - extra_spacing.value_or(0.0f));
 
             constexpr auto disabled_button_style = ButtonStateColor{
-                    .background = rgb(22, 25, 29),
-                    .text = rgb(51, 60, 72),
-                    .border = rgb(29, 32, 39)
+                .background = rgb(22, 25, 29),
+                .text = rgb(51, 60, 72),
+                .border = rgb(29, 32, 39)
             };
 
             constexpr auto red_style = ButtonColor
