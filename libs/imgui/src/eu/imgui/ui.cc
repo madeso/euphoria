@@ -334,8 +334,15 @@ namespace internal
             bool has_modified;
         };
 
+        struct Drags
+        {
+            float v_speed = 1.0f;
+            float v_min = 0.0f;
+            float v_max = 0.0f;
+        };
+
         // https://anttweakbar.sourceforge.io/doc/tools_anttweakbar_rotoslider.html
-        GearActivity gear_functionality(float* drag, const ImVec4& base_color)
+        GearActivity gear_functionality(float* drag, const Drags& drags, const ImVec4& base_color)
         {
             static std::optional<GearState> state = std::nullopt;
 
@@ -343,7 +350,7 @@ namespace internal
             const auto circle_col = rgb(132, 204, 22);
             const float min_radius = 20.0f;
             const float radius = min_radius;
-            const float one_turn = 10.0f;
+            const float one_turn = 100.0f * drags.v_speed;
             constexpr int gear_segments = 6;
 
             const auto mp = ImGui::GetMousePos();
@@ -518,14 +525,6 @@ namespace internal
                 ImGui::SetMouseCursor(ImGuiMouseCursor_Hand);
             }
         }
-
-
-        struct Drags
-        {
-            float v_speed = 1.0f;
-            float v_min = 0.0f;
-            float v_max = 0.0f;
-        };
 
         struct ButtonStateColor
         {
@@ -721,7 +720,7 @@ namespace internal
 
                     const auto gear_color = style.active.border.value_or(style.active.text);
 
-                    const auto gear = gear_action == GearActionStyle::interactive ? gear_functionality(val, gear_color) : GearActivity{
+                    const auto gear = gear_action == GearActionStyle::interactive ? gear_functionality(val, drags, gear_color) : GearActivity{
                         .changed = false,
                         .is_outside = false,
                         .was_reset = false
