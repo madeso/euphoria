@@ -336,9 +336,9 @@ namespace internal
 
         struct Drags
         {
-            float v_speed = 1.0f;
-            float v_min = 0.0f;
-            float v_max = 0.0f;
+            float speed = 1.0f;
+            std::optional<float> min_value = std::nullopt;
+            std::optional<float> max_value = std::nullopt;
         };
 
         // https://anttweakbar.sourceforge.io/doc/tools_anttweakbar_rotoslider.html
@@ -350,7 +350,7 @@ namespace internal
             const auto circle_col = rgb(132, 204, 22);
             const float min_radius = 20.0f;
             const float radius = min_radius;
-            const float one_turn = 100.0f * drags.v_speed;
+            const float one_turn = 100.0f * drags.speed;
             constexpr int gear_segments = 6;
 
             const auto mp = ImGui::GetMousePos();
@@ -407,7 +407,16 @@ namespace internal
 
                         if (drag != nullptr)
                         {
-                            *drag = val;
+                            auto set = val;
+                            if (drags.min_value.has_value() && set < *drags.min_value)
+                            {
+                                set = *drags.min_value;
+                            }
+                            if (drags.max_value.has_value() && set > *drags.max_value)
+                            {
+                                set = *drags.max_value;
+                            }
+                            *drag = set;
                             changed = true;
                         }
                     }
@@ -609,7 +618,7 @@ namespace internal
             const auto is_enabled = enabled_var();
 
             ImGui::PushStyleColor(ImGuiCol_Text, is_enabled ? colors::text : colors::text_widget_disabled);
-            const auto modified = ImGui::DragFloat(id, val, drags.v_speed, drags.v_min, drags.v_max, "%.2f");
+            const auto modified = ImGui::DragFloat(id, val, drags.speed, drags.min_value.value_or(0.0f), drags.max_value.value_or(0.0f), "%.2f");
             ImGui::PopStyleColor(1);
 
             return modified;
@@ -1703,7 +1712,7 @@ bool PropTable::color(const char* label, Rgb* color) const
         float g = color->g * scale;
         float b = color->b * scale;
         bool changed = imgui_drag_with_reset(internal::drag_float_behaviour, &r, &g, &b, 0.0f, button_size.x,
-                                             "R", "G", "B", internal::Drags{ .v_speed = 0.1f, .v_min = 0.0f, .v_max = 255.0f }
+                                             "R", "G", "B", internal::Drags{ .speed = 0.1f, .min_value = 0.0f, .max_value = 255.0f }
         );
         if (changed)
         {
@@ -1747,7 +1756,7 @@ bool PropTable::drag(const char* label, Ypr* drag) const
 
         // const auto changed = ImGui::DragFloat3(label, angles, 1.0f, -360.0f, 360.0f);
         const auto changed = internal::imgui_drag_with_reset(internal::drag_float_behaviour, &angles[0], &angles[1], &angles[2], 0.0f, std::nullopt,
-                                                             "Y", "P", "R", internal::Drags{.v_speed = 1.0f, .v_min = -360.0f, .v_max = 360.0f }
+                                                             "Y", "P", "R", internal::Drags{.speed = 1.0f, .min_value = -360.0f, .max_value = 360.0f }
         );
 
         if (changed)
