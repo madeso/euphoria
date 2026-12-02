@@ -12,6 +12,12 @@ embed(embedded
 
 set(src
     src/eu/editor/main.cc
+
+    src/eu/editor/tool.cc src/eu/editor/tool.h
+    src/eu/editor/keyboardstate.cc src/eu/editor/keyboardstate.h
+    src/eu/editor/toolstack.cc src/eu/editor/toolstack.h
+    src/eu/editor/editor.cc src/eu/editor/editor.h
+
     src/eu/editor/pch.private.h
 )
 source_group("" FILES ${src})

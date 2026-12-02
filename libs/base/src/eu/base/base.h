@@ -25,4 +25,5 @@
 #include "eu/base/hash.set.h"
 #include "eu/base/transform.h"
 #include "eu/base/defer.h"
+#include "eu/base/aabb.h"
 

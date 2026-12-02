@@ -19,6 +19,9 @@ set(core_src
     src/eu/core/geom.extract.cc src/eu/core/geom.extract.h
     src/eu/core/vertex_layout.cc src/eu/core/vertex_layout.h
 
+    src/eu/core/key.cc src/eu/core/key.h
+    src/eu/core/stringutils.cc src/eu/core/stringutils.h
+
     src/eu/core/pch.private.h
 )
 
