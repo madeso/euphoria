@@ -76,7 +76,7 @@ $(function() { codefold.init(); });
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    {</div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>        <span class="comment">// reference: https://en.wikipedia.org/wiki/UTF-8</span></div>
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>        <span class="keyword">using </span>CodePointInt = int;</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>        <span class="keyword">auto</span> to_byte = [](<span class="keywordtype">char</span> c)-&gt;std::byte { <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>std::byte<span class="keyword">&gt;</span>(c); };</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>        <span class="keyword">auto</span> to_byte = [](<span class="keywordtype">char</span> <a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a4a8a08f09d37b73795649038408b5f33">c</a>)-&gt;std::byte { <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>std::byte<span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a4a8a08f09d37b73795649038408b5f33">c</a>); };</div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>        <span class="keyword">constexpr</span> <span class="keyword">auto</span> mask0 = std::byte{0b10000000}; <span class="keyword">constexpr</span> <span class="keyword">auto</span> bit0 = std::byte{0b00000000};</div>
 <div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>        <span class="keyword">constexpr</span> <span class="keyword">auto</span> mask1 = std::byte{0b11000000}; <span class="keyword">constexpr</span> <span class="keyword">auto</span> bit1 = std::byte{0b10000000};</div>
@@ -87,31 +87,31 @@ $(function() { codefold.init(); });
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>        <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> bits = 0;</div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        std::vector&lt;std::byte&gt; buffer;</div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        <span class="keywordflow">for</span>(<span class="keyword">auto</span> c: <span class="keywordtype">string</span>)</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        <span class="keywordflow">for</span>(<span class="keyword">auto</span> <a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a4a8a08f09d37b73795649038408b5f33">c</a>: <span class="keywordtype">string</span>)</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>        {</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>            <span class="keyword">const</span> <span class="keyword">auto</span> b = to_byte(c);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>            <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a92eb5ffee6ae2fec3ad71c777531578f">b</a> = to_byte(<a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a4a8a08f09d37b73795649038408b5f33">c</a>);</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>            <span class="keywordflow">if</span>(bits == 0)</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>            {</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>                <span class="keywordflow">if</span>( (mask0 &amp; b) == bit0)</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>                <span class="keywordflow">if</span>( (mask0 &amp; <a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a92eb5ffee6ae2fec3ad71c777531578f">b</a>) == bit0)</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>                {</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>                    on_codepoint(std::to_integer&lt;CodePointInt&gt;(b));</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>                    on_codepoint(std::to_integer&lt;CodePointInt&gt;(<a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a92eb5ffee6ae2fec3ad71c777531578f">b</a>));</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>                }</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>                <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>                {</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>                    buffer.push_back(b);</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>                    <span class="keywordflow">if</span>((mask4 &amp; b) == bit4)</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>                    buffer.push_back(<a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a92eb5ffee6ae2fec3ad71c777531578f">b</a>);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>                    <span class="keywordflow">if</span>((mask4 &amp; <a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a92eb5ffee6ae2fec3ad71c777531578f">b</a>) == bit4)</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>                    {</div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>                        bits = 4;</div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>                    }</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>                    <span class="keywordflow">else</span> <span class="keywordflow">if</span>((mask3 &amp; b) == bit3)</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>                    <span class="keywordflow">else</span> <span class="keywordflow">if</span>((mask3 &amp; <a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a92eb5ffee6ae2fec3ad71c777531578f">b</a>) == bit3)</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>                    {</div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>                        bits = 3;</div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>                    }</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>                    <span class="keywordflow">else</span> <span class="keywordflow">if</span>((mask2 &amp; b) == bit2)</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>                    <span class="keywordflow">else</span> <span class="keywordflow">if</span>((mask2 &amp; <a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a92eb5ffee6ae2fec3ad71c777531578f">b</a>) == bit2)</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>                    {</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>                        bits = 2;</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>                    }</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>                    <span class="keywordflow">else</span> <span class="keywordflow">if</span>((mask1 &amp; b) == bit1)</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>                    <span class="keywordflow">else</span> <span class="keywordflow">if</span>((mask1 &amp; <a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a92eb5ffee6ae2fec3ad71c777531578f">b</a>) == bit1)</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>                    {</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>                        <span class="comment">// stray continuation byte...</span></div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>                        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
@@ -125,12 +125,12 @@ $(function() { codefold.init(); });
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>            }</div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>            <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>            {</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>                <span class="keywordflow">if</span>((mask1 &amp; b) != bit1)</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>                <span class="keywordflow">if</span>((mask1 &amp; <a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a92eb5ffee6ae2fec3ad71c777531578f">b</a>) != bit1)</div>
 <div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>                {</div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>                    <span class="comment">// invalid continuation bit</span></div>
 <div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>                    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>                }</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>                buffer.push_back(b);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>                buffer.push_back(<a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a92eb5ffee6ae2fec3ad71c777531578f">b</a>);</div>
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>                <span class="keywordflow">if</span>(buffer.size() == bits)</div>
 <div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>                {</div>
 <div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>                    <span class="keywordflow">switch</span>(bits)</div>
@@ -179,6 +179,8 @@ $(function() { codefold.init(); });
 <div class="ttc" id="aassert_8h_html_ae9328389a3cf2705a8a3f35a4a9ceca2"><div class="ttname"><a href="assert_8h.html#ae9328389a3cf2705a8a3f35a4a9ceca2">DIE</a></div><div class="ttdeci">#define DIE(message)</div><div class="ttdoc">Assert that something bad has happened.</div><div class="ttdef"><b>Definition</b> <a href="assert_8h_source.html#l00090">assert.h:90</a></div></div>
 <div class="ttc" id="anamespaceeu_1_1core_html"><div class="ttname"><a href="namespaceeu_1_1core.html">eu::core</a></div><div class="ttdef"><b>Definition</b> <a href="color_8h_source.html#l00003">color.h:4</a></div></div>
 <div class="ttc" id="anamespaceeu_1_1core_html_a41ad1633e55b198e905a26b9dd2493d4"><div class="ttname"><a href="namespaceeu_1_1core.html#a41ad1633e55b198e905a26b9dd2493d4">eu::core::calc_utf8_to_codepoints</a></div><div class="ttdeci">bool calc_utf8_to_codepoints(const TString &amp;string, TOnCodepointFunc on_codepoint)</div><div class="ttdef"><b>Definition</b> <a href="#l00011">utf8.h:11</a></div></div>
+<div class="ttc" id="anamespaceeu_1_1core_html_a6fca7b841e42734cd5c01e04fc9e6511a4a8a08f09d37b73795649038408b5f33"><div class="ttname"><a href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a4a8a08f09d37b73795649038408b5f33">eu::core::Key::c</a></div><div class="ttdeci">@ c</div><div class="ttdef"><b>Definition</b> <a href="key_8h_source.html#l00074">key.h:74</a></div></div>
+<div class="ttc" id="anamespaceeu_1_1core_html_a6fca7b841e42734cd5c01e04fc9e6511a92eb5ffee6ae2fec3ad71c777531578f"><div class="ttname"><a href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a92eb5ffee6ae2fec3ad71c777531578f">eu::core::Key::b</a></div><div class="ttdeci">@ b</div><div class="ttdef"><b>Definition</b> <a href="key_8h_source.html#l00073">key.h:73</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

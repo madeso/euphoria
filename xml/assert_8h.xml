@@ -51,21 +51,27 @@
         </childnode>
         <childnode refid="16" relation="include">
         </childnode>
-        <childnode refid="22" relation="include">
-        </childnode>
         <childnode refid="23" relation="include">
         </childnode>
         <childnode refid="24" relation="include">
         </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
       </node>
       <node id="17">
+        <label>libs/base/src/eu/base/aabb.h</label>
+        <link refid="aabb_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
         <label>libs/base/src/eu/base/axisangle.h</label>
         <link refid="axisangle_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
-        <childnode refid="18" relation="include">
-        </childnode>
         <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
         </childnode>
       </node>
       <node id="3">
@@ -74,7 +80,7 @@
         <childnode refid="4" relation="include">
         </childnode>
       </node>
-      <node id="21">
+      <node id="22">
         <label>libs/base/src/eu/base/colors.h</label>
         <link refid="colors_8h"/>
         <childnode refid="3" relation="include">
@@ -92,14 +98,14 @@
         <childnode refid="3" relation="include">
         </childnode>
       </node>
-      <node id="18">
+      <node id="19">
         <label>libs/base/src/eu/base/mat4.h</label>
         <link refid="mat4_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
-        <childnode refid="19" relation="include">
-        </childnode>
         <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
         </childnode>
       </node>
       <node id="10">
@@ -124,12 +130,12 @@
         <childnode refid="9" relation="include">
         </childnode>
       </node>
-      <node id="19">
+      <node id="20">
         <label>libs/base/src/eu/base/quat.h</label>
         <link refid="quat_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
-        <childnode refid="20" relation="include">
+        <childnode refid="21" relation="include">
         </childnode>
       </node>
       <node id="11">
@@ -152,7 +158,7 @@
         <childnode refid="15" relation="include">
         </childnode>
       </node>
-      <node id="20">
+      <node id="21">
         <label>libs/base/src/eu/base/transform.h</label>
         <link refid="transform_8h"/>
         <childnode refid="3" relation="include">
@@ -163,29 +169,31 @@
         <link refid="vec3_8h"/>
         <childnode refid="17" relation="include">
         </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
         <childnode refid="3" relation="include">
         </childnode>
-        <childnode refid="21" relation="include">
-        </childnode>
-        <childnode refid="18" relation="include">
+        <childnode refid="22" relation="include">
         </childnode>
         <childnode refid="19" relation="include">
         </childnode>
         <childnode refid="20" relation="include">
         </childnode>
-        <childnode refid="22" relation="include">
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
         </childnode>
         <childnode refid="14" relation="include">
         </childnode>
         <childnode refid="15" relation="include">
         </childnode>
       </node>
-      <node id="22">
+      <node id="23">
         <label>libs/base/src/eu/base/vec4.h</label>
         <link refid="vec4_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
-        <childnode refid="18" relation="include">
+        <childnode refid="19" relation="include">
         </childnode>
         <childnode refid="14" relation="include">
         </childnode>
@@ -194,11 +202,11 @@
         <label>libs/core/src/eu/core/pch.private.h</label>
         <link refid="core_2src_2eu_2core_2pch_8private_8h"/>
       </node>
-      <node id="23">
+      <node id="24">
         <label>libs/core/src/eu/core/tablelayout.h</label>
         <link refid="tablelayout_8h"/>
       </node>
-      <node id="24">
+      <node id="25">
         <label>libs/core/src/eu/core/utf8.h</label>
         <link refid="utf8_8h"/>
       </node>

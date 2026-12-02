@@ -2,6 +2,7 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="dir_dd20c9f5445bb90c823db094b077dfbf" kind="dir">
     <compoundname>libs/base/src/eu/base</compoundname>
+    <innerfile refid="aabb_8h">aabb.h</innerfile>
     <innerfile refid="angle_8h">angle.h</innerfile>
     <innerfile refid="axisangle_8h">axisangle.h</innerfile>
     <innerfile refid="base_8h">base.h</innerfile>

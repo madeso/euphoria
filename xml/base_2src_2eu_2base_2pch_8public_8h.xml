@@ -23,6 +23,12 @@
         <childnode refid="4" relation="include">
         </childnode>
       </node>
+      <node id="46">
+        <label>eu/base/aabb.h</label>
+        <link refid="aabb_8h"/>
+        <childnode refid="23" relation="include">
+        </childnode>
+      </node>
       <node id="17">
         <label>eu/base/angle.h</label>
         <link refid="angle_8h"/>
@@ -91,6 +97,8 @@
         <childnode refid="44" relation="include">
         </childnode>
         <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
         </childnode>
       </node>
       <node id="25">

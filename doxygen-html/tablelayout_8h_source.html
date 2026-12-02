@@ -81,15 +81,15 @@ $(function() { codefold.init(); });
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>        T min_size = 0;</div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        T total_percentage = 0;</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <span class="keywordflow">for</span>(T f: pieces)</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <span class="keywordflow">for</span>(T <a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a8fa14cdd754f91cc6554c9e71929cce7">f</a>: pieces)</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        {</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>            <span class="keywordflow">if</span>(f &gt; 0)</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>            <span class="keywordflow">if</span>(<a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a8fa14cdd754f91cc6554c9e71929cce7">f</a> &gt; 0)</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>            {</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>                min_size += f;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>                min_size += <a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a8fa14cdd754f91cc6554c9e71929cce7">f</a>;</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>            }</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>            <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>            {</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>                total_percentage += -f;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>                total_percentage += -<a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a8fa14cdd754f91cc6554c9e71929cce7">f</a>;</div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>            }</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        }</div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        <span class="keyword">const</span> T size_left = total_size - min_size;</div>
@@ -97,11 +97,11 @@ $(function() { codefold.init(); });
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        std::vector&lt;T&gt; ret;</div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>        ret.reserve(pieces.size());</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        <span class="keywordflow">for</span>(T f: pieces)</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        <span class="keywordflow">for</span>(T <a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a8fa14cdd754f91cc6554c9e71929cce7">f</a>: pieces)</div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        {</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>            <span class="keywordflow">if</span>(f &gt; 0)</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>            <span class="keywordflow">if</span>(<a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a8fa14cdd754f91cc6554c9e71929cce7">f</a> &gt; 0)</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>            {</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>                ret.push_back(f * fixed_scale);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>                ret.push_back(<a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a8fa14cdd754f91cc6554c9e71929cce7">f</a> * fixed_scale);</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>            }</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>            <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>            {</div>
@@ -112,8 +112,8 @@ $(function() { codefold.init(); });
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>                }</div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>                <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>                {</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>                    <span class="keyword">const</span> T p = (-f / total_percentage);</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>                    <span class="keyword">const</span> T size = p * size_left;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>                    <span class="keyword">const</span> T <a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a83878c91171338902e0fe0fb97a8c47a">p</a> = (-<a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a8fa14cdd754f91cc6554c9e71929cce7">f</a> / total_percentage);</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>                    <span class="keyword">const</span> T size = <a class="code hl_enumvalue" href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a83878c91171338902e0fe0fb97a8c47a">p</a> * size_left;</div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>                    ret.push_back(size);</div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>                }</div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>            }</div>
@@ -129,6 +129,8 @@ $(function() { codefold.init(); });
 <div class="ttc" id="aassert_8h_html_aca68c0d4ac8df0838e209fb5300f7be3"><div class="ttname"><a href="assert_8h.html#aca68c0d4ac8df0838e209fb5300f7be3">ASSERT</a></div><div class="ttdeci">#define ASSERT(x)</div><div class="ttdoc">Assert that a value is true.</div><div class="ttdef"><b>Definition</b> <a href="assert_8h_source.html#l00045">assert.h:45</a></div></div>
 <div class="ttc" id="anamespaceeu_1_1core_html"><div class="ttname"><a href="namespaceeu_1_1core.html">eu::core</a></div><div class="ttdef"><b>Definition</b> <a href="color_8h_source.html#l00003">color.h:4</a></div></div>
 <div class="ttc" id="anamespaceeu_1_1core_html_a2c5a8d8e2753204968e487f1de59e8a6"><div class="ttname"><a href="namespaceeu_1_1core.html#a2c5a8d8e2753204968e487f1de59e8a6">eu::core::perform_table_layout</a></div><div class="ttdeci">std::vector&lt; T &gt; perform_table_layout(const std::vector&lt; T &gt; &amp;pieces, T total_size, T zero=0)</div><div class="ttdoc">Calculates a table layout based on the input layout.</div><div class="ttdef"><b>Definition</b> <a href="#l00022">tablelayout.h:22</a></div></div>
+<div class="ttc" id="anamespaceeu_1_1core_html_a6fca7b841e42734cd5c01e04fc9e6511a83878c91171338902e0fe0fb97a8c47a"><div class="ttname"><a href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a83878c91171338902e0fe0fb97a8c47a">eu::core::Key::p</a></div><div class="ttdeci">@ p</div><div class="ttdef"><b>Definition</b> <a href="key_8h_source.html#l00087">key.h:87</a></div></div>
+<div class="ttc" id="anamespaceeu_1_1core_html_a6fca7b841e42734cd5c01e04fc9e6511a8fa14cdd754f91cc6554c9e71929cce7"><div class="ttname"><a href="namespaceeu_1_1core.html#a6fca7b841e42734cd5c01e04fc9e6511a8fa14cdd754f91cc6554c9e71929cce7">eu::core::Key::f</a></div><div class="ttdeci">@ f</div><div class="ttdef"><b>Definition</b> <a href="key_8h_source.html#l00077">key.h:77</a></div></div>
 <div class="ttc" id="anumeric_8h_html"><div class="ttname"><a href="numeric_8h.html">numeric.h</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->

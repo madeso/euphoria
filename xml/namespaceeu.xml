@@ -2,6 +2,7 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="namespaceeu" kind="namespace" language="C++">
     <compoundname>eu</compoundname>
+    <innerclass refid="structeu_1_1Aabb" prot="public">eu::Aabb</innerclass>
     <innerclass refid="structeu_1_1An" prot="public">eu::An</innerclass>
     <innerclass refid="structeu_1_1AA" prot="public">eu::AA</innerclass>
     <innerclass refid="structeu_1_1Ypr" prot="public">eu::Ypr</innerclass>
@@ -254,6 +255,24 @@
       <member refid="group__math_1gaf1a49fc9a55b790e9d31a82a0aa3c6db" kind="variable"><name>zero3f</name></member>
     </sectiondef>
     <sectiondef kind="func">
+      <memberdef kind="function" id="namespaceeu_1a8028946918a3de84eb06dbee446c0316" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::string</type>
+        <definition>std::string eu::to_string</definition>
+        <argsstring>(const Aabb &amp;a)</argsstring>
+        <name>to_string</name>
+        <qualifiedname>eu::to_string</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1Aabb" kindref="compound">Aabb</ref> &amp;</type>
+          <declname>a</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/base/src/eu/base/aabb.h" line="31" column="17" declfile="libs/base/src/eu/base/aabb.h" declline="31" declcolumn="17"/>
+      </memberdef>
       <member refid="group__math_1ga3cbb6d297bb58186cf62a6faccaecc9f" kind="function"><name>sin</name></member>
       <member refid="group__math_1gae6beaf44514cc6ed0e0868cde5ff1ab4" kind="function"><name>cos</name></member>
       <member refid="group__math_1ga516772ab56ddbef8fdfb9b155219fe89" kind="function"><name>tan</name></member>
