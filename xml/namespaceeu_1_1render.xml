@@ -32,9 +32,9 @@
     <innerclass refid="structeu_1_1render_1_1DrawableFont" prot="public">eu::render::DrawableFont</innerclass>
     <innerclass refid="structeu_1_1render_1_1FullScreenGeom" prot="public">eu::render::FullScreenGeom</innerclass>
     <innerclass refid="structeu_1_1render_1_1LineDrawer" prot="public">eu::render::LineDrawer</innerclass>
-    <innerclass refid="structeu_1_1render_1_1Material" prot="public">eu::render::Material</innerclass>
-    <innerclass refid="structeu_1_1render_1_1UnlitMaterial" prot="public">eu::render::UnlitMaterial</innerclass>
-    <innerclass refid="structeu_1_1render_1_1DefaultMaterial" prot="public">eu::render::DefaultMaterial</innerclass>
+    <innerclass refid="structeu_1_1render_1_1CompiledMaterial" prot="public">eu::render::CompiledMaterial</innerclass>
+    <innerclass refid="structeu_1_1render_1_1UnlitCompiledMaterial" prot="public">eu::render::UnlitCompiledMaterial</innerclass>
+    <innerclass refid="structeu_1_1render_1_1DefaultCompiledMaterial" prot="public">eu::render::DefaultCompiledMaterial</innerclass>
     <innerclass refid="structeu_1_1render_1_1PostProcArg" prot="public">eu::render::PostProcArg</innerclass>
     <innerclass refid="structeu_1_1render_1_1RenderSource" prot="public">eu::render::RenderSource</innerclass>
     <innerclass refid="structeu_1_1render_1_1ShaderPropertyProvider" prot="public">eu::render::ShaderPropertyProvider</innerclass>
@@ -458,7 +458,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/compiledmesh.h" line="41" column="14" declfile="libs/render/src/eu/render/compiledmesh.h" declline="41" declcolumn="14"/>
+        <location file="libs/render/src/eu/render/compiledmesh.h" line="43" column="14" declfile="libs/render/src/eu/render/compiledmesh.h" declline="43" declcolumn="14"/>
       </memberdef>
       <member refid="group__render_1ga6a8ef58e235dd04c1bb6c5848bff8ce9" kind="function"><name>draw_frustum</name></member>
       <member refid="group__render_1ga750fd17d78e17bcaf8571acac0fc519b" kind="function"><name>vec_from_lin</name></member>
@@ -1003,8 +1003,8 @@
       <member refid="group__render_1ga9e2d3909a86a1286154f50e1b182aea8" kind="function"><name>compile_geom_with_transform_instance</name></member>
       <member refid="group__render_1gab8f162bec384e0fd82b4237a2bfd32d6" kind="function"><name>transform_from_rotation</name></member>
       <member refid="group__render_1gaf72cbecec8e96155ad5b06f8cfe8ff2e" kind="function"><name>transform_from_billboard</name></member>
-      <member refid="group__render_1ga887131557f85bd92064368dff12f2228" kind="function"><name>make_mesh_instance</name></member>
-      <member refid="group__render_1gab6605e0ec8c53f13f13e69ca1b180497" kind="function"><name>make_mesh_instance</name></member>
+      <member refid="group__render_1ga878aa55172383d3efc4b7c9164e12578" kind="function"><name>make_mesh_instance</name></member>
+      <member refid="group__render_1gada3c334d24e594d8ec52ed9cd39de0dd" kind="function"><name>make_mesh_instance</name></member>
       <member refid="group__render_1ga661feb90f9290f9f983f297d559b7956" kind="function"><name>render_geom</name></member>
       <member refid="group__render_1ga420c8a229e7b1a8eb166df6e7c47abb4" kind="function"><name>render_geom_instanced</name></member>
       <member refid="group__render_1gadd9fe4779c1c20e9cb4a7d044ba7f3f9" kind="function"><name>create_vectors</name></member>

@@ -170,9 +170,9 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/renderer.h" line="46" column="6"/>
       </memberdef>
-      <memberdef kind="function" id="structeu_1_1render_1_1Renderer_1a48c61e596ec3b70086b2350b2994a5bd" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1UnlitMaterial" kindref="compound">UnlitMaterial</ref> &gt;</type>
-        <definition>std::shared_ptr&lt; UnlitMaterial &gt; eu::render::Renderer::make_unlit_material</definition>
+      <memberdef kind="function" id="structeu_1_1render_1_1Renderer_1ad3bf42bdadc64df2aed8a5f3a28d5ce1" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1UnlitCompiledMaterial" kindref="compound">UnlitCompiledMaterial</ref> &gt;</type>
+        <definition>std::shared_ptr&lt; UnlitCompiledMaterial &gt; eu::render::Renderer::make_unlit_material</definition>
         <argsstring>() const</argsstring>
         <name>make_unlit_material</name>
         <qualifiedname>eu::render::Renderer::make_unlit_material</qualifiedname>
@@ -184,9 +184,9 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/renderer.h" line="48" column="18"/>
       </memberdef>
-      <memberdef kind="function" id="structeu_1_1render_1_1Renderer_1a4d493a1c79a32e0f663ef4142a38075a" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1DefaultMaterial" kindref="compound">DefaultMaterial</ref> &gt;</type>
-        <definition>std::shared_ptr&lt; DefaultMaterial &gt; eu::render::Renderer::make_default_material</definition>
+      <memberdef kind="function" id="structeu_1_1render_1_1Renderer_1a47351ff9784a26f20f26630a1585f41c" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1DefaultCompiledMaterial" kindref="compound">DefaultCompiledMaterial</ref> &gt;</type>
+        <definition>std::shared_ptr&lt; DefaultCompiledMaterial &gt; eu::render::Renderer::make_default_material</definition>
         <argsstring>() const</argsstring>
         <name>make_default_material</name>
         <qualifiedname>eu::render::Renderer::make_default_material</qualifiedname>
@@ -366,9 +366,9 @@
       <member refid="structeu_1_1render_1_1Renderer_1a33dc1544737bdfc949d50e79460e6b0e" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>debug</name></member>
       <member refid="structeu_1_1render_1_1Renderer_1a4a832ca6cb425e046826cdaf1bdbc2da" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>default_geom_layout</name></member>
       <member refid="structeu_1_1render_1_1Renderer_1a4bc0ed77c627dcf7d3b6aecce53baaea" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>is_loaded</name></member>
-      <member refid="structeu_1_1render_1_1Renderer_1a4d493a1c79a32e0f663ef4142a38075a" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>make_default_material</name></member>
+      <member refid="structeu_1_1render_1_1Renderer_1a47351ff9784a26f20f26630a1585f41c" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>make_default_material</name></member>
       <member refid="structeu_1_1render_1_1Renderer_1a5a8a427e91e67011a7651c7af5530c22" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>make_skybox</name></member>
-      <member refid="structeu_1_1render_1_1Renderer_1a48c61e596ec3b70086b2350b2994a5bd" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>make_unlit_material</name></member>
+      <member refid="structeu_1_1render_1_1Renderer_1ad3bf42bdadc64df2aed8a5f3a28d5ce1" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>make_unlit_material</name></member>
       <member refid="structeu_1_1render_1_1Renderer_1ae4b6bfdf39ba8a4c1ae74366a659eca4" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>operator=</name></member>
       <member refid="structeu_1_1render_1_1Renderer_1afe4100a7fd35f7ab4d3aa71b2cd5c370" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>operator=</name></member>
       <member refid="structeu_1_1render_1_1Renderer_1a4e515a8661f6f9ee90fb62ee3646fd73" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>pimpl</name></member>

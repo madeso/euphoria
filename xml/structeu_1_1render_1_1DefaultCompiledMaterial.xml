@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
-  <compounddef id="structeu_1_1render_1_1DefaultMaterial" kind="struct" language="C++" prot="public">
-    <compoundname>eu::render::DefaultMaterial</compoundname>
-    <basecompoundref refid="structeu_1_1render_1_1Material" prot="public" virt="non-virtual">eu::render::Material</basecompoundref>
+  <compounddef id="structeu_1_1render_1_1DefaultCompiledMaterial" kind="struct" language="C++" prot="public">
+    <compoundname>eu::render::DefaultCompiledMaterial</compoundname>
+    <basecompoundref refid="structeu_1_1render_1_1CompiledMaterial" prot="public" virt="non-virtual">eu::render::CompiledMaterial</basecompoundref>
     <includes refid="material_8h" local="no">material.h</includes>
     <sectiondef kind="public-attrib">
-      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultMaterial_1af6584f766fa6c888870dd9cf09d8fed1" prot="public" static="no" mutable="no">
+      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultCompiledMaterial_1a770385ea852d05fa1b4ada89ca6cba99" prot="public" static="no" mutable="no">
         <type>const <ref refid="structeu_1_1render_1_1LoadedShader__Default__Container" kindref="compound">LoadedShader_Default_Container</ref> *</type>
-        <definition>const LoadedShader_Default_Container* eu::render::DefaultMaterial::shader_container</definition>
+        <definition>const LoadedShader_Default_Container* eu::render::DefaultCompiledMaterial::shader_container</definition>
         <argsstring></argsstring>
         <name>shader_container</name>
-        <qualifiedname>eu::render::DefaultMaterial::shader_container</qualifiedname>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::shader_container</qualifiedname>
         <initializer>= nullptr</initializer>
         <briefdescription>
         </briefdescription>
@@ -20,12 +20,12 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/material.h" line="70" column="38" bodyfile="libs/render/src/eu/render/material.h" bodystart="70" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultMaterial_1a632c1ca1a575723c131385a289c82897" prot="public" static="no" mutable="no">
+      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultCompiledMaterial_1a5cef357569cb2e531cc019ff303cea18" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1Rgb" kindref="compound">Rgb</ref></type>
-        <definition>Rgb eu::render::DefaultMaterial::color</definition>
+        <definition>Rgb eu::render::DefaultCompiledMaterial::color</definition>
         <argsstring></argsstring>
         <name>color</name>
-        <qualifiedname>eu::render::DefaultMaterial::color</qualifiedname>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::color</qualifiedname>
         <initializer>= <ref refid="namespaceeu_1_1colors_1a409fef5830a03ee6928a8ef041c7dbec" kindref="member">colors::white</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -35,12 +35,12 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/material.h" line="71" column="5" bodyfile="libs/render/src/eu/render/material.h" bodystart="71" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultMaterial_1a28be7abc0abf28bda351a50710a93b0c" prot="public" static="no" mutable="no">
+      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultCompiledMaterial_1a11650b2a0e932b3be4f5d7ef8acdea76" prot="public" static="no" mutable="no">
         <type>float</type>
-        <definition>float eu::render::DefaultMaterial::alpha</definition>
+        <definition>float eu::render::DefaultCompiledMaterial::alpha</definition>
         <argsstring></argsstring>
         <name>alpha</name>
-        <qualifiedname>eu::render::DefaultMaterial::alpha</qualifiedname>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::alpha</qualifiedname>
         <initializer>= 1.0f</initializer>
         <briefdescription>
         </briefdescription>
@@ -50,12 +50,12 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/material.h" line="72" column="7" bodyfile="libs/render/src/eu/render/material.h" bodystart="72" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultMaterial_1a7937c9e3f16f45f9826b53996a0ef7d0" prot="public" static="no" mutable="no">
+      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultCompiledMaterial_1a33f0a2404bca63b2225a71936b6e9926" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1Rgb" kindref="compound">Rgb</ref></type>
-        <definition>Rgb eu::render::DefaultMaterial::ambient_tint</definition>
+        <definition>Rgb eu::render::DefaultCompiledMaterial::ambient_tint</definition>
         <argsstring></argsstring>
         <name>ambient_tint</name>
-        <qualifiedname>eu::render::DefaultMaterial::ambient_tint</qualifiedname>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::ambient_tint</qualifiedname>
         <initializer>= <ref refid="namespaceeu_1_1colors_1a409fef5830a03ee6928a8ef041c7dbec" kindref="member">colors::white</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -65,12 +65,12 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/material.h" line="74" column="5" bodyfile="libs/render/src/eu/render/material.h" bodystart="74" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultMaterial_1a0878dc168d16d11bc2d62f08866f67b7" prot="public" static="no" mutable="no">
+      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultCompiledMaterial_1ab48f6be0776909e2c1c6fd982cf01098" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1Rgb" kindref="compound">Rgb</ref></type>
-        <definition>Rgb eu::render::DefaultMaterial::specular_color</definition>
+        <definition>Rgb eu::render::DefaultCompiledMaterial::specular_color</definition>
         <argsstring></argsstring>
         <name>specular_color</name>
-        <qualifiedname>eu::render::DefaultMaterial::specular_color</qualifiedname>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::specular_color</qualifiedname>
         <initializer>= <ref refid="namespaceeu_1_1colors_1a409fef5830a03ee6928a8ef041c7dbec" kindref="member">colors::white</ref></initializer>
         <briefdescription>
         </briefdescription>
@@ -80,12 +80,12 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/material.h" line="75" column="5" bodyfile="libs/render/src/eu/render/material.h" bodystart="75" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultMaterial_1a1bca0fe1fd4b61092bea8fea467fd486" prot="public" static="no" mutable="no">
+      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultCompiledMaterial_1a1c9f715f673803d75e6f83f6c1ae94f7" prot="public" static="no" mutable="no">
         <type>float</type>
-        <definition>float eu::render::DefaultMaterial::shininess</definition>
+        <definition>float eu::render::DefaultCompiledMaterial::shininess</definition>
         <argsstring></argsstring>
         <name>shininess</name>
-        <qualifiedname>eu::render::DefaultMaterial::shininess</qualifiedname>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::shininess</qualifiedname>
         <initializer>= 32.0f</initializer>
         <briefdescription>
         </briefdescription>
@@ -95,12 +95,12 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/material.h" line="76" column="7" bodyfile="libs/render/src/eu/render/material.h" bodystart="76" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultMaterial_1ae3f863846f313ca5a4a7f096d9e29a20" prot="public" static="no" mutable="no">
+      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultCompiledMaterial_1ad52c90271b08e8eb171998f1b9e27001" prot="public" static="no" mutable="no">
         <type>float</type>
-        <definition>float eu::render::DefaultMaterial::emissive_factor</definition>
+        <definition>float eu::render::DefaultCompiledMaterial::emissive_factor</definition>
         <argsstring></argsstring>
         <name>emissive_factor</name>
-        <qualifiedname>eu::render::DefaultMaterial::emissive_factor</qualifiedname>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::emissive_factor</qualifiedname>
         <initializer>= 0.0f</initializer>
         <briefdescription>
         </briefdescription>
@@ -110,12 +110,12 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/material.h" line="77" column="7" bodyfile="libs/render/src/eu/render/material.h" bodystart="77" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultMaterial_1ac57e706496fe7c155871b75b1f3cea57" prot="public" static="no" mutable="no">
+      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultCompiledMaterial_1aef90569232914a0cdfe5a43c18a86a86" prot="public" static="no" mutable="no">
         <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1Texture2d" kindref="compound">Texture2d</ref> &gt;</type>
-        <definition>std::shared_ptr&lt;Texture2d&gt; eu::render::DefaultMaterial::diffuse</definition>
+        <definition>std::shared_ptr&lt;Texture2d&gt; eu::render::DefaultCompiledMaterial::diffuse</definition>
         <argsstring></argsstring>
         <name>diffuse</name>
-        <qualifiedname>eu::render::DefaultMaterial::diffuse</qualifiedname>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::diffuse</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -124,12 +124,12 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/material.h" line="79" column="17" bodyfile="libs/render/src/eu/render/material.h" bodystart="79" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultMaterial_1ab1ede13076d0c304ce21cb80244453d5" prot="public" static="no" mutable="no">
+      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultCompiledMaterial_1ab5a9824adc02bb8ba0aba35809a50f8d" prot="public" static="no" mutable="no">
         <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1Texture2d" kindref="compound">Texture2d</ref> &gt;</type>
-        <definition>std::shared_ptr&lt;Texture2d&gt; eu::render::DefaultMaterial::specular</definition>
+        <definition>std::shared_ptr&lt;Texture2d&gt; eu::render::DefaultCompiledMaterial::specular</definition>
         <argsstring></argsstring>
         <name>specular</name>
-        <qualifiedname>eu::render::DefaultMaterial::specular</qualifiedname>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::specular</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -138,12 +138,12 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/material.h" line="80" column="17" bodyfile="libs/render/src/eu/render/material.h" bodystart="80" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultMaterial_1afad6d19a0a789d92b7a3e896267785d7" prot="public" static="no" mutable="no">
+      <memberdef kind="variable" id="structeu_1_1render_1_1DefaultCompiledMaterial_1a68dd8e307d6913da8aac9100b8e56468" prot="public" static="no" mutable="no">
         <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1Texture2d" kindref="compound">Texture2d</ref> &gt;</type>
-        <definition>std::shared_ptr&lt;Texture2d&gt; eu::render::DefaultMaterial::emissive</definition>
+        <definition>std::shared_ptr&lt;Texture2d&gt; eu::render::DefaultCompiledMaterial::emissive</definition>
         <argsstring></argsstring>
         <name>emissive</name>
-        <qualifiedname>eu::render::DefaultMaterial::emissive</qualifiedname>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::emissive</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -154,12 +154,12 @@
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
-      <memberdef kind="function" id="structeu_1_1render_1_1DefaultMaterial_1a9942b610f754d6999b04b98fa66f414f" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="structeu_1_1render_1_1DefaultCompiledMaterial_1ae717fd430ba9199f83c384d4ffffe5fc" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
         <type></type>
-        <definition>eu::render::DefaultMaterial::DefaultMaterial</definition>
+        <definition>eu::render::DefaultCompiledMaterial::DefaultCompiledMaterial</definition>
         <argsstring>(const ShaderResource &amp;resource)</argsstring>
-        <name>DefaultMaterial</name>
-        <qualifiedname>eu::render::DefaultMaterial::DefaultMaterial</qualifiedname>
+        <name>DefaultCompiledMaterial</name>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::DefaultCompiledMaterial</qualifiedname>
         <param>
           <type>const <ref refid="structeu_1_1render_1_1ShaderResource" kindref="compound">ShaderResource</ref> &amp;</type>
           <declname>resource</declname>
@@ -172,13 +172,13 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/material.h" line="83" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="structeu_1_1render_1_1DefaultMaterial_1a0430a4d529ea1c9c3eeaafc0aa68300d" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+      <memberdef kind="function" id="structeu_1_1render_1_1DefaultCompiledMaterial_1a3c8265f5b5643612c2a5ab6d74a8a576" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
-        <definition>void eu::render::DefaultMaterial::use_shader</definition>
+        <definition>void eu::render::DefaultCompiledMaterial::use_shader</definition>
         <argsstring>(const RenderContext &amp;) override</argsstring>
         <name>use_shader</name>
-        <qualifiedname>eu::render::DefaultMaterial::use_shader</qualifiedname>
-        <reimplements refid="structeu_1_1render_1_1Material_1a325f01a7e9603d6cffc21e9f0eb254a5">use_shader</reimplements>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::use_shader</qualifiedname>
+        <reimplements refid="structeu_1_1render_1_1CompiledMaterial_1afec178df7d23558c8837eeec3d638961">use_shader</reimplements>
         <param>
           <type>const <ref refid="structeu_1_1render_1_1RenderContext" kindref="compound">RenderContext</ref> &amp;</type>
         </param>
@@ -190,13 +190,13 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/material.h" line="84" column="6"/>
       </memberdef>
-      <memberdef kind="function" id="structeu_1_1render_1_1DefaultMaterial_1abba8c69c26d675530cca2be97c3e5f7e" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+      <memberdef kind="function" id="structeu_1_1render_1_1DefaultCompiledMaterial_1a8d4fa58f841ff2fddd1bcc012f012194" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
-        <definition>void eu::render::DefaultMaterial::set_uniforms</definition>
+        <definition>void eu::render::DefaultCompiledMaterial::set_uniforms</definition>
         <argsstring>(const RenderContext &amp;, const CompiledCamera &amp;, const std::optional&lt; m4 &gt; &amp;) override</argsstring>
         <name>set_uniforms</name>
-        <qualifiedname>eu::render::DefaultMaterial::set_uniforms</qualifiedname>
-        <reimplements refid="structeu_1_1render_1_1Material_1a7b05f68f4ecd3e6db3c4075f021ffdde">set_uniforms</reimplements>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::set_uniforms</qualifiedname>
+        <reimplements refid="structeu_1_1render_1_1CompiledMaterial_1ab4d3edb9b4e6c867c1e6d7a4079b8be0">set_uniforms</reimplements>
         <param>
           <type>const <ref refid="structeu_1_1render_1_1RenderContext" kindref="compound">RenderContext</ref> &amp;</type>
         </param>
@@ -214,13 +214,13 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/material.h" line="85" column="6"/>
       </memberdef>
-      <memberdef kind="function" id="structeu_1_1render_1_1DefaultMaterial_1a929fd9fe39a8017cc7e9bb771b795890" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+      <memberdef kind="function" id="structeu_1_1render_1_1DefaultCompiledMaterial_1a4aea745f5689086db78555e5287fb67c" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
-        <definition>void eu::render::DefaultMaterial::bind_textures</definition>
+        <definition>void eu::render::DefaultCompiledMaterial::bind_textures</definition>
         <argsstring>(const RenderContext &amp;, State *states, Assets *assets) override</argsstring>
         <name>bind_textures</name>
-        <qualifiedname>eu::render::DefaultMaterial::bind_textures</qualifiedname>
-        <reimplements refid="structeu_1_1render_1_1Material_1a23b81c117a9571b1d1cedf2844b5a723">bind_textures</reimplements>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::bind_textures</qualifiedname>
+        <reimplements refid="structeu_1_1render_1_1CompiledMaterial_1a8db10f7666b0f1aa6c0d9b355b25bbd5">bind_textures</reimplements>
         <param>
           <type>const <ref refid="structeu_1_1render_1_1RenderContext" kindref="compound">RenderContext</ref> &amp;</type>
         </param>
@@ -240,13 +240,13 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/material.h" line="86" column="6"/>
       </memberdef>
-      <memberdef kind="function" id="structeu_1_1render_1_1DefaultMaterial_1ae4a9c487803a6702d3c68046ec213c6e" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+      <memberdef kind="function" id="structeu_1_1render_1_1DefaultCompiledMaterial_1a4a39062fe38189650ad945eda47dcc20" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
-        <definition>void eu::render::DefaultMaterial::apply_lights</definition>
+        <definition>void eu::render::DefaultCompiledMaterial::apply_lights</definition>
         <argsstring>(const RenderContext &amp;, const Lights &amp;lights, const RenderSettings &amp;settings, State *states, Assets *assets) override</argsstring>
         <name>apply_lights</name>
-        <qualifiedname>eu::render::DefaultMaterial::apply_lights</qualifiedname>
-        <reimplements refid="structeu_1_1render_1_1Material_1a59a0ebddb44e35a16984bd419ab8f1d8">apply_lights</reimplements>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::apply_lights</qualifiedname>
+        <reimplements refid="structeu_1_1render_1_1CompiledMaterial_1affa65bd79daa45a5000a30ef2368f013">apply_lights</reimplements>
         <param>
           <type>const <ref refid="structeu_1_1render_1_1RenderContext" kindref="compound">RenderContext</ref> &amp;</type>
         </param>
@@ -274,13 +274,13 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/material.h" line="87" column="6"/>
       </memberdef>
-      <memberdef kind="function" id="structeu_1_1render_1_1DefaultMaterial_1a9d235d710f04a15134169dc06e6608c6" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="virtual">
+      <memberdef kind="function" id="structeu_1_1render_1_1DefaultCompiledMaterial_1a2843768ae21a9440f0e4c4291ab89b3c" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="virtual">
         <type>bool</type>
-        <definition>bool eu::render::DefaultMaterial::is_transparent</definition>
+        <definition>bool eu::render::DefaultCompiledMaterial::is_transparent</definition>
         <argsstring>() const override</argsstring>
         <name>is_transparent</name>
-        <qualifiedname>eu::render::DefaultMaterial::is_transparent</qualifiedname>
-        <reimplements refid="structeu_1_1render_1_1Material_1a45e3c1b8ecea18d45382cbaee7a2a890">is_transparent</reimplements>
+        <qualifiedname>eu::render::DefaultCompiledMaterial::is_transparent</qualifiedname>
+        <reimplements refid="structeu_1_1render_1_1CompiledMaterial_1aed3b15497f1e6bd6a1eca1e1ca838290">is_transparent</reimplements>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -296,15 +296,15 @@
     <detaileddescription>
     </detaileddescription>
     <inheritancegraph>
+      <node id="2">
+        <label>eu::render::CompiledMaterial</label>
+        <link refid="structeu_1_1render_1_1CompiledMaterial"/>
+      </node>
       <node id="1">
-        <label>eu::render::DefaultMaterial</label>
-        <link refid="structeu_1_1render_1_1DefaultMaterial"/>
+        <label>eu::render::DefaultCompiledMaterial</label>
+        <link refid="structeu_1_1render_1_1DefaultCompiledMaterial"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
-      </node>
-      <node id="2">
-        <label>eu::render::Material</label>
-        <link refid="structeu_1_1render_1_1Material"/>
       </node>
     </inheritancegraph>
     <collaborationgraph>
@@ -316,9 +316,13 @@
         <label>eu::core::CompiledGeomVertexAttributes</label>
         <link refid="structeu_1_1core_1_1CompiledGeomVertexAttributes"/>
       </node>
+      <node id="2">
+        <label>eu::render::CompiledMaterial</label>
+        <link refid="structeu_1_1render_1_1CompiledMaterial"/>
+      </node>
       <node id="1">
-        <label>eu::render::DefaultMaterial</label>
-        <link refid="structeu_1_1render_1_1DefaultMaterial"/>
+        <label>eu::render::DefaultCompiledMaterial</label>
+        <link refid="structeu_1_1render_1_1DefaultCompiledMaterial"/>
         <childnode refid="2" relation="public-inheritance">
         </childnode>
         <childnode refid="3" relation="usage">
@@ -359,10 +363,6 @@
           <edgelabel>transparency_shader</edgelabel>
         </childnode>
       </node>
-      <node id="2">
-        <label>eu::render::Material</label>
-        <link refid="structeu_1_1render_1_1Material"/>
-      </node>
       <node id="6">
         <label>eu::render::Uniform</label>
         <link refid="structeu_1_1render_1_1Uniform"/>
@@ -370,28 +370,28 @@
     </collaborationgraph>
     <location file="libs/render/src/eu/render/material.h" line="68" column="1" bodyfile="libs/render/src/eu/render/material.h" bodystart="69" bodyend="92"/>
     <listofallmembers>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1a28be7abc0abf28bda351a50710a93b0c" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>alpha</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1a7937c9e3f16f45f9826b53996a0ef7d0" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>ambient_tint</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1ae4a9c487803a6702d3c68046ec213c6e" prot="public" virt="virtual"><scope>eu::render::DefaultMaterial</scope><name>apply_lights</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1a929fd9fe39a8017cc7e9bb771b795890" prot="public" virt="virtual"><scope>eu::render::DefaultMaterial</scope><name>bind_textures</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1a632c1ca1a575723c131385a289c82897" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>color</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1a9942b610f754d6999b04b98fa66f414f" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>DefaultMaterial</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1ac57e706496fe7c155871b75b1f3cea57" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>diffuse</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1afad6d19a0a789d92b7a3e896267785d7" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>emissive</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1ae3f863846f313ca5a4a7f096d9e29a20" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>emissive_factor</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1a9d235d710f04a15134169dc06e6608c6" prot="public" virt="virtual"><scope>eu::render::DefaultMaterial</scope><name>is_transparent</name></member>
-      <member refid="structeu_1_1render_1_1Material_1a680406838f5b21bdc9f1d80fc190cbbd" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>Material</name></member>
-      <member refid="structeu_1_1render_1_1Material_1a2b426cefb75e12b5c92bcb1378191957" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>Material</name></member>
-      <member refid="structeu_1_1render_1_1Material_1ae385dc6d4e1c6869298cd2754bffaac7" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>Material</name></member>
-      <member refid="structeu_1_1render_1_1Material_1a6b6d741f4de5ffdea3e294754d95d0e5" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>operator=</name></member>
-      <member refid="structeu_1_1render_1_1Material_1a3e7a219eb20e025dedbade99543f6abd" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>operator=</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1abba8c69c26d675530cca2be97c3e5f7e" prot="public" virt="virtual"><scope>eu::render::DefaultMaterial</scope><name>set_uniforms</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1af6584f766fa6c888870dd9cf09d8fed1" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>shader_container</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1a1bca0fe1fd4b61092bea8fea467fd486" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>shininess</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1ab1ede13076d0c304ce21cb80244453d5" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>specular</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1a0878dc168d16d11bc2d62f08866f67b7" prot="public" virt="non-virtual"><scope>eu::render::DefaultMaterial</scope><name>specular_color</name></member>
-      <member refid="structeu_1_1render_1_1DefaultMaterial_1a0430a4d529ea1c9c3eeaafc0aa68300d" prot="public" virt="virtual"><scope>eu::render::DefaultMaterial</scope><name>use_shader</name></member>
-      <member refid="structeu_1_1render_1_1Material_1a8299e4a79dbbcb21d8cd76ab55e9a96f" prot="public" virt="virtual"><scope>eu::render::DefaultMaterial</scope><name>~Material</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a11650b2a0e932b3be4f5d7ef8acdea76" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>alpha</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a33f0a2404bca63b2225a71936b6e9926" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>ambient_tint</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a4a39062fe38189650ad945eda47dcc20" prot="public" virt="virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>apply_lights</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a4aea745f5689086db78555e5287fb67c" prot="public" virt="virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>bind_textures</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a5cef357569cb2e531cc019ff303cea18" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>color</name></member>
+      <member refid="structeu_1_1render_1_1CompiledMaterial_1aa872acda7f9ad608ef6965eb81d3e7c2" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>CompiledMaterial</name></member>
+      <member refid="structeu_1_1render_1_1CompiledMaterial_1a3df372fd05bc5aa9f171331e4aa1823e" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>CompiledMaterial</name></member>
+      <member refid="structeu_1_1render_1_1CompiledMaterial_1a6d89c1e00968c245dbb0745ee6575973" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>CompiledMaterial</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1ae717fd430ba9199f83c384d4ffffe5fc" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>DefaultCompiledMaterial</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1aef90569232914a0cdfe5a43c18a86a86" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>diffuse</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a68dd8e307d6913da8aac9100b8e56468" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>emissive</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1ad52c90271b08e8eb171998f1b9e27001" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>emissive_factor</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a2843768ae21a9440f0e4c4291ab89b3c" prot="public" virt="virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>is_transparent</name></member>
+      <member refid="structeu_1_1render_1_1CompiledMaterial_1a411b9b43d0f30d70df3ff49670dbbfa0" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>operator=</name></member>
+      <member refid="structeu_1_1render_1_1CompiledMaterial_1aabf944921d1f990e4e952399d2a892ef" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>operator=</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a8d4fa58f841ff2fddd1bcc012f012194" prot="public" virt="virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>set_uniforms</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a770385ea852d05fa1b4ada89ca6cba99" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>shader_container</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a1c9f715f673803d75e6f83f6c1ae94f7" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>shininess</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1ab5a9824adc02bb8ba0aba35809a50f8d" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>specular</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1ab48f6be0776909e2c1c6fd982cf01098" prot="public" virt="non-virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>specular_color</name></member>
+      <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a3c8265f5b5643612c2a5ab6d74a8a576" prot="public" virt="virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>use_shader</name></member>
+      <member refid="structeu_1_1render_1_1CompiledMaterial_1aacb5d44ccd0a29c15076540f616783d2" prot="public" virt="virtual"><scope>eu::render::DefaultCompiledMaterial</scope><name>~CompiledMaterial</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

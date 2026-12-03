@@ -18,9 +18,9 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/world.h" line="110" column="17" bodyfile="libs/render/src/eu/render/world.h" bodystart="110" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="structeu_1_1render_1_1MeshInstance__TransformInstanced_1aa50253ec514fe9b4953464b4bab6ca35" prot="public" static="no" mutable="no">
-        <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1Material" kindref="compound">Material</ref> &gt;</type>
-        <definition>std::shared_ptr&lt;Material&gt; eu::render::MeshInstance_TransformInstanced::material</definition>
+      <memberdef kind="variable" id="structeu_1_1render_1_1MeshInstance__TransformInstanced_1a6ffaccaae40c515bb6a6665af171ddd0" prot="public" static="no" mutable="no">
+        <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1CompiledMaterial" kindref="compound">CompiledMaterial</ref> &gt;</type>
+        <definition>std::shared_ptr&lt;CompiledMaterial&gt; eu::render::MeshInstance_TransformInstanced::material</definition>
         <argsstring></argsstring>
         <name>material</name>
         <qualifiedname>eu::render::MeshInstance_TransformInstanced::material</qualifiedname>
@@ -55,7 +55,7 @@
     <location file="libs/render/src/eu/render/world.h" line="108" column="1" bodyfile="libs/render/src/eu/render/world.h" bodystart="109" bodyend="116"/>
     <listofallmembers>
       <member refid="structeu_1_1render_1_1MeshInstance__TransformInstanced_1ac9c9ecf920b69cd2b787d7dccc350546" prot="public" virt="non-virtual"><scope>eu::render::MeshInstance_TransformInstanced</scope><name>geom</name></member>
-      <member refid="structeu_1_1render_1_1MeshInstance__TransformInstanced_1aa50253ec514fe9b4953464b4bab6ca35" prot="public" virt="non-virtual"><scope>eu::render::MeshInstance_TransformInstanced</scope><name>material</name></member>
+      <member refid="structeu_1_1render_1_1MeshInstance__TransformInstanced_1a6ffaccaae40c515bb6a6665af171ddd0" prot="public" virt="non-virtual"><scope>eu::render::MeshInstance_TransformInstanced</scope><name>material</name></member>
       <member refid="structeu_1_1render_1_1MeshInstance__TransformInstanced_1aa7d1f854a0d580081c42be8f856eef4c" prot="public" virt="non-virtual"><scope>eu::render::MeshInstance_TransformInstanced</scope><name>world_from_locals</name></member>
     </listofallmembers>
   </compounddef>

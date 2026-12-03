@@ -212,6 +212,19 @@
     <member refid="structeu_1_1core_1_1CompiledGeomVertexAttributes_1ab6781014e474c6070a0f4d9bb2dd91f4" kind="variable"><name>elements</name></member>
     <member refid="structeu_1_1core_1_1CompiledGeomVertexAttributes_1ab4ec3964f65f5612e9cce7e5bdb05f24" kind="variable"><name>debug_types</name></member>
   </compound>
+  <compound refid="structeu_1_1render_1_1CompiledMaterial" kind="struct"><name>eu::render::CompiledMaterial</name>
+    <member refid="structeu_1_1render_1_1CompiledMaterial_1aa872acda7f9ad608ef6965eb81d3e7c2" kind="function"><name>CompiledMaterial</name></member>
+    <member refid="structeu_1_1render_1_1CompiledMaterial_1aacb5d44ccd0a29c15076540f616783d2" kind="function"><name>~CompiledMaterial</name></member>
+    <member refid="structeu_1_1render_1_1CompiledMaterial_1a3df372fd05bc5aa9f171331e4aa1823e" kind="function"><name>CompiledMaterial</name></member>
+    <member refid="structeu_1_1render_1_1CompiledMaterial_1a6d89c1e00968c245dbb0745ee6575973" kind="function"><name>CompiledMaterial</name></member>
+    <member refid="structeu_1_1render_1_1CompiledMaterial_1a411b9b43d0f30d70df3ff49670dbbfa0" kind="function"><name>operator=</name></member>
+    <member refid="structeu_1_1render_1_1CompiledMaterial_1aabf944921d1f990e4e952399d2a892ef" kind="function"><name>operator=</name></member>
+    <member refid="structeu_1_1render_1_1CompiledMaterial_1afec178df7d23558c8837eeec3d638961" kind="function"><name>use_shader</name></member>
+    <member refid="structeu_1_1render_1_1CompiledMaterial_1ab4d3edb9b4e6c867c1e6d7a4079b8be0" kind="function"><name>set_uniforms</name></member>
+    <member refid="structeu_1_1render_1_1CompiledMaterial_1a8db10f7666b0f1aa6c0d9b355b25bbd5" kind="function"><name>bind_textures</name></member>
+    <member refid="structeu_1_1render_1_1CompiledMaterial_1affa65bd79daa45a5000a30ef2368f013" kind="function"><name>apply_lights</name></member>
+    <member refid="structeu_1_1render_1_1CompiledMaterial_1aed3b15497f1e6bd6a1eca1e1ca838290" kind="function"><name>is_transparent</name></member>
+  </compound>
   <compound refid="structeu_1_1render_1_1CompiledMesh" kind="struct"><name>eu::render::CompiledMesh</name>
     <member refid="structeu_1_1render_1_1CompiledMesh_1a51491f7e62e8a4c4e0c3edbfd021b2d3" kind="variable"><name>meshes</name></member>
   </compound>
@@ -259,23 +272,23 @@
     <member refid="structeu_1_1render_1_1DebugRender_1ad8b11606896a0faefbfcb98b96c36c30" kind="variable"><name>lines</name></member>
     <member refid="structeu_1_1render_1_1DebugRender_1a2be19195507063c5b805eeba7f192573" kind="function"><name>add_line</name></member>
   </compound>
-  <compound refid="structeu_1_1render_1_1DefaultMaterial" kind="struct"><name>eu::render::DefaultMaterial</name>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1af6584f766fa6c888870dd9cf09d8fed1" kind="variable"><name>shader_container</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1a632c1ca1a575723c131385a289c82897" kind="variable"><name>color</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1a28be7abc0abf28bda351a50710a93b0c" kind="variable"><name>alpha</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1a7937c9e3f16f45f9826b53996a0ef7d0" kind="variable"><name>ambient_tint</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1a0878dc168d16d11bc2d62f08866f67b7" kind="variable"><name>specular_color</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1a1bca0fe1fd4b61092bea8fea467fd486" kind="variable"><name>shininess</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1ae3f863846f313ca5a4a7f096d9e29a20" kind="variable"><name>emissive_factor</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1ac57e706496fe7c155871b75b1f3cea57" kind="variable"><name>diffuse</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1ab1ede13076d0c304ce21cb80244453d5" kind="variable"><name>specular</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1afad6d19a0a789d92b7a3e896267785d7" kind="variable"><name>emissive</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1a9942b610f754d6999b04b98fa66f414f" kind="function"><name>DefaultMaterial</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1a0430a4d529ea1c9c3eeaafc0aa68300d" kind="function"><name>use_shader</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1abba8c69c26d675530cca2be97c3e5f7e" kind="function"><name>set_uniforms</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1a929fd9fe39a8017cc7e9bb771b795890" kind="function"><name>bind_textures</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1ae4a9c487803a6702d3c68046ec213c6e" kind="function"><name>apply_lights</name></member>
-    <member refid="structeu_1_1render_1_1DefaultMaterial_1a9d235d710f04a15134169dc06e6608c6" kind="function"><name>is_transparent</name></member>
+  <compound refid="structeu_1_1render_1_1DefaultCompiledMaterial" kind="struct"><name>eu::render::DefaultCompiledMaterial</name>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a770385ea852d05fa1b4ada89ca6cba99" kind="variable"><name>shader_container</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a5cef357569cb2e531cc019ff303cea18" kind="variable"><name>color</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a11650b2a0e932b3be4f5d7ef8acdea76" kind="variable"><name>alpha</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a33f0a2404bca63b2225a71936b6e9926" kind="variable"><name>ambient_tint</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1ab48f6be0776909e2c1c6fd982cf01098" kind="variable"><name>specular_color</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a1c9f715f673803d75e6f83f6c1ae94f7" kind="variable"><name>shininess</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1ad52c90271b08e8eb171998f1b9e27001" kind="variable"><name>emissive_factor</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1aef90569232914a0cdfe5a43c18a86a86" kind="variable"><name>diffuse</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1ab5a9824adc02bb8ba0aba35809a50f8d" kind="variable"><name>specular</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a68dd8e307d6913da8aac9100b8e56468" kind="variable"><name>emissive</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1ae717fd430ba9199f83c384d4ffffe5fc" kind="function"><name>DefaultCompiledMaterial</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a3c8265f5b5643612c2a5ab6d74a8a576" kind="function"><name>use_shader</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a8d4fa58f841ff2fddd1bcc012f012194" kind="function"><name>set_uniforms</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a4aea745f5689086db78555e5287fb67c" kind="function"><name>bind_textures</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a4a39062fe38189650ad945eda47dcc20" kind="function"><name>apply_lights</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a2843768ae21a9440f0e4c4291ab89b3c" kind="function"><name>is_transparent</name></member>
   </compound>
   <compound refid="structeu_1_1Defer" kind="struct"><name>eu::Defer</name>
     <member refid="structeu_1_1Defer_1a0072bd69221ca4c10fee902cf1220147" kind="variable"><name>defer</name></member>
@@ -815,19 +828,6 @@
     <member refid="structeu_1_1m4_1aabdfaa21b0e4235527aeb55c5ae6520a" kind="function"><name>m4</name></member>
     <member refid="structeu_1_1m4_1a62fa0da192dbb86ce59e53575bda7d86" kind="function"><name>m4</name></member>
   </compound>
-  <compound refid="structeu_1_1render_1_1Material" kind="struct"><name>eu::render::Material</name>
-    <member refid="structeu_1_1render_1_1Material_1a680406838f5b21bdc9f1d80fc190cbbd" kind="function"><name>Material</name></member>
-    <member refid="structeu_1_1render_1_1Material_1a8299e4a79dbbcb21d8cd76ab55e9a96f" kind="function"><name>~Material</name></member>
-    <member refid="structeu_1_1render_1_1Material_1a2b426cefb75e12b5c92bcb1378191957" kind="function"><name>Material</name></member>
-    <member refid="structeu_1_1render_1_1Material_1ae385dc6d4e1c6869298cd2754bffaac7" kind="function"><name>Material</name></member>
-    <member refid="structeu_1_1render_1_1Material_1a6b6d741f4de5ffdea3e294754d95d0e5" kind="function"><name>operator=</name></member>
-    <member refid="structeu_1_1render_1_1Material_1a3e7a219eb20e025dedbade99543f6abd" kind="function"><name>operator=</name></member>
-    <member refid="structeu_1_1render_1_1Material_1a325f01a7e9603d6cffc21e9f0eb254a5" kind="function"><name>use_shader</name></member>
-    <member refid="structeu_1_1render_1_1Material_1a7b05f68f4ecd3e6db3c4075f021ffdde" kind="function"><name>set_uniforms</name></member>
-    <member refid="structeu_1_1render_1_1Material_1a23b81c117a9571b1d1cedf2844b5a723" kind="function"><name>bind_textures</name></member>
-    <member refid="structeu_1_1render_1_1Material_1a59a0ebddb44e35a16984bd419ab8f1d8" kind="function"><name>apply_lights</name></member>
-    <member refid="structeu_1_1render_1_1Material_1a45e3c1b8ecea18d45382cbaee7a2a890" kind="function"><name>is_transparent</name></member>
-  </compound>
   <compound refid="structeu_1_1MemoryChunk" kind="struct"><name>eu::MemoryChunk</name>
     <member refid="structeu_1_1MemoryChunk_1a8c7c0209dff1feb9012f38a09e758293" kind="variable"><name>bytes</name></member>
     <member refid="structeu_1_1MemoryChunk_1a45d461d57a9faefd9acb0adfd729f70c" kind="variable"><name>size</name></member>
@@ -844,7 +844,7 @@
   </compound>
   <compound refid="structeu_1_1render_1_1MeshInstance" kind="struct"><name>eu::render::MeshInstance</name>
     <member refid="structeu_1_1render_1_1MeshInstance_1a01bc5c4aa1b9709e00c5a713388d792f" kind="variable"><name>geom</name></member>
-    <member refid="structeu_1_1render_1_1MeshInstance_1aa927ffc7b4c619b6301210986779fab4" kind="variable"><name>material</name></member>
+    <member refid="structeu_1_1render_1_1MeshInstance_1a408c145e4dbbc1c852f9fe78897f3e00" kind="variable"><name>material</name></member>
     <member refid="structeu_1_1render_1_1MeshInstance_1a4ae6b9664ad0a47eedd135e141ca8577" kind="variable"><name>outline</name></member>
     <member refid="structeu_1_1render_1_1MeshInstance_1a48219f187a6f783cf939efede7a3b0e8" kind="variable"><name>transform</name></member>
     <member refid="structeu_1_1render_1_1MeshInstance_1a3c0cdc27bbce8bdeb1e9228593bf5dee" kind="variable"><name>billboarding</name></member>
@@ -852,13 +852,13 @@
   </compound>
   <compound refid="structeu_1_1render_1_1MeshInstance__TransformInstanced" kind="struct"><name>eu::render::MeshInstance_TransformInstanced</name>
     <member refid="structeu_1_1render_1_1MeshInstance__TransformInstanced_1ac9c9ecf920b69cd2b787d7dccc350546" kind="variable"><name>geom</name></member>
-    <member refid="structeu_1_1render_1_1MeshInstance__TransformInstanced_1aa50253ec514fe9b4953464b4bab6ca35" kind="variable"><name>material</name></member>
+    <member refid="structeu_1_1render_1_1MeshInstance__TransformInstanced_1a6ffaccaae40c515bb6a6665af171ddd0" kind="variable"><name>material</name></member>
     <member refid="structeu_1_1render_1_1MeshInstance__TransformInstanced_1aa7d1f854a0d580081c42be8f856eef4c" kind="variable"><name>world_from_locals</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1MeshInWorld" kind="struct"><name>eu::render::MeshInWorld</name>
     <member refid="structeu_1_1render_1_1MeshInWorld_1a9ddb177c0d2cbee582a7edd714c7c047" kind="variable"><name>compiled_mesh</name></member>
     <member refid="structeu_1_1render_1_1MeshInWorld_1ad7f92b57f159adb8ee00534af5f86d5d" kind="variable"><name>meshes</name></member>
-    <member refid="structeu_1_1render_1_1MeshInWorld_1aca74a6313f10a1c602be5858c45b643f" kind="function"><name>add_to_world</name></member>
+    <member refid="structeu_1_1render_1_1MeshInWorld_1a63018690fd9e092d76b42ac1110d4d80" kind="function"><name>add_to_world</name></member>
     <member refid="structeu_1_1render_1_1MeshInWorld_1aa35fde2fc8055e5bc33ba28d9aa43147" kind="function"><name>set_transform</name></member>
   </compound>
   <compound refid="structeu_1_1n2" kind="struct"><name>eu::n2</name>
@@ -1151,8 +1151,8 @@
     <member refid="structeu_1_1render_1_1Renderer_1a8725dc405821dd20c6e3d168c3fe0db7" kind="function"><name>Renderer</name></member>
     <member refid="structeu_1_1render_1_1Renderer_1ae4b6bfdf39ba8a4c1ae74366a659eca4" kind="function"><name>operator=</name></member>
     <member refid="structeu_1_1render_1_1Renderer_1afe4100a7fd35f7ab4d3aa71b2cd5c370" kind="function"><name>operator=</name></member>
-    <member refid="structeu_1_1render_1_1Renderer_1a48c61e596ec3b70086b2350b2994a5bd" kind="function"><name>make_unlit_material</name></member>
-    <member refid="structeu_1_1render_1_1Renderer_1a4d493a1c79a32e0f663ef4142a38075a" kind="function"><name>make_default_material</name></member>
+    <member refid="structeu_1_1render_1_1Renderer_1ad3bf42bdadc64df2aed8a5f3a28d5ce1" kind="function"><name>make_unlit_material</name></member>
+    <member refid="structeu_1_1render_1_1Renderer_1a47351ff9784a26f20f26630a1585f41c" kind="function"><name>make_default_material</name></member>
     <member refid="structeu_1_1render_1_1Renderer_1a5e14a019529bc30d1cf222ea78ab6f56" kind="function"><name>unlit_geom_layout</name></member>
     <member refid="structeu_1_1render_1_1Renderer_1a4a832ca6cb425e046826cdaf1bdbc2da" kind="function"><name>default_geom_layout</name></member>
     <member refid="structeu_1_1render_1_1Renderer_1a5a8a427e91e67011a7651c7af5530c22" kind="function"><name>make_skybox</name></member>
@@ -1506,17 +1506,17 @@
     <member refid="structeu_1_1core_1_1UniformProp_1a26e26fd4043ce2e2524d2f7c19956498" kind="variable"><name>name</name></member>
     <member refid="structeu_1_1core_1_1UniformProp_1af5634f781cc01c4cb2aeb5b6bc2844db" kind="variable"><name>array_count</name></member>
   </compound>
-  <compound refid="structeu_1_1render_1_1UnlitMaterial" kind="struct"><name>eu::render::UnlitMaterial</name>
-    <member refid="structeu_1_1render_1_1UnlitMaterial_1a5a5ecef64d7f5ef71ab1e24163c7ffed" kind="variable"><name>shader_container</name></member>
-    <member refid="structeu_1_1render_1_1UnlitMaterial_1af16afdb2caa7536fada3a65b665dd573" kind="variable"><name>color</name></member>
-    <member refid="structeu_1_1render_1_1UnlitMaterial_1a2ce1b6508956c85215e84cb88088228f" kind="variable"><name>alpha</name></member>
-    <member refid="structeu_1_1render_1_1UnlitMaterial_1acbfcdeb0d2d89c6587f403e6d0da2975" kind="variable"><name>texture</name></member>
-    <member refid="structeu_1_1render_1_1UnlitMaterial_1a616c095fbc3a5314e4e471694af37693" kind="function"><name>UnlitMaterial</name></member>
-    <member refid="structeu_1_1render_1_1UnlitMaterial_1a4c32dd6f7b741944a7d0492a8ba022b5" kind="function"><name>use_shader</name></member>
-    <member refid="structeu_1_1render_1_1UnlitMaterial_1a6706e7d934347aa760cf059582c21e3e" kind="function"><name>set_uniforms</name></member>
-    <member refid="structeu_1_1render_1_1UnlitMaterial_1a76b614a7b48f562380356bbcee6c9950" kind="function"><name>bind_textures</name></member>
-    <member refid="structeu_1_1render_1_1UnlitMaterial_1a9dd9e58dc7950f3bbb1a3c961bc7d401" kind="function"><name>apply_lights</name></member>
-    <member refid="structeu_1_1render_1_1UnlitMaterial_1a488b9e1b45502c31c3150f4ea420e0db" kind="function"><name>is_transparent</name></member>
+  <compound refid="structeu_1_1render_1_1UnlitCompiledMaterial" kind="struct"><name>eu::render::UnlitCompiledMaterial</name>
+    <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a589ae6219c48ad9207db15d55a849244" kind="variable"><name>shader_container</name></member>
+    <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1acd3906e234e502662eb22e417322e296" kind="variable"><name>color</name></member>
+    <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a3ad5aaffeed6e82b7303b1e583e48da2" kind="variable"><name>alpha</name></member>
+    <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a76dbb0f234048f30ba18aaacd08f4b1f" kind="variable"><name>texture</name></member>
+    <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a345966250ae3dde06d897d1163819180" kind="function"><name>UnlitCompiledMaterial</name></member>
+    <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a9dd9cd1da7f3fde9e748c2f15918ed0b" kind="function"><name>use_shader</name></member>
+    <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1af0dfdaafca15e0fce204168ce15657ea" kind="function"><name>set_uniforms</name></member>
+    <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a5b84b6c3ab47054c75271bcd48266dbb" kind="function"><name>bind_textures</name></member>
+    <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1ae6fb995df57738d4aea91f12ea95e14f" kind="function"><name>apply_lights</name></member>
+    <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a1158024b4b677758ba25b572730b146f" kind="function"><name>is_transparent</name></member>
   </compound>
   <compound refid="structeu_1_1v2" kind="struct"><name>eu::v2</name>
     <member refid="structeu_1_1v2_1acde135631a96d1063a8634ce5e692537" kind="variable"><name>x</name></member>
@@ -2304,8 +2304,8 @@
     <member refid="group__render_1ga9e2d3909a86a1286154f50e1b182aea8" kind="function"><name>compile_geom_with_transform_instance</name></member>
     <member refid="group__render_1gab8f162bec384e0fd82b4237a2bfd32d6" kind="function"><name>transform_from_rotation</name></member>
     <member refid="group__render_1gaf72cbecec8e96155ad5b06f8cfe8ff2e" kind="function"><name>transform_from_billboard</name></member>
-    <member refid="group__render_1ga887131557f85bd92064368dff12f2228" kind="function"><name>make_mesh_instance</name></member>
-    <member refid="group__render_1gab6605e0ec8c53f13f13e69ca1b180497" kind="function"><name>make_mesh_instance</name></member>
+    <member refid="group__render_1ga878aa55172383d3efc4b7c9164e12578" kind="function"><name>make_mesh_instance</name></member>
+    <member refid="group__render_1gada3c334d24e594d8ec52ed9cd39de0dd" kind="function"><name>make_mesh_instance</name></member>
     <member refid="group__render_1ga661feb90f9290f9f983f297d559b7956" kind="function"><name>render_geom</name></member>
     <member refid="group__render_1ga420c8a229e7b1a8eb166df6e7c47abb4" kind="function"><name>render_geom_instanced</name></member>
     <member refid="group__render_1gadd9fe4779c1c20e9cb4a7d044ba7f3f9" kind="function"><name>create_vectors</name></member>
@@ -2783,8 +2783,8 @@
     <member refid="group__render_1ga9e2d3909a86a1286154f50e1b182aea8" kind="function"><name>compile_geom_with_transform_instance</name></member>
     <member refid="group__render_1gab8f162bec384e0fd82b4237a2bfd32d6" kind="function"><name>transform_from_rotation</name></member>
     <member refid="group__render_1gaf72cbecec8e96155ad5b06f8cfe8ff2e" kind="function"><name>transform_from_billboard</name></member>
-    <member refid="group__render_1ga887131557f85bd92064368dff12f2228" kind="function"><name>make_mesh_instance</name></member>
-    <member refid="group__render_1gab6605e0ec8c53f13f13e69ca1b180497" kind="function"><name>make_mesh_instance</name></member>
+    <member refid="group__render_1ga878aa55172383d3efc4b7c9164e12578" kind="function"><name>make_mesh_instance</name></member>
+    <member refid="group__render_1gada3c334d24e594d8ec52ed9cd39de0dd" kind="function"><name>make_mesh_instance</name></member>
     <member refid="group__render_1ga661feb90f9290f9f983f297d559b7956" kind="function"><name>render_geom</name></member>
     <member refid="group__render_1ga420c8a229e7b1a8eb166df6e7c47abb4" kind="function"><name>render_geom_instanced</name></member>
     <member refid="group__render_1gadd9fe4779c1c20e9cb4a7d044ba7f3f9" kind="function"><name>create_vectors</name></member>
