@@ -37,7 +37,7 @@ CompiledGeom_TransformInstance::CompiledGeom_TransformInstance(
 {
 }
 
-std::shared_ptr<MeshInstance> make_mesh_instance(std::shared_ptr<CompiledGeom> geom, std::shared_ptr<Material> mat)
+std::shared_ptr<MeshInstance> make_mesh_instance(std::shared_ptr<CompiledGeom> geom, std::shared_ptr<CompiledMaterial> mat)
 {
 	auto instance = std::make_shared<MeshInstance>();
 	instance->geom = std::move(geom);
@@ -46,7 +46,7 @@ std::shared_ptr<MeshInstance> make_mesh_instance(std::shared_ptr<CompiledGeom> g
 }
 
 std::shared_ptr<MeshInstance_TransformInstanced> make_mesh_instance(
-	std::shared_ptr<CompiledGeom_TransformInstance> geom, std::shared_ptr<Material> mat
+	std::shared_ptr<CompiledGeom_TransformInstance> geom, std::shared_ptr<CompiledMaterial> mat
 )
 {
 	auto instance = std::make_shared<MeshInstance_TransformInstanced>();

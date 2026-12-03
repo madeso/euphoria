@@ -45,8 +45,8 @@ struct Renderer
 	void operator=(const Renderer&) = delete;
 	void operator=(Renderer&&) = delete;
 
-	[[nodiscard]] std::shared_ptr<UnlitMaterial> make_unlit_material() const;
-	[[nodiscard]] std::shared_ptr<DefaultMaterial> make_default_material() const;
+	[[nodiscard]] std::shared_ptr<UnlitCompiledMaterial> make_unlit_material() const;
+	[[nodiscard]] std::shared_ptr<DefaultCompiledMaterial> make_default_material() const;
 
 	[[nodiscard]] core::CompiledGeomVertexAttributes unlit_geom_layout() const;
 	[[nodiscard]] core::CompiledGeomVertexAttributes default_geom_layout() const;

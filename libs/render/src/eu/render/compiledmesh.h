@@ -1,5 +1,7 @@
 #pragma once
 
+// todo(Gustav): remove this API and integrate into main renderer
+
 #include <memory>
 
 #include "eu/core/mesh.h"
@@ -13,7 +15,7 @@ struct Mesh;
 
 namespace eu::render
 {
-struct Material;
+struct CompiledMaterial;
 struct World;
 struct MeshInstance;
 struct CompiledGeom;
@@ -55,7 +57,7 @@ struct MeshInWorld
     std::vector<TransformedMeshInWorld> meshes;
     // std::vector<Material> materials;
 
-    void add_to_world(CompiledMesh* m, World* world, std::shared_ptr<Material> mat);
+    void add_to_world(CompiledMesh* m, World* world, std::shared_ptr<CompiledMaterial> mat);
     void set_transform(const m4& trans);
 };
 

@@ -156,7 +156,7 @@ struct Level
     std::vector<Tile> tiles;
     RotationData rotation_data;
 
-    void load(const std::string& path, render::World* world, std::shared_ptr<render::DefaultMaterial> material, const core::CompiledGeomVertexAttributes& layout)
+    void load(const std::string& path, render::World* world, std::shared_ptr<render::DefaultCompiledMaterial> material, const core::CompiledGeomVertexAttributes& layout)
     {
         // todo(Gustav): this is very hacky but just something so we can play a level
         v3 offset = { 0.0f, 0.0f, 0.0f };
@@ -272,7 +272,7 @@ struct MeshSpatialComponent : runner::SpatialComponent
         car.set_transform(get_transform());
     }
 
-    MeshSpatialComponent(render::CompiledMesh* mesh, render::World* render_world, std::shared_ptr<render::Material> material)
+    MeshSpatialComponent(render::CompiledMesh* mesh, render::World* render_world, std::shared_ptr<render::CompiledMaterial> material)
     {
         car.add_to_world(mesh, render_world, std::move(material));
         update_transform();

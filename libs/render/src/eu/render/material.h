@@ -25,15 +25,15 @@ struct ShaderResource;
 struct RenderContext;
 
 /// Base class for all materials
-struct Material
+struct CompiledMaterial
 {
-	Material() = default;
-	virtual ~Material() = default;
+	CompiledMaterial() = default;
+	virtual ~CompiledMaterial() = default;
 
-	Material(const Material&) = delete;
-	Material(Material&&) = delete;
-	void operator=(const Material&) = delete;
-	void operator=(Material&&) = delete;
+	CompiledMaterial(const CompiledMaterial&) = delete;
+	CompiledMaterial(CompiledMaterial&&) = delete;
+	void operator=(const CompiledMaterial&) = delete;
+	void operator=(CompiledMaterial&&) = delete;
 
 	virtual void use_shader(const RenderContext&) = 0;
 	virtual void set_uniforms(const RenderContext&, const CompiledCamera&, const std::optional<m4>&) = 0;
@@ -46,14 +46,14 @@ struct Material
 };
 
 /// A unlit (or fully lit) material, not affected by light.
-struct UnlitMaterial : Material
+struct UnlitCompiledMaterial : CompiledMaterial
 {
 	const LoadedShader_Unlit_Container* shader_container;
 	Rgb color = colors::white;
 	float alpha = 1.0f;
 	std::shared_ptr<Texture2d> texture;
 
-	explicit UnlitMaterial(const ShaderResource& resource);
+	explicit UnlitCompiledMaterial(const ShaderResource& resource);
 	void use_shader(const RenderContext&) override;
 	void set_uniforms(const RenderContext&, const CompiledCamera&, const std::optional<m4>&) override;
 	void bind_textures(const RenderContext&, State* states, Assets* assets) override;
@@ -65,7 +65,7 @@ struct UnlitMaterial : Material
 };
 
 /// A material affected by light.
-struct DefaultMaterial : Material
+struct DefaultCompiledMaterial : CompiledMaterial
 {
 	const LoadedShader_Default_Container* shader_container = nullptr;
 	Rgb color = colors::white;
@@ -80,7 +80,7 @@ struct DefaultMaterial : Material
 	std::shared_ptr<Texture2d> specular;
 	std::shared_ptr<Texture2d> emissive;
 
-	explicit DefaultMaterial(const ShaderResource& resource);
+	explicit DefaultCompiledMaterial(const ShaderResource& resource);
 	void use_shader(const RenderContext&) override;
 	void set_uniforms(const RenderContext&, const CompiledCamera&, const std::optional<m4>&) override;
 	void bind_textures(const RenderContext&, State* states, Assets* assets) override;

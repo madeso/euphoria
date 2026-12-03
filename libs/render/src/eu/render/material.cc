@@ -68,12 +68,12 @@ namespace internal
 namespace eu::render
 {
 
-UnlitMaterial::UnlitMaterial(const ShaderResource& resource)
+UnlitCompiledMaterial::UnlitCompiledMaterial(const ShaderResource& resource)
 	: shader_container(&resource.unlit_shader_container)
 {
 }
 
-void UnlitMaterial::use_shader(const RenderContext& rc)
+void UnlitCompiledMaterial::use_shader(const RenderContext& rc)
 {
 	shader_from_container(*shader_container, rc).program->use();
 }
@@ -83,7 +83,7 @@ v3 vec_from_lin(const Lin_rgb& lin)
     return { lin.r, lin.g, lin.b };
 }
 
-void UnlitMaterial::set_uniforms(
+void UnlitCompiledMaterial::set_uniforms(
 	const RenderContext& rc, const CompiledCamera&, const std::optional<m4>& world_from_local
 )
 {
@@ -92,7 +92,7 @@ void UnlitMaterial::set_uniforms(
     internal::set_optional_mat(shader.program.get(), shader.world_from_local_uni, world_from_local);
 }
 
-void UnlitMaterial::bind_textures(const RenderContext& rc, State* states, Assets* assets)
+void UnlitCompiledMaterial::bind_textures(const RenderContext& rc, State* states, Assets* assets)
 {
 	std::shared_ptr<Texture2d> t = texture;
 	if (t == nullptr)
@@ -103,28 +103,28 @@ void UnlitMaterial::bind_textures(const RenderContext& rc, State* states, Assets
 	bind_texture_2d(states, shader_from_container(*shader_container, rc).tex_diffuse_uniform, *t);
 }
 
-void UnlitMaterial::apply_lights(const RenderContext&, const Lights&, const RenderSettings&, State*, Assets*)
+void UnlitCompiledMaterial::apply_lights(const RenderContext&, const Lights&, const RenderSettings&, State*, Assets*)
 {
 	// no lights for unlit material
 }
 
-bool UnlitMaterial::is_transparent() const
+bool UnlitCompiledMaterial::is_transparent() const
 {
 	// todo(Gustav): improve transparency
 	return alpha < kk::alpha_transparency_limit;
 }
 
-DefaultMaterial::DefaultMaterial(const ShaderResource& resource)
+DefaultCompiledMaterial::DefaultCompiledMaterial(const ShaderResource& resource)
 	: shader_container(&resource.default_shader_container)
 {
 }
 
-void DefaultMaterial::use_shader(const RenderContext& rc)
+void DefaultCompiledMaterial::use_shader(const RenderContext& rc)
 {
 	shader_from_container(*shader_container, rc).program->use();
 }
 
-void DefaultMaterial::set_uniforms(
+void DefaultCompiledMaterial::set_uniforms(
 	const RenderContext& rc, const CompiledCamera& cc, const std::optional<m4>& world_from_local
 )
 {
@@ -140,7 +140,7 @@ void DefaultMaterial::set_uniforms(
 	shader.program->set_vec3(shader.view_position_uni, cc.position);
 }
 
-void DefaultMaterial::bind_textures(const RenderContext& rc, State* states, Assets* assets)
+void DefaultCompiledMaterial::bind_textures(const RenderContext& rc, State* states, Assets* assets)
 {
 	const auto& shader = shader_from_container(*shader_container, rc);
 	bind_texture_2d(states, shader.tex_diffuse_uniform, *internal::get_or_white(assets, diffuse));
@@ -148,7 +148,7 @@ void DefaultMaterial::bind_textures(const RenderContext& rc, State* states, Asse
 	bind_texture_2d(states, shader.tex_emissive_uniform, *internal::get_or_black(assets, emissive));
 }
 
-void DefaultMaterial::apply_lights(
+void DefaultCompiledMaterial::apply_lights(
 	const RenderContext& rc, const Lights& lights, const RenderSettings& settings, State* states, Assets* assets
 )
 {
@@ -237,7 +237,7 @@ void DefaultMaterial::apply_lights(
 	shader.program->set_mat(shader.directional_shadow_clip_from_world_uni, directional_shadow_clip_from_world);
 }
 
-bool DefaultMaterial::is_transparent() const
+bool DefaultCompiledMaterial::is_transparent() const
 {
 	// todo(Gustav): improve transparency
 	return alpha < kk::alpha_transparency_limit;

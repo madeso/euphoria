@@ -86,14 +86,14 @@ Skybox Renderer::make_skybox(std::shared_ptr<TextureCubemap> texture) const
 	};
 }
 
-std::shared_ptr<UnlitMaterial> Renderer::make_unlit_material() const
+std::shared_ptr<UnlitCompiledMaterial> Renderer::make_unlit_material() const
 {
-	return std::make_shared<UnlitMaterial>(pimpl->shaders_resources);
+	return std::make_shared<UnlitCompiledMaterial>(pimpl->shaders_resources);
 }
 
-std::shared_ptr<DefaultMaterial> Renderer::make_default_material() const
+std::shared_ptr<DefaultCompiledMaterial> Renderer::make_default_material() const
 {
-	return std::make_shared<DefaultMaterial>(pimpl->shaders_resources);
+	return std::make_shared<DefaultCompiledMaterial>(pimpl->shaders_resources);
 }
 
 core::CompiledGeomVertexAttributes Renderer::unlit_geom_layout() const

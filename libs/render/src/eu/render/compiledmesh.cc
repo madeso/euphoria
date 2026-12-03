@@ -27,7 +27,7 @@ namespace eu::render
         return ret;
     }
 
-    void MeshInWorld::add_to_world(CompiledMesh* m, World* world, std::shared_ptr<Material> mat)
+    void MeshInWorld::add_to_world(CompiledMesh* m, World* world, std::shared_ptr<CompiledMaterial> mat)
     {
         ASSERT(compiled_mesh == nullptr);
         compiled_mesh = m;

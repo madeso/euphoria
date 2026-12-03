@@ -89,7 +89,7 @@ enum class Billboarding
 struct MeshInstance
 {
 	std::shared_ptr<CompiledGeom> geom;
-	std::shared_ptr<Material> material;
+	std::shared_ptr<CompiledMaterial> material;
 
 	std::optional<Rgb> outline;
 
@@ -102,13 +102,13 @@ struct MeshInstance
 m4 transform_from_rotation(const v3& position, const Ypr& ypr);
 m4 transform_from_billboard(const v3& position, Billboarding billboarding, const CompiledCamera& cc);
 
-std::shared_ptr<MeshInstance> make_mesh_instance(std::shared_ptr<CompiledGeom> geom, std::shared_ptr<Material> mat);
+std::shared_ptr<MeshInstance> make_mesh_instance(std::shared_ptr<CompiledGeom> geom, std::shared_ptr<CompiledMaterial> mat);
 
 /// Stores Geom + Material (aka a mesh) and its current transform but instanced for faster rendering.
 struct MeshInstance_TransformInstanced
 {
 	std::shared_ptr<CompiledGeom_TransformInstance> geom;
-	std::shared_ptr<Material> material;
+	std::shared_ptr<CompiledMaterial> material;
 
 	//todo(Gustav): add outline
 
@@ -116,7 +116,7 @@ struct MeshInstance_TransformInstanced
 };
 
 std::shared_ptr<MeshInstance_TransformInstanced> make_mesh_instance(
-	std::shared_ptr<CompiledGeom_TransformInstance> geom, std::shared_ptr<Material> mat
+	std::shared_ptr<CompiledGeom_TransformInstance> geom, std::shared_ptr<CompiledMaterial> mat
 );
 
 void render_geom(const CompiledGeom& geom);
