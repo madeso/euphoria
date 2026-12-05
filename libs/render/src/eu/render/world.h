@@ -95,8 +95,6 @@ struct MeshInstance
 
     m4 transform = m4_identity;
 	Billboarding billboarding = Billboarding::none;	 ///< if not none, rotation is ignored
-
-	[[nodiscard]] LocalAxis get_local_axis() const;
 };
 
 m4 transform_from_rotation(const v3& position, const Ypr& ypr);

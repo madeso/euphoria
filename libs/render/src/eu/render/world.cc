@@ -207,16 +207,6 @@ std::shared_ptr<CompiledGeom_TransformInstance> compile_geom_with_transform_inst
 	);
 }
 
-LocalAxis MeshInstance::get_local_axis() const
-{
-    // todo(Gustav): this this work with the matrix now including both rotation ADN translation? is it used anymore?
-	return {
-        .x = transform.get_transformed_vec(v3{1, 0, 0}),
-        .y = transform.get_transformed_vec(v3{0, 1, 0}),
-        .z = transform.get_transformed_vec(v3{0, 0, 1})
-	};
-}
-
 void render_geom(const CompiledGeom& geom)
 {
 	ASSERT(is_bound_for_shader(geom.debug_types));
