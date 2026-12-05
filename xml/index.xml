@@ -848,7 +848,6 @@
     <member refid="structeu_1_1render_1_1MeshInstance_1a4ae6b9664ad0a47eedd135e141ca8577" kind="variable"><name>outline</name></member>
     <member refid="structeu_1_1render_1_1MeshInstance_1a48219f187a6f783cf939efede7a3b0e8" kind="variable"><name>transform</name></member>
     <member refid="structeu_1_1render_1_1MeshInstance_1a3c0cdc27bbce8bdeb1e9228593bf5dee" kind="variable"><name>billboarding</name></member>
-    <member refid="structeu_1_1render_1_1MeshInstance_1a4142ec8109bd5f673b8e15bdefd7edd2" kind="function"><name>get_local_axis</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1MeshInstance__TransformInstanced" kind="struct"><name>eu::render::MeshInstance_TransformInstanced</name>
     <member refid="structeu_1_1render_1_1MeshInstance__TransformInstanced_1ac9c9ecf920b69cd2b787d7dccc350546" kind="variable"><name>geom</name></member>

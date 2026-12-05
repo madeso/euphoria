@@ -690,7 +690,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="136" column="24" bodyfile="libs/render/src/eu/render/world.h" bodystart="136" bodyend="136"/>
+        <location file="libs/render/src/eu/render/world.h" line="134" column="24" bodyfile="libs/render/src/eu/render/world.h" bodystart="134" bodyend="134"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="func">
@@ -1092,7 +1092,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="102" column="4" declfile="libs/render/src/eu/render/world.h" declline="102" declcolumn="4"/>
+        <location file="libs/render/src/eu/render/world.h" line="100" column="4" declfile="libs/render/src/eu/render/world.h" declline="100" declcolumn="4"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1gaf72cbecec8e96155ad5b06f8cfe8ff2e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>m4</type>
@@ -1118,7 +1118,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="103" column="4" declfile="libs/render/src/eu/render/world.h" declline="103" declcolumn="4"/>
+        <location file="libs/render/src/eu/render/world.h" line="101" column="4" declfile="libs/render/src/eu/render/world.h" declline="101" declcolumn="4"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1ga878aa55172383d3efc4b7c9164e12578" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::shared_ptr&lt; MeshInstance &gt;</type>
@@ -1140,7 +1140,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="105" column="17" declfile="libs/render/src/eu/render/world.h" declline="105" declcolumn="17"/>
+        <location file="libs/render/src/eu/render/world.h" line="103" column="17" declfile="libs/render/src/eu/render/world.h" declline="103" declcolumn="17"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1gada3c334d24e594d8ec52ed9cd39de0dd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::shared_ptr&lt; MeshInstance_TransformInstanced &gt;</type>
@@ -1162,7 +1162,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="118" column="17" declfile="libs/render/src/eu/render/world.h" declline="118" declcolumn="17"/>
+        <location file="libs/render/src/eu/render/world.h" line="116" column="17" declfile="libs/render/src/eu/render/world.h" declline="116" declcolumn="17"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1ga661feb90f9290f9f983f297d559b7956" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1180,7 +1180,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="122" column="6" declfile="libs/render/src/eu/render/world.h" declline="122" declcolumn="6"/>
+        <location file="libs/render/src/eu/render/world.h" line="120" column="6" declfile="libs/render/src/eu/render/world.h" declline="120" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1ga420c8a229e7b1a8eb166df6e7c47abb4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1198,7 +1198,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="123" column="6" declfile="libs/render/src/eu/render/world.h" declline="123" declcolumn="6"/>
+        <location file="libs/render/src/eu/render/world.h" line="121" column="6" declfile="libs/render/src/eu/render/world.h" declline="121" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1gadd9fe4779c1c20e9cb4a7d044ba7f3f9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>CameraVectors</type>
@@ -1216,7 +1216,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="151" column="15" declfile="libs/render/src/eu/render/world.h" declline="151" declcolumn="15"/>
+        <location file="libs/render/src/eu/render/world.h" line="149" column="15" declfile="libs/render/src/eu/render/world.h" declline="149" declcolumn="15"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
