@@ -1828,6 +1828,7 @@
   <compound refid="namespaceeu_1_1colors" kind="namespace"><name>eu::colors</name>
     <member refid="namespaceeu_1_1colors_1a409fef5830a03ee6928a8ef041c7dbec" kind="variable"><name>white</name></member>
     <member refid="namespaceeu_1_1colors_1ad95d234c8c92dd943bb14befc3ee0952" kind="variable"><name>black</name></member>
+    <member refid="namespaceeu_1_1colors_1af1c8174e12387ff8941bbbfb1c8aefcc" kind="variable"><name>hot_pink</name></member>
     <member refid="namespaceeu_1_1colors_1a6a4d39ecf077061736469a0f7bdb6ef6" kind="variable"><name>orange</name></member>
     <member refid="namespaceeu_1_1colors_1a3ceeafbb9d242558bf70c4b087ec1947" kind="variable"><name>blue_sky</name></member>
     <member refid="namespaceeu_1_1colors_1aafc309d873f988dc715217d2eec4d613" kind="variable"><name>green_bluish</name></member>

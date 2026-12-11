@@ -33,6 +33,21 @@
         </inbodydescription>
         <location file="libs/base/src/eu/base/colors.h" line="157" column="16" bodyfile="libs/base/src/eu/base/colors.h" bodystart="157" bodyend="157"/>
       </memberdef>
+      <memberdef kind="variable" id="namespaceeu_1_1colors_1af1c8174e12387ff8941bbbfb1c8aefcc" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto eu::colors::hot_pink</definition>
+        <argsstring></argsstring>
+        <name>hot_pink</name>
+        <qualifiedname>eu::colors::hot_pink</qualifiedname>
+        <initializer>= <ref refid="namespaceeu_1_1colors_1acd825bedd25795da4b2d0d03fc0ce56a" kindref="member">rgb</ref>(255, 105, 180)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/base/src/eu/base/colors.h" line="159" column="16" bodyfile="libs/base/src/eu/base/colors.h" bodystart="159" bodyend="-1"/>
+      </memberdef>
       <memberdef kind="variable" id="namespaceeu_1_1colors_1a6a4d39ecf077061736469a0f7bdb6ef6" prot="public" static="no" constexpr="yes" mutable="no">
         <type><ref refid="structeu_1_1Rgb" kindref="compound">eu::Rgb</ref></type>
         <definition>eu::Rgb eu::colors::orange</definition>
@@ -46,7 +61,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/colors.h" line="160" column="19" bodyfile="libs/base/src/eu/base/colors.h" bodystart="160" bodyend="-1"/>
+        <location file="libs/base/src/eu/base/colors.h" line="162" column="19" bodyfile="libs/base/src/eu/base/colors.h" bodystart="162" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespaceeu_1_1colors_1a3ceeafbb9d242558bf70c4b087ec1947" prot="public" static="no" constexpr="yes" mutable="no">
         <type><ref refid="structeu_1_1Rgb" kindref="compound">eu::Rgb</ref></type>
@@ -61,7 +76,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/colors.h" line="161" column="19" bodyfile="libs/base/src/eu/base/colors.h" bodystart="161" bodyend="-1"/>
+        <location file="libs/base/src/eu/base/colors.h" line="163" column="19" bodyfile="libs/base/src/eu/base/colors.h" bodystart="163" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespaceeu_1_1colors_1aafc309d873f988dc715217d2eec4d613" prot="public" static="no" constexpr="yes" mutable="no">
         <type><ref refid="structeu_1_1Rgb" kindref="compound">eu::Rgb</ref></type>
@@ -76,7 +91,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/colors.h" line="162" column="19" bodyfile="libs/base/src/eu/base/colors.h" bodystart="162" bodyend="-1"/>
+        <location file="libs/base/src/eu/base/colors.h" line="164" column="19" bodyfile="libs/base/src/eu/base/colors.h" bodystart="164" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespaceeu_1_1colors_1a1c1889a8b06a1698f2fd217591c81cc3" prot="public" static="no" constexpr="yes" mutable="no">
         <type><ref refid="structeu_1_1Rgb" kindref="compound">eu::Rgb</ref></type>
@@ -91,7 +106,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/colors.h" line="163" column="19" bodyfile="libs/base/src/eu/base/colors.h" bodystart="163" bodyend="-1"/>
+        <location file="libs/base/src/eu/base/colors.h" line="165" column="19" bodyfile="libs/base/src/eu/base/colors.h" bodystart="165" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespaceeu_1_1colors_1afc7e463665a48798e286691cf8ee1366" prot="public" static="no" constexpr="yes" mutable="no">
         <type><ref refid="structeu_1_1Rgb" kindref="compound">eu::Rgb</ref></type>
@@ -106,7 +121,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/colors.h" line="164" column="19" bodyfile="libs/base/src/eu/base/colors.h" bodystart="164" bodyend="-1"/>
+        <location file="libs/base/src/eu/base/colors.h" line="166" column="19" bodyfile="libs/base/src/eu/base/colors.h" bodystart="166" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespaceeu_1_1colors_1a38277f0b4d57e4928c6ecbee94892273" prot="public" static="no" constexpr="yes" mutable="no">
         <type><ref refid="structeu_1_1Rgb" kindref="compound">eu::Rgb</ref></type>
@@ -121,7 +136,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/colors.h" line="165" column="19" bodyfile="libs/base/src/eu/base/colors.h" bodystart="165" bodyend="-1"/>
+        <location file="libs/base/src/eu/base/colors.h" line="167" column="19" bodyfile="libs/base/src/eu/base/colors.h" bodystart="167" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespaceeu_1_1colors_1af661c11b085276a57f80dc9a210ba373" prot="public" static="no" constexpr="yes" mutable="no">
         <type><ref refid="structeu_1_1Rgb" kindref="compound">eu::Rgb</ref></type>
@@ -136,7 +151,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/colors.h" line="166" column="19" bodyfile="libs/base/src/eu/base/colors.h" bodystart="166" bodyend="-1"/>
+        <location file="libs/base/src/eu/base/colors.h" line="168" column="19" bodyfile="libs/base/src/eu/base/colors.h" bodystart="168" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="func">
