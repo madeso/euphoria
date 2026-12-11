@@ -311,9 +311,24 @@ core::Mesh unable_to_load_geom()
                 .geoms = {
                     core::MeshGeom
                     {
-                        .geom = eu::core::geom::create_box(1.0f, 1.0f, 1.0f, core::geom::NormalsFacing::out).to_geom()
+                        .geom = eu::core::geom::create_box(1.0f, 1.0f, 1.0f, core::geom::NormalsFacing::out).to_geom(),
+                        .material =  0,
                     }
                 }
+            }
+        },
+        .materials = {
+            core::Material{
+                .unlit = true,
+                .color = colors::hot_pink,
+                .alpha = 1.0f,
+                .ambient_tint = colors::hot_pink,
+                .specular_color = colors::hot_pink,
+                .shininess = 0.0f,
+                .emissive_factor = 32.0f,
+                .diffuse = std::nullopt,
+                .specular = std::nullopt,
+                .emissive = std::nullopt
             }
         }
     };

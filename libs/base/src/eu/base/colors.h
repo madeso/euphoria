@@ -156,6 +156,8 @@ constexpr Hsl hsl(int deg, float s, float l)
 constexpr auto white = eu::Rgb{1.0f, 1.0f, 1.0f};
 constexpr auto black = eu::Rgb{0.0f, 0.0f, 0.0f};
 
+constexpr auto hot_pink = rgb(255, 105, 180);
+
 // https://www.nature.com/articles/nmeth.1618
 constexpr eu::Rgb orange = rgb(230, 159, 0);
 constexpr eu::Rgb blue_sky = rgb(86, 180, 233);
