@@ -43,7 +43,9 @@
     <innerclass refid="structeu_1_1render_1_1BoundUniformBuffer" prot="public">eu::render::BoundUniformBuffer</innerclass>
     <innerclass refid="structeu_1_1render_1_1CompiledGeom" prot="public">eu::render::CompiledGeom</innerclass>
     <innerclass refid="structeu_1_1render_1_1CompiledGeom__TransformInstance" prot="public">eu::render::CompiledGeom_TransformInstance</innerclass>
-    <innerclass refid="structeu_1_1render_1_1LocalAxis" prot="public">eu::render::LocalAxis</innerclass>
+    <innerclass refid="structeu_1_1render_1_1CompiledMeshGeom" prot="public">eu::render::CompiledMeshGeom</innerclass>
+    <innerclass refid="structeu_1_1render_1_1CompiledTransformedGeom" prot="public">eu::render::CompiledTransformedGeom</innerclass>
+    <innerclass refid="structeu_1_1render_1_1CompiledMesh" prot="public">eu::render::CompiledMesh</innerclass>
     <innerclass refid="structeu_1_1render_1_1MeshInstance" prot="public">eu::render::MeshInstance</innerclass>
     <innerclass refid="structeu_1_1render_1_1MeshInstance__TransformInstanced" prot="public">eu::render::MeshInstance_TransformInstanced</innerclass>
     <innerclass refid="structeu_1_1render_1_1DirectionalLight" prot="public">eu::render::DirectionalLight</innerclass>
@@ -623,7 +625,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="79" column="1" bodyfile="libs/render/src/eu/render/world.h" bodystart="80" bodyend="86"/>
+        <location file="libs/render/src/eu/render/world.h" line="75" column="1" bodyfile="libs/render/src/eu/render/world.h" bodystart="76" bodyend="82"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="typedef">
@@ -690,7 +692,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="134" column="24" bodyfile="libs/render/src/eu/render/world.h" bodystart="134" bodyend="134"/>
+        <location file="libs/render/src/eu/render/world.h" line="151" column="24" bodyfile="libs/render/src/eu/render/world.h" bodystart="151" bodyend="151"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="func">
@@ -1045,7 +1047,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="64" column="17" declfile="libs/render/src/eu/render/world.h" declline="64" declcolumn="17"/>
+        <location file="libs/render/src/eu/render/world.h" line="68" column="17" declfile="libs/render/src/eu/render/world.h" declline="68" declcolumn="17"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1ga9e2d3909a86a1286154f50e1b182aea8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::shared_ptr&lt; CompiledGeom_TransformInstance &gt;</type>
@@ -1070,7 +1072,63 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="65" column="17" declfile="libs/render/src/eu/render/world.h" declline="65" declcolumn="17"/>
+        <location file="libs/render/src/eu/render/world.h" line="69" column="17" declfile="libs/render/src/eu/render/world.h" declline="69" declcolumn="17"/>
+      </memberdef>
+      <memberdef kind="function" id="group__render_1ga437d50f111ca191f8c673b8ddf281663" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::shared_ptr&lt; CompiledMesh &gt;</type>
+        <definition>std::shared_ptr&lt; CompiledMesh &gt; eu::render::make_compiled_mesh</definition>
+        <argsstring>(const std::string &amp;name, std::shared_ptr&lt; CompiledGeom &gt; geom, std::shared_ptr&lt; CompiledMaterial &gt; material)</argsstring>
+        <name>make_compiled_mesh</name>
+        <qualifiedname>eu::render::make_compiled_mesh</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>name</declname>
+        </param>
+        <param>
+          <type>std::shared_ptr&lt; CompiledGeom &gt;</type>
+          <declname>geom</declname>
+        </param>
+        <param>
+          <type>std::shared_ptr&lt; CompiledMaterial &gt;</type>
+          <declname>material</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/render/src/eu/render/world.h" line="103" column="17" declfile="libs/render/src/eu/render/world.h" declline="103" declcolumn="17"/>
+      </memberdef>
+      <memberdef kind="function" id="group__render_1gaeefeefe3e495d401bdaccac9f1972797" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>CompiledMesh</type>
+        <definition>CompiledMesh eu::render::compile_mesh</definition>
+        <argsstring>(DEBUG_LABEL_ARG_MANY const core::Mesh &amp;mesh, const core::CompiledGeomVertexAttributes &amp;geom_layout, const Renderer *shaders, TextureCache *textures)</argsstring>
+        <name>compile_mesh</name>
+        <qualifiedname>eu::render::compile_mesh</qualifiedname>
+        <param>
+          <type><ref refid="group__debug_1gabd34c805e47ae972bc6f5b1e406e921d" kindref="member">DEBUG_LABEL_ARG_MANY</ref> const core::Mesh &amp;</type>
+          <declname>mesh</declname>
+        </param>
+        <param>
+          <type>const core::CompiledGeomVertexAttributes &amp;</type>
+          <declname>geom_layout</declname>
+        </param>
+        <param>
+          <type>const Renderer *</type>
+          <declname>shaders</declname>
+        </param>
+        <param>
+          <type>TextureCache *</type>
+          <declname>textures</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/render/src/eu/render/world.h" line="104" column="14" declfile="libs/render/src/eu/render/world.h" declline="104" declcolumn="14"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1gab8f162bec384e0fd82b4237a2bfd32d6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>m4</type>
@@ -1092,7 +1150,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="100" column="4" declfile="libs/render/src/eu/render/world.h" declline="100" declcolumn="4"/>
+        <location file="libs/render/src/eu/render/world.h" line="117" column="4" declfile="libs/render/src/eu/render/world.h" declline="117" declcolumn="4"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1gaf72cbecec8e96155ad5b06f8cfe8ff2e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>m4</type>
@@ -1118,21 +1176,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="101" column="4" declfile="libs/render/src/eu/render/world.h" declline="101" declcolumn="4"/>
+        <location file="libs/render/src/eu/render/world.h" line="118" column="4" declfile="libs/render/src/eu/render/world.h" declline="118" declcolumn="4"/>
       </memberdef>
-      <memberdef kind="function" id="group__render_1ga878aa55172383d3efc4b7c9164e12578" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="group__render_1gaa4fb3b669881d84f170135b651be80f4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::shared_ptr&lt; MeshInstance &gt;</type>
         <definition>std::shared_ptr&lt; MeshInstance &gt; eu::render::make_mesh_instance</definition>
-        <argsstring>(std::shared_ptr&lt; CompiledGeom &gt; geom, std::shared_ptr&lt; CompiledMaterial &gt; mat)</argsstring>
+        <argsstring>(std::shared_ptr&lt; CompiledMesh &gt; mesh)</argsstring>
         <name>make_mesh_instance</name>
         <qualifiedname>eu::render::make_mesh_instance</qualifiedname>
         <param>
-          <type>std::shared_ptr&lt; CompiledGeom &gt;</type>
-          <declname>geom</declname>
-        </param>
-        <param>
-          <type>std::shared_ptr&lt; CompiledMaterial &gt;</type>
-          <declname>mat</declname>
+          <type>std::shared_ptr&lt; CompiledMesh &gt;</type>
+          <declname>mesh</declname>
         </param>
         <briefdescription>
         </briefdescription>
@@ -1140,7 +1194,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="103" column="17" declfile="libs/render/src/eu/render/world.h" declline="103" declcolumn="17"/>
+        <location file="libs/render/src/eu/render/world.h" line="120" column="17" declfile="libs/render/src/eu/render/world.h" declline="120" declcolumn="17"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1gada3c334d24e594d8ec52ed9cd39de0dd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::shared_ptr&lt; MeshInstance_TransformInstanced &gt;</type>
@@ -1162,7 +1216,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="116" column="17" declfile="libs/render/src/eu/render/world.h" declline="116" declcolumn="17"/>
+        <location file="libs/render/src/eu/render/world.h" line="133" column="17" declfile="libs/render/src/eu/render/world.h" declline="133" declcolumn="17"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1ga661feb90f9290f9f983f297d559b7956" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1180,7 +1234,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="120" column="6" declfile="libs/render/src/eu/render/world.h" declline="120" declcolumn="6"/>
+        <location file="libs/render/src/eu/render/world.h" line="137" column="6" declfile="libs/render/src/eu/render/world.h" declline="137" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1ga420c8a229e7b1a8eb166df6e7c47abb4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1198,7 +1252,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="121" column="6" declfile="libs/render/src/eu/render/world.h" declline="121" declcolumn="6"/>
+        <location file="libs/render/src/eu/render/world.h" line="138" column="6" declfile="libs/render/src/eu/render/world.h" declline="138" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1gadd9fe4779c1c20e9cb4a7d044ba7f3f9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>CameraVectors</type>
@@ -1216,7 +1270,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="149" column="15" declfile="libs/render/src/eu/render/world.h" declline="149" declcolumn="15"/>
+        <location file="libs/render/src/eu/render/world.h" line="166" column="15" declfile="libs/render/src/eu/render/world.h" declline="166" declcolumn="15"/>
       </memberdef>
     </sectiondef>
     <briefdescription>

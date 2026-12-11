@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1render_1_1TextureReference" kind="struct" language="C++" prot="public">
+    <compoundname>eu::render::TextureReference</compoundname>
+    <includes refid="texture_8file_8h" local="no">texture.file.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1render_1_1TextureReference_1aa9af87ec8ad12d6605f569f381699963" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string eu::render::TextureReference::path</definition>
+        <argsstring></argsstring>
+        <name>path</name>
+        <qualifiedname>eu::render::TextureReference::path</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/render/src/eu/render/texture.file.h" line="10" column="17" bodyfile="libs/render/src/eu/render/texture.file.h" bodystart="10" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1render_1_1TextureReference_1a9bb20954d765b71854bb752f66a20fff" prot="public" static="no" mutable="no">
+        <type><ref refid="group__texture_1ga4c49cf44c6f0f36c25cc3fd17be1dda5" kindref="member">ColorData</ref></type>
+        <definition>ColorData eu::render::TextureReference::color_data</definition>
+        <argsstring></argsstring>
+        <name>color_data</name>
+        <qualifiedname>eu::render::TextureReference::color_data</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/render/src/eu/render/texture.file.h" line="11" column="15" bodyfile="libs/render/src/eu/render/texture.file.h" bodystart="11" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/render/src/eu/render/texture.file.h" line="8" column="1" bodyfile="libs/render/src/eu/render/texture.file.h" bodystart="9" bodyend="12"/>
+    <listofallmembers>
+      <member refid="structeu_1_1render_1_1TextureReference_1a9bb20954d765b71854bb752f66a20fff" prot="public" virt="non-virtual"><scope>eu::render::TextureReference</scope><name>color_data</name></member>
+      <member refid="structeu_1_1render_1_1TextureReference_1aa9af87ec8ad12d6605f569f381699963" prot="public" virt="non-virtual"><scope>eu::render::TextureReference</scope><name>path</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

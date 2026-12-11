@@ -4,28 +4,43 @@
     <compoundname>eu::core::Mesh</compoundname>
     <includes refid="core_2src_2eu_2core_2mesh_8h" local="no">mesh.h</includes>
     <sectiondef kind="public-attrib">
-      <memberdef kind="variable" id="structeu_1_1core_1_1Mesh_1ac846b97746a5d58028c954bfd6e5a8c3" prot="public" static="no" mutable="no">
-        <type>std::vector&lt; <ref refid="structeu_1_1core_1_1TransformedMesh" kindref="compound">TransformedMesh</ref> &gt;</type>
-        <definition>std::vector&lt;TransformedMesh&gt; eu::core::Mesh::meshes</definition>
+      <memberdef kind="variable" id="structeu_1_1core_1_1Mesh_1a3c85eb5dc71d76cad2d49931df80d7b3" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; <ref refid="structeu_1_1core_1_1TransformedGeom" kindref="compound">TransformedGeom</ref> &gt;</type>
+        <definition>std::vector&lt;TransformedGeom&gt; eu::core::Mesh::geoms</definition>
         <argsstring></argsstring>
-        <name>meshes</name>
-        <qualifiedname>eu::core::Mesh::meshes</qualifiedname>
+        <name>geoms</name>
+        <qualifiedname>eu::core::Mesh::geoms</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/mesh.h" line="25" column="17" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="25" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/mesh.h" line="44" column="17" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1Mesh_1af62187b584810b64a0d437990eb68bde" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; <ref refid="structeu_1_1core_1_1Material" kindref="compound">Material</ref> &gt;</type>
+        <definition>std::vector&lt;Material&gt; eu::core::Mesh::materials</definition>
+        <argsstring></argsstring>
+        <name>materials</name>
+        <qualifiedname>eu::core::Mesh::materials</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/mesh.h" line="45" column="17" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="45" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libs/core/src/eu/core/mesh.h" line="22" column="1" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="23" bodyend="27"/>
+    <location file="libs/core/src/eu/core/mesh.h" line="41" column="1" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="42" bodyend="46"/>
     <listofallmembers>
-      <member refid="structeu_1_1core_1_1Mesh_1ac846b97746a5d58028c954bfd6e5a8c3" prot="public" virt="non-virtual"><scope>eu::core::Mesh</scope><name>meshes</name></member>
+      <member refid="structeu_1_1core_1_1Mesh_1a3c85eb5dc71d76cad2d49931df80d7b3" prot="public" virt="non-virtual"><scope>eu::core::Mesh</scope><name>geoms</name></member>
+      <member refid="structeu_1_1core_1_1Mesh_1af62187b584810b64a0d437990eb68bde" prot="public" virt="non-virtual"><scope>eu::core::Mesh</scope><name>materials</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

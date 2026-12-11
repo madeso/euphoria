@@ -146,7 +146,9 @@
     </invincdepgraph>
     <innerclass refid="structeu_1_1render_1_1CompiledGeom" prot="public">eu::render::CompiledGeom</innerclass>
     <innerclass refid="structeu_1_1render_1_1CompiledGeom__TransformInstance" prot="public">eu::render::CompiledGeom_TransformInstance</innerclass>
-    <innerclass refid="structeu_1_1render_1_1LocalAxis" prot="public">eu::render::LocalAxis</innerclass>
+    <innerclass refid="structeu_1_1render_1_1CompiledMeshGeom" prot="public">eu::render::CompiledMeshGeom</innerclass>
+    <innerclass refid="structeu_1_1render_1_1CompiledTransformedGeom" prot="public">eu::render::CompiledTransformedGeom</innerclass>
+    <innerclass refid="structeu_1_1render_1_1CompiledMesh" prot="public">eu::render::CompiledMesh</innerclass>
     <innerclass refid="structeu_1_1render_1_1MeshInstance" prot="public">eu::render::MeshInstance</innerclass>
     <innerclass refid="structeu_1_1render_1_1MeshInstance__TransformInstanced" prot="public">eu::render::MeshInstance_TransformInstanced</innerclass>
     <innerclass refid="structeu_1_1render_1_1DirectionalLight" prot="public">eu::render::DirectionalLight</innerclass>

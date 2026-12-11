@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1core_1_1Material" kind="struct" language="C++" prot="public">
+    <compoundname>eu::core::Material</compoundname>
+    <includes refid="core_2src_2eu_2core_2mesh_8h" local="no">mesh.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1core_1_1Material_1add4beb2a778ba688f1dbcebbc0d013dc" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool eu::core::Material::unlit</definition>
+        <argsstring></argsstring>
+        <name>unlit</name>
+        <qualifiedname>eu::core::Material::unlit</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/mesh.h" line="24" column="10" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1Material_1afc5e0a3e2fa5262e4912f1f98841671a" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1Rgb" kindref="compound">Rgb</ref></type>
+        <definition>Rgb eu::core::Material::color</definition>
+        <argsstring></argsstring>
+        <name>color</name>
+        <qualifiedname>eu::core::Material::color</qualifiedname>
+        <initializer>= <ref refid="namespaceeu_1_1colors_1a409fef5830a03ee6928a8ef041c7dbec" kindref="member">colors::white</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/mesh.h" line="26" column="9" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1Material_1a3dae80730a03c8947634f1a7f01318da" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float eu::core::Material::alpha</definition>
+        <argsstring></argsstring>
+        <name>alpha</name>
+        <qualifiedname>eu::core::Material::alpha</qualifiedname>
+        <initializer>= 1.0f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/mesh.h" line="27" column="11" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1Material_1a29f68200587fc74989e08bb0c563666d" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1Rgb" kindref="compound">Rgb</ref></type>
+        <definition>Rgb eu::core::Material::ambient_tint</definition>
+        <argsstring></argsstring>
+        <name>ambient_tint</name>
+        <qualifiedname>eu::core::Material::ambient_tint</qualifiedname>
+        <initializer>= <ref refid="namespaceeu_1_1colors_1a409fef5830a03ee6928a8ef041c7dbec" kindref="member">colors::white</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/mesh.h" line="30" column="9" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1Material_1a6523c5cf44a7443ffe6a0d340919697e" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1Rgb" kindref="compound">Rgb</ref></type>
+        <definition>Rgb eu::core::Material::specular_color</definition>
+        <argsstring></argsstring>
+        <name>specular_color</name>
+        <qualifiedname>eu::core::Material::specular_color</qualifiedname>
+        <initializer>= <ref refid="namespaceeu_1_1colors_1a409fef5830a03ee6928a8ef041c7dbec" kindref="member">colors::white</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/mesh.h" line="31" column="9" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1Material_1aee9c0104ee7d4884a1e7780f272fd14d" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float eu::core::Material::shininess</definition>
+        <argsstring></argsstring>
+        <name>shininess</name>
+        <qualifiedname>eu::core::Material::shininess</qualifiedname>
+        <initializer>= 32.0f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/mesh.h" line="32" column="11" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1Material_1af3f19b4c59f23ef7365399102023d378" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float eu::core::Material::emissive_factor</definition>
+        <argsstring></argsstring>
+        <name>emissive_factor</name>
+        <qualifiedname>eu::core::Material::emissive_factor</qualifiedname>
+        <initializer>= 0.0f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/mesh.h" line="33" column="11" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1Material_1aa3e8e6acedd58d50864fb6842a64df30" prot="public" static="no" mutable="no">
+        <type>std::optional&lt; std::string &gt;</type>
+        <definition>std::optional&lt;std::string&gt; eu::core::Material::diffuse</definition>
+        <argsstring></argsstring>
+        <name>diffuse</name>
+        <qualifiedname>eu::core::Material::diffuse</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/mesh.h" line="36" column="19" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1Material_1a1168d41fa7308172c04783e27db254d2" prot="public" static="no" mutable="no">
+        <type>std::optional&lt; std::string &gt;</type>
+        <definition>std::optional&lt;std::string&gt; eu::core::Material::specular</definition>
+        <argsstring></argsstring>
+        <name>specular</name>
+        <qualifiedname>eu::core::Material::specular</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/mesh.h" line="37" column="19" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1Material_1a4df990375bbe371c4c7236eb704f77f2" prot="public" static="no" mutable="no">
+        <type>std::optional&lt; std::string &gt;</type>
+        <definition>std::optional&lt;std::string&gt; eu::core::Material::emissive</definition>
+        <argsstring></argsstring>
+        <name>emissive</name>
+        <qualifiedname>eu::core::Material::emissive</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/mesh.h" line="38" column="19" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="2">
+        <label>eu::Rgb</label>
+        <link refid="structeu_1_1Rgb"/>
+      </node>
+      <node id="1">
+        <label>eu::core::Material</label>
+        <link refid="structeu_1_1core_1_1Material"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>ambient_tint</edgelabel>
+          <edgelabel>color</edgelabel>
+          <edgelabel>specular_color</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="libs/core/src/eu/core/mesh.h" line="22" column="1" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="23" bodyend="39"/>
+    <listofallmembers>
+      <member refid="structeu_1_1core_1_1Material_1a3dae80730a03c8947634f1a7f01318da" prot="public" virt="non-virtual"><scope>eu::core::Material</scope><name>alpha</name></member>
+      <member refid="structeu_1_1core_1_1Material_1a29f68200587fc74989e08bb0c563666d" prot="public" virt="non-virtual"><scope>eu::core::Material</scope><name>ambient_tint</name></member>
+      <member refid="structeu_1_1core_1_1Material_1afc5e0a3e2fa5262e4912f1f98841671a" prot="public" virt="non-virtual"><scope>eu::core::Material</scope><name>color</name></member>
+      <member refid="structeu_1_1core_1_1Material_1aa3e8e6acedd58d50864fb6842a64df30" prot="public" virt="non-virtual"><scope>eu::core::Material</scope><name>diffuse</name></member>
+      <member refid="structeu_1_1core_1_1Material_1a4df990375bbe371c4c7236eb704f77f2" prot="public" virt="non-virtual"><scope>eu::core::Material</scope><name>emissive</name></member>
+      <member refid="structeu_1_1core_1_1Material_1af3f19b4c59f23ef7365399102023d378" prot="public" virt="non-virtual"><scope>eu::core::Material</scope><name>emissive_factor</name></member>
+      <member refid="structeu_1_1core_1_1Material_1aee9c0104ee7d4884a1e7780f272fd14d" prot="public" virt="non-virtual"><scope>eu::core::Material</scope><name>shininess</name></member>
+      <member refid="structeu_1_1core_1_1Material_1a1168d41fa7308172c04783e27db254d2" prot="public" virt="non-virtual"><scope>eu::core::Material</scope><name>specular</name></member>
+      <member refid="structeu_1_1core_1_1Material_1a6523c5cf44a7443ffe6a0d340919697e" prot="public" virt="non-virtual"><scope>eu::core::Material</scope><name>specular_color</name></member>
+      <member refid="structeu_1_1core_1_1Material_1add4beb2a778ba688f1dbcebbc0d013dc" prot="public" virt="non-virtual"><scope>eu::core::Material</scope><name>unlit</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

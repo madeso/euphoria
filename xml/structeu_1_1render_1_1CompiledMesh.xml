@@ -2,30 +2,45 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="structeu_1_1render_1_1CompiledMesh" kind="struct" language="C++" prot="public">
     <compoundname>eu::render::CompiledMesh</compoundname>
-    <includes refid="compiledmesh_8h" local="no">compiledmesh.h</includes>
+    <includes refid="world_8h" local="no">world.h</includes>
     <sectiondef kind="public-attrib">
-      <memberdef kind="variable" id="structeu_1_1render_1_1CompiledMesh_1a51491f7e62e8a4c4e0c3edbfd021b2d3" prot="public" static="no" mutable="no">
-        <type>std::vector&lt; <ref refid="structeu_1_1render_1_1CompiledTransformedMesh" kindref="compound">CompiledTransformedMesh</ref> &gt;</type>
-        <definition>std::vector&lt;CompiledTransformedMesh&gt; eu::render::CompiledMesh::meshes</definition>
+      <memberdef kind="variable" id="structeu_1_1render_1_1CompiledMesh_1a926615214056616b49029ad3e67bb400" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; <ref refid="structeu_1_1render_1_1CompiledTransformedGeom" kindref="compound">CompiledTransformedGeom</ref> &gt;</type>
+        <definition>std::vector&lt;CompiledTransformedGeom&gt; eu::render::CompiledMesh::geoms</definition>
         <argsstring></argsstring>
-        <name>meshes</name>
-        <qualifiedname>eu::render::CompiledMesh::meshes</qualifiedname>
+        <name>geoms</name>
+        <qualifiedname>eu::render::CompiledMesh::geoms</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/compiledmesh.h" line="39" column="17" bodyfile="libs/render/src/eu/render/compiledmesh.h" bodystart="39" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/world.h" line="99" column="17" bodyfile="libs/render/src/eu/render/world.h" bodystart="99" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1render_1_1CompiledMesh_1aedd70052aa8d126b19d3870b9dfb71d2" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1CompiledMaterial" kindref="compound">CompiledMaterial</ref> &gt; &gt;</type>
+        <definition>std::vector&lt;std::shared_ptr&lt;CompiledMaterial&gt; &gt; eu::render::CompiledMesh::materials</definition>
+        <argsstring></argsstring>
+        <name>materials</name>
+        <qualifiedname>eu::render::CompiledMesh::materials</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/render/src/eu/render/world.h" line="100" column="17" bodyfile="libs/render/src/eu/render/world.h" bodystart="100" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libs/render/src/eu/render/compiledmesh.h" line="36" column="1" bodyfile="libs/render/src/eu/render/compiledmesh.h" bodystart="37" bodyend="41"/>
+    <location file="libs/render/src/eu/render/world.h" line="97" column="1" bodyfile="libs/render/src/eu/render/world.h" bodystart="98" bodyend="101"/>
     <listofallmembers>
-      <member refid="structeu_1_1render_1_1CompiledMesh_1a51491f7e62e8a4c4e0c3edbfd021b2d3" prot="public" virt="non-virtual"><scope>eu::render::CompiledMesh</scope><name>meshes</name></member>
+      <member refid="structeu_1_1render_1_1CompiledMesh_1a926615214056616b49029ad3e67bb400" prot="public" virt="non-virtual"><scope>eu::render::CompiledMesh</scope><name>geoms</name></member>
+      <member refid="structeu_1_1render_1_1CompiledMesh_1aedd70052aa8d126b19d3870b9dfb71d2" prot="public" virt="non-virtual"><scope>eu::render::CompiledMesh</scope><name>materials</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

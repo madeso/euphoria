@@ -4,33 +4,19 @@
     <compoundname>eu::render::MeshInstance</compoundname>
     <includes refid="world_8h" local="no">world.h</includes>
     <sectiondef kind="public-attrib">
-      <memberdef kind="variable" id="structeu_1_1render_1_1MeshInstance_1a01bc5c4aa1b9709e00c5a713388d792f" prot="public" static="no" mutable="no">
-        <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1CompiledGeom" kindref="compound">CompiledGeom</ref> &gt;</type>
-        <definition>std::shared_ptr&lt;CompiledGeom&gt; eu::render::MeshInstance::geom</definition>
+      <memberdef kind="variable" id="structeu_1_1render_1_1MeshInstance_1ad1d349e5e49cd85bc7a941870b20594f" prot="public" static="no" mutable="no">
+        <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1CompiledMesh" kindref="compound">CompiledMesh</ref> &gt;</type>
+        <definition>std::shared_ptr&lt;CompiledMesh&gt; eu::render::MeshInstance::mesh</definition>
         <argsstring></argsstring>
-        <name>geom</name>
-        <qualifiedname>eu::render::MeshInstance::geom</qualifiedname>
+        <name>mesh</name>
+        <qualifiedname>eu::render::MeshInstance::mesh</qualifiedname>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="91" column="17" bodyfile="libs/render/src/eu/render/world.h" bodystart="91" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="structeu_1_1render_1_1MeshInstance_1a408c145e4dbbc1c852f9fe78897f3e00" prot="public" static="no" mutable="no">
-        <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1CompiledMaterial" kindref="compound">CompiledMaterial</ref> &gt;</type>
-        <definition>std::shared_ptr&lt;CompiledMaterial&gt; eu::render::MeshInstance::material</definition>
-        <argsstring></argsstring>
-        <name>material</name>
-        <qualifiedname>eu::render::MeshInstance::material</qualifiedname>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="92" column="17" bodyfile="libs/render/src/eu/render/world.h" bodystart="92" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/world.h" line="109" column="17" bodyfile="libs/render/src/eu/render/world.h" bodystart="109" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1MeshInstance_1a4ae6b9664ad0a47eedd135e141ca8577" prot="public" static="no" mutable="no">
         <type>std::optional&lt; <ref refid="structeu_1_1Rgb" kindref="compound">Rgb</ref> &gt;</type>
@@ -44,7 +30,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="94" column="15" bodyfile="libs/render/src/eu/render/world.h" bodystart="94" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/world.h" line="111" column="15" bodyfile="libs/render/src/eu/render/world.h" bodystart="111" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1MeshInstance_1a48219f187a6f783cf939efede7a3b0e8" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1m4" kindref="compound">m4</ref></type>
@@ -59,7 +45,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="96" column="8" bodyfile="libs/render/src/eu/render/world.h" bodystart="96" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/world.h" line="113" column="8" bodyfile="libs/render/src/eu/render/world.h" bodystart="113" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1MeshInstance_1a3c0cdc27bbce8bdeb1e9228593bf5dee" prot="public" static="no" mutable="no">
         <type><ref refid="group__render_1gab249aa0de7a8d3bb6c510b1e8ede1e48" kindref="member">Billboarding</ref></type>
@@ -75,7 +61,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="97" column="14" bodyfile="libs/render/src/eu/render/world.h" bodystart="97" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/world.h" line="114" column="14" bodyfile="libs/render/src/eu/render/world.h" bodystart="114" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -96,11 +82,10 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libs/render/src/eu/render/world.h" line="89" column="1" bodyfile="libs/render/src/eu/render/world.h" bodystart="90" bodyend="98"/>
+    <location file="libs/render/src/eu/render/world.h" line="107" column="1" bodyfile="libs/render/src/eu/render/world.h" bodystart="108" bodyend="115"/>
     <listofallmembers>
       <member refid="structeu_1_1render_1_1MeshInstance_1a3c0cdc27bbce8bdeb1e9228593bf5dee" prot="public" virt="non-virtual"><scope>eu::render::MeshInstance</scope><name>billboarding</name></member>
-      <member refid="structeu_1_1render_1_1MeshInstance_1a01bc5c4aa1b9709e00c5a713388d792f" prot="public" virt="non-virtual"><scope>eu::render::MeshInstance</scope><name>geom</name></member>
-      <member refid="structeu_1_1render_1_1MeshInstance_1a408c145e4dbbc1c852f9fe78897f3e00" prot="public" virt="non-virtual"><scope>eu::render::MeshInstance</scope><name>material</name></member>
+      <member refid="structeu_1_1render_1_1MeshInstance_1ad1d349e5e49cd85bc7a941870b20594f" prot="public" virt="non-virtual"><scope>eu::render::MeshInstance</scope><name>mesh</name></member>
       <member refid="structeu_1_1render_1_1MeshInstance_1a4ae6b9664ad0a47eedd135e141ca8577" prot="public" virt="non-virtual"><scope>eu::render::MeshInstance</scope><name>outline</name></member>
       <member refid="structeu_1_1render_1_1MeshInstance_1a48219f187a6f783cf939efede7a3b0e8" prot="public" virt="non-virtual"><scope>eu::render::MeshInstance</scope><name>transform</name></member>
     </listofallmembers>

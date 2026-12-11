@@ -2,10 +2,24 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="hash_8h" kind="file" language="C++">
     <compoundname>hash.h</compoundname>
+    <includedby refid="texture_8file_8h" local="yes">libs/render/src/eu/render/texture.file.h</includedby>
+    <invincdepgraph>
+      <node id="1">
+        <label>libs/core/src/eu/core/hash.h</label>
+        <link refid="hash_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>libs/render/src/eu/render/texture.file.h</label>
+        <link refid="texture_8file_8h"/>
+      </node>
+    </invincdepgraph>
     <innerclass refid="structeu_1_1core_1_1HashCombiner" prot="public">eu::core::HashCombiner</innerclass>
     <innernamespace refid="namespaceeu">eu</innernamespace>
     <innernamespace refid="namespaceeu_1_1core">eu::core</innernamespace>
     <sectiondef kind="define">
+      <member refid="group__hash_1ga92e8365d0f2606cfecb18f05262a345d" kind="define"><name>HASH_DEF_DECLARE</name></member>
       <member refid="group__hash_1ga9038dc1dac99b31ae58ae04bee68d416" kind="define"><name>HASH_DEF_BEGIN</name></member>
       <member refid="group__hash_1ga102a60c28b17bc852589bbb26135173b" kind="define"><name>HASH_DEF</name></member>
       <member refid="group__hash_1gadea525dabdf353ba96abce59e6a5dadd" kind="define"><name>HASH_DEF_END</name></member>

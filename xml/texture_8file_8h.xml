@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="texture_8file_8h" kind="file" language="C++">
+    <compoundname>texture.file.h</compoundname>
+    <includes refid="hash_8h" local="yes">eu/core/hash.h</includes>
+    <includes refid="texture_8h" local="yes">eu/render/texture.h</includes>
+    <incdepgraph>
+      <node id="5">
+        <label>eu/base/size.h</label>
+        <link refid="size_8h"/>
+      </node>
+      <node id="7">
+        <label>eu/core/color.h</label>
+        <link refid="color_8h"/>
+      </node>
+      <node id="2">
+        <label>eu/core/hash.h</label>
+        <link refid="hash_8h"/>
+      </node>
+      <node id="6">
+        <label>eu/render/opengl_labels.h</label>
+        <link refid="opengl__labels_8h"/>
+      </node>
+      <node id="1">
+        <label>libs/render/src/eu/render/texture.file.h</label>
+        <link refid="texture_8file_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>eu/render/texture.h</label>
+        <link refid="texture_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>memory</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="structeu_1_1render_1_1TextureReference" prot="public">eu::render::TextureReference</innerclass>
+    <innerclass refid="structeu_1_1render_1_1TextureCache" prot="public">eu::render::TextureCache</innerclass>
+    <innernamespace refid="namespaceeu">eu</innernamespace>
+    <innernamespace refid="namespaceeu_1_1render">eu::render</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/render/src/eu/render/texture.file.h"/>
+  </compounddef>
+</doxygen>

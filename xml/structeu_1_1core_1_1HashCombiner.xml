@@ -17,7 +17,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/hash.h" line="27" column="13" bodyfile="libs/core/src/eu/core/hash.h" bodystart="27" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/hash.h" line="28" column="13" bodyfile="libs/core/src/eu/core/hash.h" bodystart="28" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -46,7 +46,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/hash.h" line="38" column="14" bodyfile="libs/core/src/eu/core/hash.h" bodystart="38" bodyend="42"/>
+        <location file="libs/core/src/eu/core/hash.h" line="39" column="14" bodyfile="libs/core/src/eu/core/hash.h" bodystart="39" bodyend="43"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -57,7 +57,7 @@
 </simplesect>
 </para>
     </detaileddescription>
-    <location file="libs/core/src/eu/core/hash.h" line="25" column="1" bodyfile="libs/core/src/eu/core/hash.h" bodystart="26" bodyend="43"/>
+    <location file="libs/core/src/eu/core/hash.h" line="26" column="1" bodyfile="libs/core/src/eu/core/hash.h" bodystart="27" bodyend="44"/>
     <listofallmembers>
       <member refid="structeu_1_1core_1_1HashCombiner_1ae993dbf457a68d2b4ea6b201d9612c42" prot="public" virt="non-virtual"><scope>eu::core::HashCombiner</scope><name>combine</name></member>
       <member refid="structeu_1_1core_1_1HashCombiner_1a846256cc7801958984aa3bf9513879eb" prot="public" virt="non-virtual"><scope>eu::core::HashCombiner</scope><name>result</name></member>

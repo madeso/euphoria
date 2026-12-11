@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1render_1_1CompiledTransformedGeom" kind="struct" language="C++" prot="public">
+    <compoundname>eu::render::CompiledTransformedGeom</compoundname>
+    <includes refid="world_8h" local="no">world.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1render_1_1CompiledTransformedGeom_1a0cc6597a03e2f862a21191e22ed1004c" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string eu::render::CompiledTransformedGeom::name</definition>
+        <argsstring></argsstring>
+        <name>name</name>
+        <qualifiedname>eu::render::CompiledTransformedGeom::name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/render/src/eu/render/world.h" line="92" column="17" bodyfile="libs/render/src/eu/render/world.h" bodystart="92" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1render_1_1CompiledTransformedGeom_1a1c6ae86941f8a298ae38c3f5ef3e5e90" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1m4" kindref="compound">m4</ref></type>
+        <definition>m4 eu::render::CompiledTransformedGeom::transform</definition>
+        <argsstring></argsstring>
+        <name>transform</name>
+        <qualifiedname>eu::render::CompiledTransformedGeom::transform</qualifiedname>
+        <initializer>= <ref refid="group__math_1ga5957f0b19a66d6e1123f22d681e726e0" kindref="member">m4_identity</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/render/src/eu/render/world.h" line="93" column="8" bodyfile="libs/render/src/eu/render/world.h" bodystart="93" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1render_1_1CompiledTransformedGeom_1a7aec7ddf44df91c4dd9556c821ca77fb" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; <ref refid="structeu_1_1render_1_1CompiledMeshGeom" kindref="compound">CompiledMeshGeom</ref> &gt;</type>
+        <definition>std::vector&lt;CompiledMeshGeom&gt; eu::render::CompiledTransformedGeom::geoms</definition>
+        <argsstring></argsstring>
+        <name>geoms</name>
+        <qualifiedname>eu::render::CompiledTransformedGeom::geoms</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/render/src/eu/render/world.h" line="94" column="17" bodyfile="libs/render/src/eu/render/world.h" bodystart="94" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="2">
+        <label>eu::m4</label>
+        <link refid="structeu_1_1m4"/>
+      </node>
+      <node id="1">
+        <label>eu::render::CompiledTransformedGeom</label>
+        <link refid="structeu_1_1render_1_1CompiledTransformedGeom"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>transform</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="libs/render/src/eu/render/world.h" line="90" column="1" bodyfile="libs/render/src/eu/render/world.h" bodystart="91" bodyend="95"/>
+    <listofallmembers>
+      <member refid="structeu_1_1render_1_1CompiledTransformedGeom_1a7aec7ddf44df91c4dd9556c821ca77fb" prot="public" virt="non-virtual"><scope>eu::render::CompiledTransformedGeom</scope><name>geoms</name></member>
+      <member refid="structeu_1_1render_1_1CompiledTransformedGeom_1a0cc6597a03e2f862a21191e22ed1004c" prot="public" virt="non-virtual"><scope>eu::render::CompiledTransformedGeom</scope><name>name</name></member>
+      <member refid="structeu_1_1render_1_1CompiledTransformedGeom_1a1c6ae86941f8a298ae38c3f5ef3e5e90" prot="public" virt="non-virtual"><scope>eu::render::CompiledTransformedGeom</scope><name>transform</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

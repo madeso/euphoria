@@ -72,8 +72,7 @@ $(function() { codefold.init(); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a01bc5c4aa1b9709e00c5a713388d792f" id="r_a01bc5c4aa1b9709e00c5a713388d792f"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledGeom.html">CompiledGeom</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a01bc5c4aa1b9709e00c5a713388d792f">geom</a></td></tr>
-<tr class="memitem:a408c145e4dbbc1c852f9fe78897f3e00" id="r_a408c145e4dbbc1c852f9fe78897f3e00"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledMaterial.html">CompiledMaterial</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a408c145e4dbbc1c852f9fe78897f3e00">material</a></td></tr>
+<tr class="memitem:ad1d349e5e49cd85bc7a941870b20594f" id="r_ad1d349e5e49cd85bc7a941870b20594f"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledMesh.html">CompiledMesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad1d349e5e49cd85bc7a941870b20594f">mesh</a></td></tr>
 <tr class="memitem:a4ae6b9664ad0a47eedd135e141ca8577" id="r_a4ae6b9664ad0a47eedd135e141ca8577"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structeu_1_1Rgb.html">Rgb</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ae6b9664ad0a47eedd135e141ca8577">outline</a></td></tr>
 <tr class="memitem:a48219f187a6f783cf939efede7a3b0e8" id="r_a48219f187a6f783cf939efede7a3b0e8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structeu_1_1m4.html">m4</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48219f187a6f783cf939efede7a3b0e8">transform</a> = <a class="el" href="group__math.html#ga5957f0b19a66d6e1123f22d681e726e0">m4_identity</a></td></tr>
 <tr class="memitem:a3c0cdc27bbce8bdeb1e9228593bf5dee" id="r_a3c0cdc27bbce8bdeb1e9228593bf5dee"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__render.html#gab249aa0de7a8d3bb6c510b1e8ede1e48">Billboarding</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c0cdc27bbce8bdeb1e9228593bf5dee">billboarding</a> = <a class="el" href="group__render.html#ggab249aa0de7a8d3bb6c510b1e8ede1e48a334c4a4c42fdb79d7ebc3e73b517e6f8">Billboarding::none</a></td></tr>
@@ -82,7 +81,7 @@ Public Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Stores Geom + Material (aka a mesh) and its current transform. </p>
 
-<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00089">89</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00107">107</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a3c0cdc27bbce8bdeb1e9228593bf5dee" name="a3c0cdc27bbce8bdeb1e9228593bf5dee"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3c0cdc27bbce8bdeb1e9228593bf5dee">&#9670;&#160;</a></span>billboarding</h2>
@@ -98,39 +97,23 @@ Public Attributes</h2></td></tr>
 
 <p>if not none, rotation is ignored </p>
 
-<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00097">97</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00114">114</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
 
 </div>
 </div>
-<a id="a01bc5c4aa1b9709e00c5a713388d792f" name="a01bc5c4aa1b9709e00c5a713388d792f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a01bc5c4aa1b9709e00c5a713388d792f">&#9670;&#160;</a></span>geom</h2>
+<a id="ad1d349e5e49cd85bc7a941870b20594f" name="ad1d349e5e49cd85bc7a941870b20594f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1d349e5e49cd85bc7a941870b20594f">&#9670;&#160;</a></span>mesh</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::shared_ptr&lt;<a class="el" href="structeu_1_1render_1_1CompiledGeom.html">CompiledGeom</a>&gt; eu::render::MeshInstance::geom</td>
+          <td class="memname">std::shared_ptr&lt;<a class="el" href="structeu_1_1render_1_1CompiledMesh.html">CompiledMesh</a>&gt; eu::render::MeshInstance::mesh</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00091">91</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
-
-</div>
-</div>
-<a id="a408c145e4dbbc1c852f9fe78897f3e00" name="a408c145e4dbbc1c852f9fe78897f3e00"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a408c145e4dbbc1c852f9fe78897f3e00">&#9670;&#160;</a></span>material</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::shared_ptr&lt;<a class="el" href="structeu_1_1render_1_1CompiledMaterial.html">CompiledMaterial</a>&gt; eu::render::MeshInstance::material</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00092">92</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00109">109</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
 
 </div>
 </div>
@@ -146,7 +129,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00094">94</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00111">111</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
 
 </div>
 </div>
@@ -162,7 +145,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00096">96</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00113">113</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
 
 </div>
 </div>

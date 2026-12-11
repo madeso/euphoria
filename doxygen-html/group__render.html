@@ -134,7 +134,9 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a Geom on the GPU.  <a href="structeu_1_1render_1_1CompiledGeom.html#details">More...</a><br /></td></tr>
 <tr class="memitem:eu_3A_3Arender_3A_3ACompiledGeom_5FTransformInstance" id="r_eu_3A_3Arender_3A_3ACompiledGeom_5FTransformInstance"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1render_1_1CompiledGeom__TransformInstance.html">eu::render::CompiledGeom_TransformInstance</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a Geom on the GPU, instanced on a transform.  <a href="structeu_1_1render_1_1CompiledGeom__TransformInstance.html#details">More...</a><br /></td></tr>
-<tr class="memitem:eu_3A_3Arender_3A_3ALocalAxis" id="r_eu_3A_3Arender_3A_3ALocalAxis"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1render_1_1LocalAxis.html">eu::render::LocalAxis</a></td></tr>
+<tr class="memitem:eu_3A_3Arender_3A_3ACompiledMeshGeom" id="r_eu_3A_3Arender_3A_3ACompiledMeshGeom"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1render_1_1CompiledMeshGeom.html">eu::render::CompiledMeshGeom</a></td></tr>
+<tr class="memitem:eu_3A_3Arender_3A_3ACompiledTransformedGeom" id="r_eu_3A_3Arender_3A_3ACompiledTransformedGeom"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1render_1_1CompiledTransformedGeom.html">eu::render::CompiledTransformedGeom</a></td></tr>
+<tr class="memitem:eu_3A_3Arender_3A_3ACompiledMesh" id="r_eu_3A_3Arender_3A_3ACompiledMesh"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1render_1_1CompiledMesh.html">eu::render::CompiledMesh</a></td></tr>
 <tr class="memitem:eu_3A_3Arender_3A_3AMeshInstance" id="r_eu_3A_3Arender_3A_3AMeshInstance"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1render_1_1MeshInstance.html">eu::render::MeshInstance</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stores Geom + Material (aka a mesh) and its current transform.  <a href="structeu_1_1render_1_1MeshInstance.html#details">More...</a><br /></td></tr>
 <tr class="memitem:eu_3A_3Arender_3A_3AMeshInstance_5FTransformInstanced" id="r_eu_3A_3Arender_3A_3AMeshInstance_5FTransformInstanced"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1render_1_1MeshInstance__TransformInstanced.html">eu::render::MeshInstance_TransformInstanced</a></td></tr>
@@ -282,9 +284,11 @@ Functions</h2></td></tr>
 <tr class="memitem:ga8411acfcbf16761ef09f43f358b7c1f1" id="r_ga8411acfcbf16761ef09f43f358b7c1f1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8411acfcbf16761ef09f43f358b7c1f1">eu::render::bind_texture_cubemap</a> (<a class="el" href="structeu_1_1render_1_1State.html">State</a> *states, const <a class="el" href="structeu_1_1render_1_1Uniform.html">Uniform</a> &amp;uniform, const <a class="el" href="structeu_1_1render_1_1TextureCubemap.html">TextureCubemap</a> &amp;texture)</td></tr>
 <tr class="memitem:ga7a86327a77f7c7db91fb1ec4457501ff" id="r_ga7a86327a77f7c7db91fb1ec4457501ff"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledGeom.html">CompiledGeom</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7a86327a77f7c7db91fb1ec4457501ff">eu::render::compile_geom</a> (<a class="el" href="group__debug.html#gabd34c805e47ae972bc6f5b1e406e921d">DEBUG_LABEL_ARG_MANY</a> const <a class="el" href="structeu_1_1core_1_1Geom.html">core::Geom</a> &amp;, const <a class="el" href="structeu_1_1core_1_1CompiledGeomVertexAttributes.html">core::CompiledGeomVertexAttributes</a> &amp;layout)</td></tr>
 <tr class="memitem:ga9e2d3909a86a1286154f50e1b182aea8" id="r_ga9e2d3909a86a1286154f50e1b182aea8"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledGeom__TransformInstance.html">CompiledGeom_TransformInstance</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9e2d3909a86a1286154f50e1b182aea8">eu::render::compile_geom_with_transform_instance</a> (<a class="el" href="group__debug.html#gabd34c805e47ae972bc6f5b1e406e921d">DEBUG_LABEL_ARG_MANY</a> const <a class="el" href="structeu_1_1core_1_1Geom.html">core::Geom</a> &amp;, const <a class="el" href="structeu_1_1core_1_1CompiledGeomVertexAttributes.html">core::CompiledGeomVertexAttributes</a> &amp;layout, std::size_t max_instances)</td></tr>
+<tr class="memitem:ga437d50f111ca191f8c673b8ddf281663" id="r_ga437d50f111ca191f8c673b8ddf281663"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledMesh.html">CompiledMesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga437d50f111ca191f8c673b8ddf281663">eu::render::make_compiled_mesh</a> (const std::string &amp;name, std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledGeom.html">CompiledGeom</a> &gt; geom, std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledMaterial.html">CompiledMaterial</a> &gt; material)</td></tr>
+<tr class="memitem:gaeefeefe3e495d401bdaccac9f1972797" id="r_gaeefeefe3e495d401bdaccac9f1972797"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structeu_1_1render_1_1CompiledMesh.html">CompiledMesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaeefeefe3e495d401bdaccac9f1972797">eu::render::compile_mesh</a> (<a class="el" href="group__debug.html#gabd34c805e47ae972bc6f5b1e406e921d">DEBUG_LABEL_ARG_MANY</a> const <a class="el" href="structeu_1_1core_1_1Mesh.html">core::Mesh</a> &amp;mesh, const <a class="el" href="structeu_1_1core_1_1CompiledGeomVertexAttributes.html">core::CompiledGeomVertexAttributes</a> &amp;geom_layout, const <a class="el" href="structeu_1_1render_1_1Renderer.html">Renderer</a> *shaders, <a class="el" href="structeu_1_1render_1_1TextureCache.html">TextureCache</a> *textures)</td></tr>
 <tr class="memitem:gab8f162bec384e0fd82b4237a2bfd32d6" id="r_gab8f162bec384e0fd82b4237a2bfd32d6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structeu_1_1m4.html">m4</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab8f162bec384e0fd82b4237a2bfd32d6">eu::render::transform_from_rotation</a> (const <a class="el" href="structeu_1_1v3.html">v3</a> &amp;position, const <a class="el" href="structeu_1_1Ypr.html">Ypr</a> &amp;ypr)</td></tr>
 <tr class="memitem:gaf72cbecec8e96155ad5b06f8cfe8ff2e" id="r_gaf72cbecec8e96155ad5b06f8cfe8ff2e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structeu_1_1m4.html">m4</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf72cbecec8e96155ad5b06f8cfe8ff2e">eu::render::transform_from_billboard</a> (const <a class="el" href="structeu_1_1v3.html">v3</a> &amp;position, <a class="el" href="#gab249aa0de7a8d3bb6c510b1e8ede1e48">Billboarding</a> billboarding, const <a class="el" href="structeu_1_1render_1_1CompiledCamera.html">CompiledCamera</a> &amp;cc)</td></tr>
-<tr class="memitem:ga878aa55172383d3efc4b7c9164e12578" id="r_ga878aa55172383d3efc4b7c9164e12578"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1MeshInstance.html">MeshInstance</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga878aa55172383d3efc4b7c9164e12578">eu::render::make_mesh_instance</a> (std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledGeom.html">CompiledGeom</a> &gt; geom, std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledMaterial.html">CompiledMaterial</a> &gt; mat)</td></tr>
+<tr class="memitem:gaa4fb3b669881d84f170135b651be80f4" id="r_gaa4fb3b669881d84f170135b651be80f4"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1MeshInstance.html">MeshInstance</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa4fb3b669881d84f170135b651be80f4">eu::render::make_mesh_instance</a> (std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledMesh.html">CompiledMesh</a> &gt; mesh)</td></tr>
 <tr class="memitem:gada3c334d24e594d8ec52ed9cd39de0dd" id="r_gada3c334d24e594d8ec52ed9cd39de0dd"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1MeshInstance__TransformInstanced.html">MeshInstance_TransformInstanced</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gada3c334d24e594d8ec52ed9cd39de0dd">eu::render::make_mesh_instance</a> (std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledGeom__TransformInstance.html">CompiledGeom_TransformInstance</a> &gt; geom, std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledMaterial.html">CompiledMaterial</a> &gt; mat)</td></tr>
 <tr class="memitem:ga661feb90f9290f9f983f297d559b7956" id="r_ga661feb90f9290f9f983f297d559b7956"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga661feb90f9290f9f983f297d559b7956">eu::render::render_geom</a> (const <a class="el" href="structeu_1_1render_1_1CompiledGeom.html">CompiledGeom</a> &amp;geom)</td></tr>
 <tr class="memitem:ga420c8a229e7b1a8eb166df6e7c47abb4" id="r_ga420c8a229e7b1a8eb166df6e7c47abb4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga420c8a229e7b1a8eb166df6e7c47abb4">eu::render::render_geom_instanced</a> (const <a class="el" href="structeu_1_1render_1_1MeshInstance__TransformInstanced.html">MeshInstance_TransformInstanced</a> &amp;instanced)</td></tr>
@@ -389,7 +393,7 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="ggab249aa0de7a8d3bb6c510b1e8ede1e48ad56ef2b8111596c3345b42a6e2be5325" name="ggab249aa0de7a8d3bb6c510b1e8ede1e48ad56ef2b8111596c3345b42a6e2be5325"></a>axial_y_fast&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00079">79</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00075">75</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
 
 </div>
 </div>
@@ -904,6 +908,39 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="gaeefeefe3e495d401bdaccac9f1972797" name="gaeefeefe3e495d401bdaccac9f1972797"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaeefeefe3e495d401bdaccac9f1972797">&#9670;&#160;</a></span>compile_mesh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structeu_1_1render_1_1CompiledMesh.html">CompiledMesh</a> eu::render::compile_mesh </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__debug.html#gabd34c805e47ae972bc6f5b1e406e921d">DEBUG_LABEL_ARG_MANY</a> const <a class="el" href="structeu_1_1core_1_1Mesh.html">core::Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1core_1_1CompiledGeomVertexAttributes.html">core::CompiledGeomVertexAttributes</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>geom_layout</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1render_1_1Renderer.html">Renderer</a> *</td>          <td class="paramname"><span class="paramname"><em>shaders</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structeu_1_1render_1_1TextureCache.html">TextureCache</a> *</td>          <td class="paramname"><span class="paramname"><em>textures</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="world_8h.html">world.h</a>&gt;</code></p>
+
+</div>
+</div>
 <a id="gadbbc30dc5b709d2c5378943ea468c5a4" name="gadbbc30dc5b709d2c5378943ea468c5a4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gadbbc30dc5b709d2c5378943ea468c5a4">&#9670;&#160;</a></span>create_vectors() <span class="overload">[1/2]</span></h2>
 
@@ -1028,21 +1065,26 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="ga878aa55172383d3efc4b7c9164e12578" name="ga878aa55172383d3efc4b7c9164e12578"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga878aa55172383d3efc4b7c9164e12578">&#9670;&#160;</a></span>make_mesh_instance() <span class="overload">[1/2]</span></h2>
+<a id="ga437d50f111ca191f8c673b8ddf281663" name="ga437d50f111ca191f8c673b8ddf281663"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga437d50f111ca191f8c673b8ddf281663">&#9670;&#160;</a></span>make_compiled_mesh()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1MeshInstance.html">MeshInstance</a> &gt; eu::render::make_mesh_instance </td>
+          <td class="memname">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledMesh.html">CompiledMesh</a> &gt; eu::render::make_compiled_mesh </td>
           <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledGeom.html">CompiledGeom</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>geom</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledMaterial.html">CompiledMaterial</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>mat</em></span>&#160;)</td>
+          <td class="paramtype">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledMaterial.html">CompiledMaterial</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>material</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1052,7 +1094,7 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="gada3c334d24e594d8ec52ed9cd39de0dd" name="gada3c334d24e594d8ec52ed9cd39de0dd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gada3c334d24e594d8ec52ed9cd39de0dd">&#9670;&#160;</a></span>make_mesh_instance() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gada3c334d24e594d8ec52ed9cd39de0dd">&#9670;&#160;</a></span>make_mesh_instance() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1066,6 +1108,25 @@ Variables</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledMaterial.html">CompiledMaterial</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>mat</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="world_8h.html">world.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="gaa4fb3b669881d84f170135b651be80f4" name="gaa4fb3b669881d84f170135b651be80f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa4fb3b669881d84f170135b651be80f4">&#9670;&#160;</a></span>make_mesh_instance() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1MeshInstance.html">MeshInstance</a> &gt; eu::render::make_mesh_instance </td>
+          <td>(</td>
+          <td class="paramtype">std::shared_ptr&lt; <a class="el" href="structeu_1_1render_1_1CompiledMesh.html">CompiledMesh</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span></td><td>)</td>
+          <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1324,7 +1385,7 @@ Variables</h2></td></tr>
 
 <p><code>#include &lt;<a class="el" href="world_8h.html">world.h</a>&gt;</code></p>
 
-<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00134">134</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="world_8h_source.html#l00151">151</a> of file <a class="el" href="world_8h_source.html">world.h</a>.</p>
 
 </div>
 </div>

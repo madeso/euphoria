@@ -18,6 +18,20 @@
         </inbodydescription>
         <location file="libs/core/src/eu/core/mesh.h" line="11" column="10" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="11" bodyend="-1"/>
       </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1MeshGeom_1aab141391ee16a62ee554c4b4a0a587d4" prot="public" static="no" mutable="no">
+        <type>std::size_t</type>
+        <definition>std::size_t eu::core::MeshGeom::material</definition>
+        <argsstring></argsstring>
+        <name>material</name>
+        <qualifiedname>eu::core::MeshGeom::material</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/mesh.h" line="12" column="17" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="12" bodyend="-1"/>
+      </memberdef>
     </sectiondef>
     <briefdescription>
     </briefdescription>
@@ -39,6 +53,7 @@
     <location file="libs/core/src/eu/core/mesh.h" line="9" column="1" bodyfile="libs/core/src/eu/core/mesh.h" bodystart="10" bodyend="13"/>
     <listofallmembers>
       <member refid="structeu_1_1core_1_1MeshGeom_1ab84d691dda478d27cad15200166b0a14" prot="public" virt="non-virtual"><scope>eu::core::MeshGeom</scope><name>geom</name></member>
+      <member refid="structeu_1_1core_1_1MeshGeom_1aab141391ee16a62ee554c4b4a0a587d4" prot="public" virt="non-virtual"><scope>eu::core::MeshGeom</scope><name>material</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

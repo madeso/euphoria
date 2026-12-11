@@ -13,7 +13,8 @@
     <innerclass refid="structeu_1_1core_1_1LoadedGlyph" prot="public">eu::core::LoadedGlyph</innerclass>
     <innerclass refid="structeu_1_1core_1_1LoadedFont" prot="public">eu::core::LoadedFont</innerclass>
     <innerclass refid="structeu_1_1core_1_1MeshGeom" prot="public">eu::core::MeshGeom</innerclass>
-    <innerclass refid="structeu_1_1core_1_1TransformedMesh" prot="public">eu::core::TransformedMesh</innerclass>
+    <innerclass refid="structeu_1_1core_1_1TransformedGeom" prot="public">eu::core::TransformedGeom</innerclass>
+    <innerclass refid="structeu_1_1core_1_1Material" prot="public">eu::core::Material</innerclass>
     <innerclass refid="structeu_1_1core_1_1Mesh" prot="public">eu::core::Mesh</innerclass>
     <innerclass refid="structeu_1_1core_1_1SCurve" prot="public">eu::core::SCurve</innerclass>
     <innerclass refid="structeu_1_1core_1_1UniformBufferSetup" prot="public">eu::core::UniformBufferSetup</innerclass>

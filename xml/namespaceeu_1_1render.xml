@@ -18,11 +18,6 @@
     <innerclass refid="structeu_1_1render_1_1LerpData" prot="public">eu::render::LerpData</innerclass>
     <innerclass refid="structeu_1_1render_1_1InputCommand" prot="public">eu::render::InputCommand</innerclass>
     <innerclass refid="structeu_1_1render_1_1RenderCommand" prot="public">eu::render::RenderCommand</innerclass>
-    <innerclass refid="structeu_1_1render_1_1CompiledMeshGeom" prot="public">eu::render::CompiledMeshGeom</innerclass>
-    <innerclass refid="structeu_1_1render_1_1CompiledTransformedMesh" prot="public">eu::render::CompiledTransformedMesh</innerclass>
-    <innerclass refid="structeu_1_1render_1_1CompiledMesh" prot="public">eu::render::CompiledMesh</innerclass>
-    <innerclass refid="structeu_1_1render_1_1TransformedMeshInWorld" prot="public">eu::render::TransformedMeshInWorld</innerclass>
-    <innerclass refid="structeu_1_1render_1_1MeshInWorld" prot="public">eu::render::MeshInWorld</innerclass>
     <innerclass refid="structeu_1_1render_1_1DebugLine" prot="public">eu::render::DebugLine</innerclass>
     <innerclass refid="structeu_1_1render_1_1DebugRender" prot="public">eu::render::DebugRender</innerclass>
     <innerclass refid="structeu_1_1render_1_1Glyph" prot="public">eu::render::Glyph</innerclass>
@@ -82,6 +77,8 @@
     <innerclass refid="structeu_1_1render_1_1CameraVectors" prot="public">eu::render::CameraVectors</innerclass>
     <innerclass refid="structeu_1_1render_1_1State" prot="public">eu::render::State</innerclass>
     <innerclass refid="structeu_1_1render_1_1StateChanger" prot="public">eu::render::StateChanger</innerclass>
+    <innerclass refid="structeu_1_1render_1_1TextureReference" prot="public">eu::render::TextureReference</innerclass>
+    <innerclass refid="structeu_1_1render_1_1TextureCache" prot="public">eu::render::TextureCache</innerclass>
     <innerclass refid="structeu_1_1render_1_1BaseTexture" prot="public">eu::render::BaseTexture</innerclass>
     <innerclass refid="structeu_1_1render_1_1Texture2d" prot="public">eu::render::Texture2d</innerclass>
     <innerclass refid="structeu_1_1render_1_1TextureCubemap" prot="public">eu::render::TextureCubemap</innerclass>
@@ -92,7 +89,9 @@
     <innerclass refid="structeu_1_1render_1_1BoundUniformBuffer" prot="public">eu::render::BoundUniformBuffer</innerclass>
     <innerclass refid="structeu_1_1render_1_1CompiledGeom" prot="public">eu::render::CompiledGeom</innerclass>
     <innerclass refid="structeu_1_1render_1_1CompiledGeom__TransformInstance" prot="public">eu::render::CompiledGeom_TransformInstance</innerclass>
-    <innerclass refid="structeu_1_1render_1_1LocalAxis" prot="public">eu::render::LocalAxis</innerclass>
+    <innerclass refid="structeu_1_1render_1_1CompiledMeshGeom" prot="public">eu::render::CompiledMeshGeom</innerclass>
+    <innerclass refid="structeu_1_1render_1_1CompiledTransformedGeom" prot="public">eu::render::CompiledTransformedGeom</innerclass>
+    <innerclass refid="structeu_1_1render_1_1CompiledMesh" prot="public">eu::render::CompiledMesh</innerclass>
     <innerclass refid="structeu_1_1render_1_1MeshInstance" prot="public">eu::render::MeshInstance</innerclass>
     <innerclass refid="structeu_1_1render_1_1MeshInstance__TransformInstanced" prot="public">eu::render::MeshInstance_TransformInstanced</innerclass>
     <innerclass refid="structeu_1_1render_1_1DirectionalLight" prot="public">eu::render::DirectionalLight</innerclass>
@@ -437,28 +436,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="libs/render/src/eu/render/canvas.h" line="166" column="7" declfile="libs/render/src/eu/render/canvas.h" declline="166" declcolumn="7"/>
-      </memberdef>
-      <memberdef kind="function" id="namespaceeu_1_1render_1ad6303530478636ae6eb52564cb840397" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="structeu_1_1render_1_1CompiledMesh" kindref="compound">CompiledMesh</ref></type>
-        <definition>CompiledMesh eu::render::compile_mesh</definition>
-        <argsstring>(DEBUG_LABEL_ARG_MANY const core::Mesh &amp;mesh, const core::CompiledGeomVertexAttributes &amp;geom_layout)</argsstring>
-        <name>compile_mesh</name>
-        <qualifiedname>eu::render::compile_mesh</qualifiedname>
-        <param>
-          <type><ref refid="group__debug_1gabd34c805e47ae972bc6f5b1e406e921d" kindref="member">DEBUG_LABEL_ARG_MANY</ref> const <ref refid="structeu_1_1core_1_1Mesh" kindref="compound">core::Mesh</ref> &amp;</type>
-          <declname>mesh</declname>
-        </param>
-        <param>
-          <type>const <ref refid="structeu_1_1core_1_1CompiledGeomVertexAttributes" kindref="compound">core::CompiledGeomVertexAttributes</ref> &amp;</type>
-          <declname>geom_layout</declname>
-        </param>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libs/render/src/eu/render/compiledmesh.h" line="43" column="14" declfile="libs/render/src/eu/render/compiledmesh.h" declline="43" declcolumn="14"/>
       </memberdef>
       <member refid="group__render_1ga6a8ef58e235dd04c1bb6c5848bff8ce9" kind="function"><name>draw_frustum</name></member>
       <member refid="group__render_1ga750fd17d78e17bcaf8571acac0fc519b" kind="function"><name>vec_from_lin</name></member>
@@ -913,11 +890,65 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/space.h" line="15" column="15" declfile="libs/render/src/eu/render/space.h" declline="15" declcolumn="15"/>
+        <location file="libs/render/src/eu/render/space.h" line="16" column="15" declfile="libs/render/src/eu/render/space.h" declline="16" declcolumn="15"/>
       </memberdef>
       <member refid="group__render_1ga5bb1733b57b1d0b9e47e84e2d36e02c3" kind="function"><name>bind_texture_2d</name></member>
       <member refid="group__render_1gaade6a54d64cd6ed1b5f737e428e37d11" kind="function"><name>bind_texture_2d</name></member>
       <member refid="group__render_1ga8411acfcbf16761ef09f43f358b7c1f1" kind="function"><name>bind_texture_cubemap</name></member>
+      <memberdef kind="function" id="namespaceeu_1_1render_1a4cdeadbd30e699b0db24505b829c6568" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool eu::render::operator==</definition>
+        <argsstring>(const TextureReference &amp;lhs, const TextureReference &amp;rhs)</argsstring>
+        <name>operator==</name>
+        <qualifiedname>eu::render::operator==</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1render_1_1TextureReference" kindref="compound">TextureReference</ref> &amp;</type>
+          <declname>lhs</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1render_1_1TextureReference" kindref="compound">TextureReference</ref> &amp;</type>
+          <declname>rhs</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/render/src/eu/render/texture.file.h" line="13" column="6" declfile="libs/render/src/eu/render/texture.file.h" declline="13" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1render_1a2e0f7696300ce98e8f52649ca9568266" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1Texture2d" kindref="compound">eu::render::Texture2d</ref> &gt;</type>
+        <definition>std::shared_ptr&lt; eu::render::Texture2d &gt; eu::render::load_texture</definition>
+        <argsstring>(const std::string &amp;path, eu::render::ColorData cd, eu::render::TextureEdge texture_edge=eu::render::TextureEdge::repeat, eu::render::Transparency transparency=eu::render::Transparency::exclude)</argsstring>
+        <name>load_texture</name>
+        <qualifiedname>eu::render::load_texture</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>path</declname>
+        </param>
+        <param>
+          <type><ref refid="group__texture_1ga4c49cf44c6f0f36c25cc3fd17be1dda5" kindref="member">eu::render::ColorData</ref></type>
+          <declname>cd</declname>
+        </param>
+        <param>
+          <type><ref refid="group__texture_1gabe62780d98ba206d6fabc6fe5233d1a3" kindref="member">eu::render::TextureEdge</ref></type>
+          <declname>texture_edge</declname>
+          <defval><ref refid="group__texture_1ggabe62780d98ba206d6fabc6fe5233d1a3a32cf6da134a8b268cf4ab6b79a9a5ad9" kindref="member">eu::render::TextureEdge::repeat</ref></defval>
+        </param>
+        <param>
+          <type><ref refid="group__texture_1ga5b945431a3e7a9568374b883c85565d7" kindref="member">eu::render::Transparency</ref></type>
+          <declname>transparency</declname>
+          <defval><ref refid="group__texture_1gga5b945431a3e7a9568374b883c85565d7a18acedb191d664dc01b71835ae33caef" kindref="member">eu::render::Transparency::exclude</ref></defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/render/src/eu/render/texture.file.h" line="20" column="17" declfile="libs/render/src/eu/render/texture.file.h" declline="20" declcolumn="17"/>
+      </memberdef>
       <member refid="group__texture_1gaf1a9eb9174786be8ec712aa7d8891200" kind="function"><name>load_image_from_color</name></member>
       <member refid="group__texture_1ga458cbe8a21306ccd47b408340440c60d" kind="function"><name>load_cubemap_from_color</name></member>
       <member refid="group__texture_1ga1e6e831737209f381f2f34fd68b360d8" kind="function"><name>build_simple_framebuffer</name></member>
@@ -1001,9 +1032,11 @@
       </memberdef>
       <member refid="group__render_1ga7a86327a77f7c7db91fb1ec4457501ff" kind="function"><name>compile_geom</name></member>
       <member refid="group__render_1ga9e2d3909a86a1286154f50e1b182aea8" kind="function"><name>compile_geom_with_transform_instance</name></member>
+      <member refid="group__render_1ga437d50f111ca191f8c673b8ddf281663" kind="function"><name>make_compiled_mesh</name></member>
+      <member refid="group__render_1gaeefeefe3e495d401bdaccac9f1972797" kind="function"><name>compile_mesh</name></member>
       <member refid="group__render_1gab8f162bec384e0fd82b4237a2bfd32d6" kind="function"><name>transform_from_rotation</name></member>
       <member refid="group__render_1gaf72cbecec8e96155ad5b06f8cfe8ff2e" kind="function"><name>transform_from_billboard</name></member>
-      <member refid="group__render_1ga878aa55172383d3efc4b7c9164e12578" kind="function"><name>make_mesh_instance</name></member>
+      <member refid="group__render_1gaa4fb3b669881d84f170135b651be80f4" kind="function"><name>make_mesh_instance</name></member>
       <member refid="group__render_1gada3c334d24e594d8ec52ed9cd39de0dd" kind="function"><name>make_mesh_instance</name></member>
       <member refid="group__render_1ga661feb90f9290f9f983f297d559b7956" kind="function"><name>render_geom</name></member>
       <member refid="group__render_1ga420c8a229e7b1a8eb166df6e7c47abb4" kind="function"><name>render_geom_instanced</name></member>

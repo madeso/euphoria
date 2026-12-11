@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1render_1_1TextureCache" kind="struct" language="C++" prot="public">
+    <compoundname>eu::render::TextureCache</compoundname>
+    <includes refid="texture_8file_8h" local="no">texture.file.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1render_1_1TextureCache_1a962f34cad897d14b3fdbaa092383cb0c" prot="public" static="no" mutable="no">
+        <type>std::unordered_map&lt; <ref refid="structeu_1_1render_1_1TextureReference" kindref="compound">TextureReference</ref>, std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1Texture2d" kindref="compound">eu::render::Texture2d</ref> &gt; &gt;</type>
+        <definition>std::unordered_map&lt;TextureReference, std::shared_ptr&lt;eu::render::Texture2d&gt; &gt; eu::render::TextureCache::textures</definition>
+        <argsstring></argsstring>
+        <name>textures</name>
+        <qualifiedname>eu::render::TextureCache::textures</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/render/src/eu/render/texture.file.h" line="26" column="24" bodyfile="libs/render/src/eu/render/texture.file.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structeu_1_1render_1_1TextureCache_1a41943e67ec98319e477dc884615cbb7d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1Texture2d" kindref="compound">Texture2d</ref> &gt;</type>
+        <definition>std::shared_ptr&lt; Texture2d &gt; eu::render::TextureCache::load_color_texture</definition>
+        <argsstring>(const std::optional&lt; std::string &gt; &amp;path, ColorData cd)</argsstring>
+        <name>load_color_texture</name>
+        <qualifiedname>eu::render::TextureCache::load_color_texture</qualifiedname>
+        <param>
+          <type>const std::optional&lt; std::string &gt; &amp;</type>
+          <declname>path</declname>
+        </param>
+        <param>
+          <type><ref refid="group__texture_1ga4c49cf44c6f0f36c25cc3fd17be1dda5" kindref="member">ColorData</ref></type>
+          <declname>cd</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/render/src/eu/render/texture.file.h" line="28" column="21"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/render/src/eu/render/texture.file.h" line="24" column="1" bodyfile="libs/render/src/eu/render/texture.file.h" bodystart="25" bodyend="29"/>
+    <listofallmembers>
+      <member refid="structeu_1_1render_1_1TextureCache_1a41943e67ec98319e477dc884615cbb7d" prot="public" virt="non-virtual"><scope>eu::render::TextureCache</scope><name>load_color_texture</name></member>
+      <member refid="structeu_1_1render_1_1TextureCache_1a962f34cad897d14b3fdbaa092383cb0c" prot="public" virt="non-virtual"><scope>eu::render::TextureCache</scope><name>textures</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>
