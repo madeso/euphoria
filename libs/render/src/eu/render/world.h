@@ -12,10 +12,14 @@
 namespace eu::core
 {
     struct Geom;
+    struct CompiledGeomVertexAttributes;
+    struct Mesh;
 }
 
 namespace eu::render
 {
+    struct Renderer;
+    struct TextureCache;
 
 /** \addtogroup render Renderer
  *  @{
@@ -67,14 +71,6 @@ std::shared_ptr<CompiledGeom_TransformInstance> compile_geom_with_transform_inst
 	const core::Geom&, const core::CompiledGeomVertexAttributes& layout, std::size_t max_instances
 );
 
-// todo(Gustav): merge with CameraVectors... this has a better name
-struct LocalAxis
-{
-	v3 x;
-	v3 y;
-	v3 z;
-};
-
 /// Defines the billboarding algorithm to use
 enum class Billboarding
 {
@@ -85,11 +81,32 @@ enum class Billboarding
 	axial_y_fast
 };
 
+struct CompiledMeshGeom
+{
+    std::shared_ptr<CompiledGeom> geom;
+    std::size_t material;
+};
+
+struct CompiledTransformedGeom
+{
+    std::string name;
+    m4 transform = m4_identity; // local transform
+    std::vector<CompiledMeshGeom> geoms;
+};
+
+struct CompiledMesh
+{
+    std::vector<CompiledTransformedGeom> geoms;
+    std::vector<std::shared_ptr<CompiledMaterial>> materials;
+};
+
+std::shared_ptr<CompiledMesh> make_compiled_mesh(const std::string& name, std::shared_ptr<CompiledGeom> geom, std::shared_ptr<CompiledMaterial> material);
+CompiledMesh compile_mesh(DEBUG_LABEL_ARG_MANY const core::Mesh& mesh, const core::CompiledGeomVertexAttributes& geom_layout, const Renderer* shaders, TextureCache* textures);
+
 /// Stores Geom + Material (aka a mesh) and its current transform.
 struct MeshInstance
 {
-	std::shared_ptr<CompiledGeom> geom;
-	std::shared_ptr<CompiledMaterial> material;
+	std::shared_ptr<CompiledMesh> mesh;
 
 	std::optional<Rgb> outline;
 
@@ -100,7 +117,7 @@ struct MeshInstance
 m4 transform_from_rotation(const v3& position, const Ypr& ypr);
 m4 transform_from_billboard(const v3& position, Billboarding billboarding, const CompiledCamera& cc);
 
-std::shared_ptr<MeshInstance> make_mesh_instance(std::shared_ptr<CompiledGeom> geom, std::shared_ptr<CompiledMaterial> mat);
+std::shared_ptr<MeshInstance> make_mesh_instance(std::shared_ptr<CompiledMesh> mesh);
 
 /// Stores Geom + Material (aka a mesh) and its current transform but instanced for faster rendering.
 struct MeshInstance_TransformInstanced

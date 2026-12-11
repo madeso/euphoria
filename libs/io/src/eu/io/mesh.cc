@@ -219,6 +219,48 @@ m4 transform_from_node_rec(const cgltf_node& node)
     return parent * transform;
 }
 
+Rgb rgba_from_cgltf(const cgltf_float* color)
+{
+    return { color[0], color[1], color[2] };
+}
+
+std::optional<std::string> texture_path_from_gltf(cgltf_texture_view view)
+{
+    auto texture = view.texture;
+    if (texture == nullptr) return std::nullopt;
+
+    auto image = texture->image;
+    if (image == nullptr) return std::nullopt;
+
+    auto uri = image->uri;
+    if (uri == nullptr) return std::nullopt;
+
+    return uri;
+}
+
+core::Material extract_material_from_gltf(const cgltf_material* material)
+{
+    core::Material result;
+
+    result.unlit = material->unlit == 1;
+    
+    result.color = rgba_from_cgltf(material->pbr_metallic_roughness.base_color_factor);
+    result.alpha = 1.0f;
+
+    // ignored if unlit = true
+    result.ambient_tint = result.color;
+    result.specular_color = result.color;
+    result.shininess = 32.0f;
+    result.emissive_factor = material->emissive_strength.emissive_strength;
+
+    // unlit uses diffuse, ignores everything else
+    result.diffuse = texture_path_from_gltf(material->pbr_metallic_roughness.base_color_texture);
+    result.specular = texture_path_from_gltf(material->specular.specular_texture);
+    result.emissive = texture_path_from_gltf(material->emissive_texture);
+
+    return result;
+}
+
 core::Mesh extract_meshes_from_gltf(const cgltf_data& data, const std::string& file)
 {
     core::Mesh result;
@@ -231,24 +273,27 @@ core::Mesh extract_meshes_from_gltf(const cgltf_data& data, const std::string& f
             continue;
         }
 
-        core::TransformedMesh transform;
+        core::TransformedGeom transform;
         transform.name = node.mesh->name != nullptr ? node.mesh->name : "unnamed_mesh";
         transform.transform = transform_from_node_rec(node);
 
-        for (std::size_t primtive_index = 0; primtive_index < node.mesh->primitives_count; ++primtive_index)
+        for (std::size_t primitive_index = 0; primitive_index < node.mesh->primitives_count; primitive_index += 1)
         {
-            const auto mesh = create_geom_from_gltf_primitive(data, node, node.mesh->primitives[primtive_index]);
+            const auto& primitive = node.mesh->primitives[primitive_index];
+            const auto mesh = create_geom_from_gltf_primitive(data, node, primitive);
             if (mesh.faces.empty() || mesh.vertices.empty())
             {
                 LOG_WARN("Mesh has no mesh data in gltf file: {}", file);
             }
             else
             {
-                transform.geoms.emplace_back(mesh);
+                const auto material_index = result.materials.size();
+                result.materials.emplace_back(extract_material_from_gltf(primitive.material));
+                transform.geoms.emplace_back(mesh, material_index);
             }
         }
 
-        result.meshes.emplace_back(std::move(transform));
+        result.geoms.emplace_back(std::move(transform));
     }
 
     return result;
@@ -258,8 +303,8 @@ core::Mesh unable_to_load_geom()
 {
     return
     {
-        .meshes = {
-            core::TransformedMesh
+        .geoms = {
+            core::TransformedGeom
             {
                 .name = "unable_to_load_geom",
                 .transform = m4_identity,
@@ -285,7 +330,7 @@ core::Mesh mesh_from_file(const std::string& file)
     }
 
     const auto ret = extract_meshes_from_gltf(*gltf.data, file);
-    if (ret.meshes.empty())
+    if (ret.geoms.empty())
     {
         LOG_ERR("No meshes found in gltf file: {}", file);
         return unable_to_load_geom();

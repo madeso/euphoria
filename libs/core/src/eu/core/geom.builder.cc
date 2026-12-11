@@ -39,11 +39,12 @@ namespace
 
 }  //  namespace eu::core::geom
 
+HASH_DEF_DECLARE(eu::core::geom::Combo)
 HASH_DEF_BEGIN(eu::core::geom::Combo)
-HASH_DEF(position)
-HASH_DEF(texture)
-HASH_DEF(normal)
-HASH_DEF(color)
+    HASH_DEF(position)
+    HASH_DEF(texture)
+    HASH_DEF(normal)
+    HASH_DEF(color)
 HASH_DEF_END()
 
 namespace eu::core::geom

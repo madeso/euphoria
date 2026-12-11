@@ -21,11 +21,37 @@ namespace internal
         using namespace eu;
         using namespace eu::render;
 
+        struct RenderCommand
+        {
+            CompiledGeom* geom;
+            CompiledMaterial* material;
+            std::optional<Rgb> outline;
+            m4 transform;
+        };
+
         struct TransparentMesh
         {
-            std::shared_ptr<MeshInstance> mesh;
+            RenderCommand mesh;
             float squared_distance_to_camera;
         };
+
+        std::vector<RenderCommand> build_commands(const World& world)
+        {
+            std::vector<RenderCommand> commands;
+            for (const auto& instance : world.meshes)
+            {
+                // todo(Gustav): fill commands
+                for (const auto& geom : instance->mesh->geoms)
+                {
+                    for (const auto& sub : geom.geoms)
+                    {
+                        commands.emplace_back(sub.geom.get(), instance->mesh->materials[sub.material].get(), instance->outline, instance->transform * geom.transform);
+                    }
+                }
+            }
+
+            return commands;
+        }
 
         void batch_lines(LineDrawer* drawer, const std::vector<DebugLine>& debug_lines, float gamma)
         {
@@ -196,22 +222,24 @@ void Renderer::render_world(const Size& window_size, const World& world, const C
 
 	std::vector<internal::TransparentMesh> transparent_meshes;
 
+    const auto& commands = internal::build_commands(world);
+
 	// render solids
 	{
 		if (world.meshes.empty() == false)
 		{
 			SCOPED_DEBUG_GROUP("render basic geom"sv);
-			for (const auto& mesh: world.meshes)
+			for (const auto& mesh: commands)
 			{
 				const auto not_transparent_context
 					= RenderContext{TransformSource::uniform, UseTransparency::no, settings.gamma, &shadow_context};
 
-				if (mesh->material->is_transparent())
+				if (mesh.material->is_transparent())
 				{
 					transparent_meshes.emplace_back(
                         internal::TransparentMesh{
 						    .mesh = mesh,
-                            .squared_distance_to_camera = v3::From_To(compiled_camera.position, mesh->transform.get_translation()).get_length_squared()
+                            .squared_distance_to_camera = v3::From_To(compiled_camera.position, mesh.transform.get_translation()).get_length_squared()
 						}
 					);
 
@@ -225,18 +253,18 @@ void Renderer::render_world(const Size& window_size, const World& world, const C
 					.stencil_mask(0x0)
 					.stencil_func(Compare::always, 1, 0xFF);
 
-				if (mesh->outline)
+				if (mesh.outline)
 				{
 					StateChanger{pimpl->states}.stencil_func(Compare::always, 1, 0xFF).stencil_mask(0xFF);
 				}
-				mesh->material->use_shader(not_transparent_context);
-				mesh->material->set_uniforms(
-					not_transparent_context, compiled_camera, mesh->transform
+				mesh.material->use_shader(not_transparent_context);
+				mesh.material->set_uniforms(
+					not_transparent_context, compiled_camera, mesh.transform
 				);
-				mesh->material->bind_textures(not_transparent_context, pimpl->states, assets);
-				mesh->material->apply_lights(not_transparent_context, world.lights, settings, pimpl->states, assets);
+				mesh.material->bind_textures(not_transparent_context, pimpl->states, assets);
+				mesh.material->apply_lights(not_transparent_context, world.lights, settings, pimpl->states, assets);
 
-				render_geom(*mesh->geom);
+				render_geom(*mesh.geom);
 			}
 		}
 
@@ -324,16 +352,16 @@ void Renderer::render_world(const Size& window_size, const World& world, const C
 				.stencil_mask(0x0)
 				.stencil_func(Compare::always, 1, 0xFF);
 
-			if (mesh->outline)
+			if (mesh.outline)
 			{
 				StateChanger{pimpl->states}.stencil_func(Compare::always, 1, 0xFF).stencil_mask(0xFF);
 			}
-			mesh->material->use_shader(transparent_context);
-			mesh->material->set_uniforms(transparent_context, compiled_camera, mesh->transform);
-			mesh->material->bind_textures(transparent_context, pimpl->states, assets);
-			mesh->material->apply_lights(transparent_context, world.lights, settings, pimpl->states, assets);
+			mesh.material->use_shader(transparent_context);
+			mesh.material->set_uniforms(transparent_context, compiled_camera, mesh.transform);
+			mesh.material->bind_textures(transparent_context, pimpl->states, assets);
+			mesh.material->apply_lights(transparent_context, world.lights, settings, pimpl->states, assets);
 
-			render_geom(*mesh->geom);
+			render_geom(*mesh.geom);
 		}
 	}
 
@@ -341,9 +369,9 @@ void Renderer::render_world(const Size& window_size, const World& world, const C
 	if (has_outlined_meshes)
 	{
 		SCOPED_DEBUG_GROUP("render outline meshes"sv);
-		for (const auto& mesh: world.meshes)
+		for (const auto& mesh: commands)
 		{
-			if (const auto& mesh_outline = mesh->outline)
+			if (const auto& mesh_outline = mesh.outline)
 			{
 				StateChanger{pimpl->states}
 					.stencil_func(Compare::not_equal, 1, 0xFF)
@@ -355,9 +383,9 @@ void Renderer::render_world(const Size& window_size, const World& world, const C
 				shader.program->use();
 				shader.program->set_vec4(shader.tint_color_uni, v4{vec_from_lin(linear_from_srgb(*mesh_outline, settings.gamma)), 1});
 
-				shader.program->set_mat(shader.world_from_local_uni, mesh->transform * small_scale_mat);
+				shader.program->set_mat(shader.world_from_local_uni, mesh.transform * small_scale_mat);
 
-				render_geom(*mesh->geom);
+				render_geom(*mesh.geom);
 			}
 		}
 	}
@@ -365,6 +393,8 @@ void Renderer::render_world(const Size& window_size, const World& world, const C
 
 void Renderer::render_shadows(const Size& window_size, const World& world, const CompiledCamera& compiled_camera) const
 {
+    const auto commands = internal::build_commands(world);
+
 	// todo(Gustav): bind less colors and use depth only shaders
 	SCOPED_DEBUG_GROUP("render shadows call"sv);
 	StateChanger{pimpl->states}
@@ -390,12 +420,12 @@ void Renderer::render_shadows(const Size& window_size, const World& world, const
 
 	// render solids
 	{
-		if (world.meshes.empty() == false)
+		if (commands.empty() == false)
 		{
 			SCOPED_DEBUG_GROUP("render basic geom"sv);
-			for (const auto& mesh: world.meshes)
+			for (const auto& mesh: commands)
 			{
-				if (mesh->material->is_transparent())
+				if (mesh.material->is_transparent())
 				{
 					continue;
 				}
@@ -407,14 +437,10 @@ void Renderer::render_shadows(const Size& window_size, const World& world, const
 				ASSERT(shader.world_from_local_uni.has_value());
 				if (shader.world_from_local_uni)
 				{
-					shader.program->set_mat(*shader.world_from_local_uni, mesh->transform);
+					shader.program->set_mat(*shader.world_from_local_uni, mesh.transform);
 				}
 
-				if (mesh->billboarding != Billboarding::none)
-				{
-					continue;
-				}
-				render_geom(*mesh->geom);
+				render_geom(*mesh.geom);
 			}
 		}
 

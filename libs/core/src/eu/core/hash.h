@@ -10,6 +10,7 @@ namespace eu::core
  *
  * Example usage:
  * ```
+ * HASH_DEF_DECLARE(MyType)
  * HASH_DEF_BEGIN(MyType)
  *     HASH_DEF(member1)
  *     HASH_DEF(member2)
@@ -42,6 +43,12 @@ struct HashCombiner
 	}
 };
 
+#define HASH_DEF_DECLARE(TYPE) \
+    template<> \
+	struct std::hash<TYPE> \
+	{ \
+		std::size_t operator()(const TYPE& x) const; \
+    };
 
 /** Begins the definition of a specialization of std::hash for the given TYPE.
  * Should be closed by the \ref HASH_DEF_END macro
@@ -49,10 +56,9 @@ struct HashCombiner
  * \hideinlinesource
  */
 #define HASH_DEF_BEGIN(TYPE) \
-	template<> \
-	struct std::hash<TYPE> \
-	{ \
-		std::size_t operator()(const TYPE& x) const \
+	\
+	std::size_t std::hash<TYPE>::\
+		operator()(const TYPE& x) const \
 		{ \
 			return eu::core::HashCombiner \
 			{ \
@@ -78,9 +84,7 @@ struct HashCombiner
  */
 #define HASH_DEF_END() \
 	.result; \
-	} \
-	} \
-	;
+	}
 
 /**
  * @}

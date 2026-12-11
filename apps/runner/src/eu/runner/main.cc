@@ -21,7 +21,6 @@
 #include "eu/render/opengl_utils.h"
 #include "eu/render/texture.io.h"
 #include "eu/render/camera.h"
-#include "eu/render/compiledmesh.h"
 #include "eu/render/enable_high_performance_graphics.h"
 #include "eu/render/postproc.h"
 #include "eu/render/renderer.h"
@@ -32,6 +31,7 @@
 #include "eu/runner/entity.h"
 
 #include "eu/kdl/kdl.h"
+#include "eu/render/texture.file.h"
 
 
 #if FF_HAS(EU_DEBUG_RUNNER)
@@ -63,16 +63,6 @@ eu::render::ShaderSource load_shader(const std::string& name)
 eu::Size size_from_v2(const eu::v2& v)
 {
     return eu::Size{ .width = eu::int_from_float(v.x), .height = eu::int_from_float(v.y) };
-}
-
-std::shared_ptr<eu::render::Texture2d> load_texture(const std::string& path, eu::render::ColorData cd,
-    eu::render::TextureEdge texture_edge = eu::render::TextureEdge::repeat,
-    eu::render::Transparency transparency = eu::render::Transparency::exclude)
-{
-    const auto bin = eu::io::bytes_from_file(path);
-    return std::make_shared<eu::render::Texture2d>(
-        load_image_from_embedded(SEND_DEBUG_LABEL_MANY(path) embedded_binary { reinterpret_cast<const unsigned int*>(bin.data()), static_cast<unsigned int>(bin.size()) }, texture_edge, eu::render::TextureRenderStyle::mipmap, transparency, cd)
-    );
 }
 
 std::shared_ptr<eu::render::Texture2d> create_texture(DEBUG_LABEL_ARG_MANY eu::core::SingleColor pixel_color, eu::render::ColorData cd)
@@ -141,22 +131,22 @@ struct Tile
 {
     RotationType type;
     v3 position;
-    std::unique_ptr<render::MeshInWorld> mesh;
+    std::shared_ptr<render::MeshInstance> mesh;
 
     void update(const RotationData& rotation_data)
     {
         const auto& rotation = rotation_data.get_rotation(type);
-        mesh->set_transform(eu::render::transform_from_rotation(position + rotation.offset, rotation.rotation));
+        mesh->transform = eu::render::transform_from_rotation(position + rotation.offset, rotation.rotation);
     }
 };
 
 struct Level
 {
-    std::unordered_map<std::string, std::unique_ptr<eu::render::CompiledMesh>> meshes;
+    std::unordered_map<std::string, std::shared_ptr<eu::render::CompiledMesh>> meshes;
     std::vector<Tile> tiles;
     RotationData rotation_data;
 
-    void load(const std::string& path, render::World* world, std::shared_ptr<render::DefaultCompiledMaterial> material, const core::CompiledGeomVertexAttributes& layout)
+    void load(const std::string& path, render::World* world, const core::CompiledGeomVertexAttributes& layout, const render::Renderer* shader_resource, render::TextureCache* texture_cache)
     {
         // todo(Gustav): this is very hacky but just something so we can play a level
         v3 offset = { 0.0f, 0.0f, 0.0f };
@@ -179,7 +169,7 @@ struct Level
                 const auto file = node.args[1].as_string();
 
                 const auto mesh = eu::io::mesh_from_file(file);
-                auto compiled = eu::render::compile_mesh(USE_DEBUG_LABEL_MANY(file) mesh, layout);
+                auto compiled = eu::render::compile_mesh(USE_DEBUG_LABEL_MANY(file) mesh, layout, shader_resource, texture_cache);
 
                 meshes[key] = std::make_unique<eu::render::CompiledMesh>(compiled);
             }
@@ -208,10 +198,10 @@ struct Level
                 const auto found = meshes.find(item);
                 if (found != meshes.end())
                 {
-                    auto mesh_in_world = std::make_unique<render::MeshInWorld>();
+                    auto instance = render::make_mesh_instance(found->second);
+                    world->meshes.emplace_back(instance);
                     const auto rotation_type = ypr_from_kdl_rotation(rotation);
-                    mesh_in_world->add_to_world(found->second.get(), world, material);
-                    tiles.emplace_back(rotation_type, offset + pos, std::move(mesh_in_world))
+                    tiles.emplace_back(rotation_type, offset + pos, instance)
                         .update(rotation_data);
                 }
                 else
@@ -249,7 +239,7 @@ struct Time
 
 struct MeshSpatialComponent : runner::SpatialComponent
 {
-    render::MeshInWorld car;
+    std::shared_ptr<render::MeshInstance> car;
 
     eu::v3 position = { 0.0f, -1.8f, -10.0f };
     eu::Ypr rotation = { .yaw = 30.0_deg, .pitch = 30.0_deg, .roll = 30.0_deg };
@@ -269,12 +259,13 @@ struct MeshSpatialComponent : runner::SpatialComponent
     void update_transform()
     {
         set_transform(eu::render::transform_from_rotation(position, rotation));
-        car.set_transform(get_transform());
+        car->transform = get_transform();
     }
 
-    MeshSpatialComponent(render::CompiledMesh* mesh, render::World* render_world, std::shared_ptr<render::CompiledMaterial> material)
+    MeshSpatialComponent(const std::shared_ptr<render::CompiledMesh>& mesh, render::World* render_world)
+        : car(render::make_mesh_instance(mesh))
     {
-        car.add_to_world(mesh, render_world, std::move(material));
+        render_world->meshes.emplace_back(car);
         update_transform();
     }
 
@@ -744,7 +735,9 @@ int main(int, char**)
         material->diffuse = load_texture("sprites/smoke.png", eu::render::ColorData::dont_care);
         material->specular = assets.white;
 
-        auto plane = make_mesh_instance(plane_geom, material);
+        auto plane_mesh = render::make_compiled_mesh("plane", plane_geom, material);
+
+        auto plane = render::make_mesh_instance(plane_mesh);
         render_world.meshes.emplace_back(plane);
         plane->transform = eu::m4::From_Translation({ 0.0f, -3.0f, 0.0f });
 
@@ -753,34 +746,26 @@ int main(int, char**)
 
     // add demo mesh
     eu::runner::World runner_world;
-    std::unordered_map<std::string, std::unique_ptr<render::CompiledMesh>> meshes;
-    std::unordered_map<std::string, std::shared_ptr<eu::render::Texture2d>> textures;
+    std::unordered_map<std::string, std::shared_ptr<render::CompiledMesh>> meshes;
+    render::TextureCache textures;
 
-    const auto load_mesh = [&](const std::string& f) -> render::CompiledMesh*
+    const auto load_mesh = [&](const std::string& f) -> std::shared_ptr<render::CompiledMesh>
         {
             const auto found = meshes.find(f);
             if (found != meshes.end())
             {
-                return found->second.get();
+                return found->second;
             }
             const auto mesh = eu::io::mesh_from_file(f);
-            const auto compiled = eu::render::compile_mesh(USE_DEBUG_LABEL_MANY(f) mesh, renderer.default_geom_layout());
-            auto data = std::make_unique<render::CompiledMesh>(compiled);
-            auto* ret = data.get();
-            meshes.insert_or_assign(f, std::move(data));
-            return ret;
+            const auto compiled = eu::render::compile_mesh(USE_DEBUG_LABEL_MANY(f) mesh, renderer.default_geom_layout(), &renderer, &textures);
+            auto data = std::make_shared<render::CompiledMesh>(compiled);
+            meshes.insert_or_assign(f, data);
+            return data;
         };
 
     const auto load_color_texture = [&](const std::string& f) -> std::shared_ptr<render::Texture2d>
         {
-            const auto found = textures.find(f);
-            if (found != textures.end())
-            {
-                return found->second;
-            }
-            const auto loaded = load_texture(f, eu::render::ColorData::color_data);
-            textures.insert_or_assign(f, loaded);
-            return loaded;
+            return textures.load_color_texture(f, render::ColorData::color_data);
         };
 
     runner_world.add_system(std::make_unique<UpdateCameraTarget>());
@@ -800,11 +785,11 @@ int main(int, char**)
         // "models/vehicle-truck-purple.glb"
         // "models/textures/colormap.png"
         // render::CompiledMesh* mesh, render::World* render_world, std::shared_ptr<render::Material> material
-        auto* mesh = load_mesh("models/vehicle-truck-purple.glb");
-        auto material = renderer.make_default_material();
-        material->diffuse = load_color_texture("models/textures/colormap.png");
-        material->specular = assets.white;
-        auto comp = std::make_unique<MeshSpatialComponent>(mesh, &render_world, material);
+        auto mesh = load_mesh("models/vehicle-truck-purple.glb");
+        // auto material = renderer.make_default_material();
+        // material->diffuse = load_color_texture("models/textures/colormap.png");
+        // material->specular = assets.white;
+        auto comp = std::make_unique<MeshSpatialComponent>(mesh, &render_world);
         car->set_root(comp.get());
         car->add_component(std::move(comp));
 
@@ -823,10 +808,10 @@ int main(int, char**)
 
     Level level;
     {
-        auto material = renderer.make_default_material();
-        material->diffuse = load_color_texture("models/textures/colormap.png");
-        material->specular = assets.white;
-        level.load("level.kdl", &render_world, material, renderer.default_geom_layout());
+        // auto material = renderer.make_default_material();
+        // material->diffuse = load_color_texture("models/textures/colormap.png");
+        // material->specular = assets.white;
+        level.load("level.kdl", &render_world, renderer.default_geom_layout(), &renderer, &textures);
     }
 
     LOG_INFO("Runner started");

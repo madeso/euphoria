@@ -6,6 +6,7 @@ set(render_src
     src/eu/render/opengl_labels.cc src/eu/render/opengl_labels.h
     src/eu/render/opengl_utils.cc src/eu/render/opengl_utils.h
     src/eu/render/texture.cc src/eu/render/texture.h src/eu/render/texture.io.h
+    src/eu/render/texture.file.cc src/eu/render/texture.file.h
     src/eu/render/uniform.cc src/eu/render/uniform.h
     src/eu/render/uniform_buffer.cc src/eu/render/uniform_buffer.h
     src/eu/render/canvas.cc src/eu/render/canvas.h
@@ -29,7 +30,6 @@ set(render_src
     src/eu/render/space.cc src/eu/render/space.h
     src/eu/render/state.cc src/eu/render/state.h
     src/eu/render/world.cc src/eu/render/world.h
-    src/eu/render/compiledmesh.cc src/eu/render/compiledmesh.h
 
     src/eu/render/constants.h
     src/eu/render/enable_high_performance_graphics.h
@@ -58,6 +58,7 @@ target_link_libraries(render
         euph::assert
         euph::base
         euph::core
+        euph::io
         external::opengl
         external::glad
         external::stb_image

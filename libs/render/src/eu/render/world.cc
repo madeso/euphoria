@@ -2,11 +2,14 @@
 
 #include "eu/assert/assert.h"
 
-
 #include "eu/core/geom.extract.h"
+#include "eu/core/vertex_layout.h"
+#include "eu/core/mesh.h"
+
 #include "eu/render/opengl_utils.h"
 #include "eu/render/shader.h"
-#include "eu/core/vertex_layout.h"
+#include "eu/render/renderer.h"
+#include "eu/render/texture.file.h"
 
 #include <utility>
 
@@ -37,11 +40,20 @@ CompiledGeom_TransformInstance::CompiledGeom_TransformInstance(
 {
 }
 
-std::shared_ptr<MeshInstance> make_mesh_instance(std::shared_ptr<CompiledGeom> geom, std::shared_ptr<CompiledMaterial> mat)
+std::shared_ptr<CompiledMesh> make_compiled_mesh(const std::string& name, std::shared_ptr<CompiledGeom> geom, std::shared_ptr<CompiledMaterial> material)
+{
+    auto ret = std::make_shared<CompiledMesh>();
+
+    ret->geoms.emplace_back(name, m4_identity, std::vector<CompiledMeshGeom>{ {.geom = std::move(geom), .material = 0} });
+    ret->materials.emplace_back(std::move(material));
+
+    return ret;
+}
+
+std::shared_ptr<MeshInstance> make_mesh_instance(std::shared_ptr<CompiledMesh> mesh)
 {
 	auto instance = std::make_shared<MeshInstance>();
-	instance->geom = std::move(geom);
-	instance->material = std::move(mat);
+	instance->mesh = std::move(mesh);
 	return instance;
 }
 
@@ -205,6 +217,62 @@ std::shared_ptr<CompiledGeom_TransformInstance> compile_geom_with_transform_inst
 	return std::make_shared<CompiledGeom_TransformInstance>(
 		instance_vbo, max_instances, vbo, vao, ebo, geom_layout, ex.face_size
 	);
+}
+
+std::shared_ptr<CompiledMaterial> compile_material(const core::Material& mat, const Renderer* shaders, TextureCache* textures)
+{
+    if (mat.unlit)
+    {
+        auto ret = shaders->make_unlit_material();
+        ret->color = mat.color;
+        ret->alpha = mat.alpha;
+        ret->texture = textures->load_color_texture(mat.diffuse, ColorData::color_data);
+        return ret;
+    }
+    else
+    {
+        auto ret = shaders->make_default_material();
+
+        ret->color = mat.color;
+        ret->alpha = mat.alpha;
+        ret->ambient_tint = mat.ambient_tint;
+        ret->specular_color = mat.specular_color;
+        ret->shininess = mat.shininess;
+        ret->emissive_factor = mat.emissive_factor;
+
+        ret->diffuse = textures->load_color_texture(mat.diffuse, ColorData::color_data);
+        ret->specular = textures->load_color_texture(mat.specular, ColorData::non_color_data);
+        ret->emissive = textures->load_color_texture(mat.emissive, ColorData::non_color_data);
+
+        return ret;
+    }
+}
+
+CompiledMesh compile_mesh(DEBUG_LABEL_ARG_MANY const core::Mesh& mesh, const core::CompiledGeomVertexAttributes& geom_layout, const Renderer* shaders, TextureCache* textures)
+{
+    CompiledMesh ret;
+
+    for (const auto& mat: mesh.materials)
+    {
+        ret.materials.emplace_back(compile_material(mat, shaders, textures));
+    }
+
+    for (const auto& meshes : mesh.geoms)
+    {
+        CompiledTransformedGeom trans{
+            .name = meshes.name,
+            .transform = meshes.transform,
+            .geoms = {}
+        };
+        for (const auto& geom : meshes.geoms)
+        {
+            auto compiled = compile_geom(USE_DEBUG_LABEL_MANY(debug_label) geom.geom, geom_layout);
+            trans.geoms.emplace_back(compiled, geom.material);
+        }
+        ret.geoms.emplace_back(trans);
+    }
+
+    return ret;
 }
 
 void render_geom(const CompiledGeom& geom)
