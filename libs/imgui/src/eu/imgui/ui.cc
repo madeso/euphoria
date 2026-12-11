@@ -1571,7 +1571,8 @@ void progress(const char* title, std::optional<float> percentage, ProgressSize p
     // todo(Gustav): replace with custom bar
     const auto height = progress_size == ProgressSize::normal ? 12.0f : 3.0f;
     ImGui::PushStyleColor(ImGuiCol_Border, internal::rgb(31, 35, 43));
-    internal::imgui_custom_progressbar(percentage.value_or(-0.2f * ImGui::GetTime()), height);
+    const auto imgui_time = static_cast<float>(ImGui::GetTime());
+    internal::imgui_custom_progressbar(percentage.value_or(-0.2f * imgui_time), height);
     ImGui::PopStyleColor();
 }
 
