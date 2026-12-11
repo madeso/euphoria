@@ -1,5 +1,7 @@
 #pragma once
 
+#include <memory>
+
 namespace eu::editor
 {
     struct Tool;
