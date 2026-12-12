@@ -763,11 +763,6 @@ int main(int, char**)
             return data;
         };
 
-    const auto load_color_texture = [&](const std::string& f) -> std::shared_ptr<render::Texture2d>
-        {
-            return textures.load_color_texture(f, render::ColorData::color_data);
-        };
-
     runner_world.add_system(std::make_unique<UpdateCameraTarget>());
     
     const CameraFetcherSystem* camera_fetcher = nullptr;
