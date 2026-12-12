@@ -1,0 +1,43 @@
+﻿<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
+<title>libs/core/src/eu/core/stringutils.cc</title>
+<style>
+.link-container {
+ position: relative;
+}
+.prev {
+ position: absolute;
+ top: 0;
+ left: 0;
+}
+.next {
+ position: absolute;
+ top: 0;
+ right: 0;
+}
+.index_link {
+ text-align: center;
+}
+</style>
+</head>
+<body>
+<h1>libs/core/src/eu/core/stringutils.cc</h1>
+<div class="link-container"><div class="prev">&lt;<a href="../../../../render/src/eu/render/renderer.cc.html">libs/render/src/eu/render/renderer.cc</a></div> <div class="index_link"><a href="../../../../../index.html">[index]</a></div> <div class="next"><a href="../../../../render/src/eu/render/texture.file.cc.html">libs/render/src/eu/render/texture.file.cc</a>&gt;</div></div>
+<span id='modernize-use-ranges'>&nbsp;</span>
+<hr>
+<h3>warning: use a ranges version of this algorithm</h3>
+<code>[modernize-use-ranges]</code>
+<ul>
+<li>Found in <a href="stringutils.cc.html">libs/core/src/eu/core/stringutils.cc</a></li>
+</ul>
+<p><i><a href="stringutils.cc.html">libs/core/src/eu/core/stringutils.cc</a> 30 : 5</i></p>
+<pre>
+   30 |     std::transform(result.begin(), result.end(), result.begin(), internal::to_lower_char);
+      |     ^~~~~~~~~~~~~~ ~~~~~~~~~~~~~~  ~~~~~~~~~~~~
+      |     std::ranges::transform result
+</pre>
+<div class="link-container"><div class="prev">&lt;<a href="../../../../render/src/eu/render/renderer.cc.html">libs/render/src/eu/render/renderer.cc</a></div> <div class="index_link"><a href="../../../../../index.html">[index]</a></div> <div class="next"><a href="../../../../render/src/eu/render/texture.file.cc.html">libs/render/src/eu/render/texture.file.cc</a>&gt;</div></div>
+</body>
+</html>
