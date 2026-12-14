@@ -22,6 +22,7 @@ set(app_src
     src/eu/base/memorychunk.cc src/eu/base/memorychunk.h
     src/eu/base/defer.cc src/eu/base/defer.h
     src/eu/base/aabb.cc src/eu/base/aabb.h
+    src/eu/base/ray.cc src/eu/base/ray.h
 
     src/eu/base/feature_flags.h
     src/eu/base/cint.h

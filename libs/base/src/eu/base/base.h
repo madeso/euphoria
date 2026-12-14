@@ -26,4 +26,5 @@
 #include "eu/base/transform.h"
 #include "eu/base/defer.h"
 #include "eu/base/aabb.h"
+#include "eu/base/ray.h"
 
