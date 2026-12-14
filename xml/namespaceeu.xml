@@ -25,6 +25,8 @@
     <innerclass refid="structeu_1_1MemoryChunkData" prot="public">eu::MemoryChunkData</innerclass>
     <innerclass refid="structeu_1_1Q" prot="public">eu::Q</innerclass>
     <innerclass refid="structeu_1_1R" prot="public">eu::R</innerclass>
+    <innerclass refid="structeu_1_1nr3" prot="public">eu::nr3</innerclass>
+    <innerclass refid="structeu_1_1r3" prot="public">eu::r3</innerclass>
     <innerclass refid="structeu_1_1Lrtb" prot="public">eu::Lrtb</innerclass>
     <innerclass refid="structeu_1_1Rect" prot="public">eu::Rect</innerclass>
     <innerclass refid="structeu_1_1Size" prot="public">eu::Size</innerclass>

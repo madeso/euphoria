@@ -897,6 +897,15 @@
     <member refid="structeu_1_1kdl_1_1Node_1a31eb3899c0e5079f0221dd84077dbc01" kind="function"><name>operator=</name></member>
     <member refid="structeu_1_1kdl_1_1Node_1a0af059831df73f98a677045f7387dee3" kind="function"><name>operator=</name></member>
   </compound>
+  <compound refid="structeu_1_1nr3" kind="struct"><name>eu::nr3</name>
+    <member refid="structeu_1_1nr3_1a9495b391773f7756ca3dac0781209056" kind="variable"><name>from</name></member>
+    <member refid="structeu_1_1nr3_1af731fd271fe95ad2f743345987de2f85" kind="variable"><name>dir</name></member>
+    <member refid="structeu_1_1nr3_1a07cee9704f2baf1c552611a74b5e516c" kind="function"><name>nr3</name></member>
+    <member refid="structeu_1_1nr3_1a941c662959a1cb39e80da368ed87f301" kind="function"><name>get_point</name></member>
+    <member refid="structeu_1_1nr3_1aee25d0160564acebe06f7fe85ec2e06e" kind="function"><name>get_transform</name></member>
+    <member refid="structeu_1_1nr3_1af5a6958f4e89c8fa5256d2ea55f33675" kind="function"><name>From_To</name></member>
+    <member refid="structeu_1_1nr3_1a6bb3ab1cd2b9f6b0179f1f52b92efe78" kind="function"><name>From_Direction</name></member>
+  </compound>
   <compound refid="structeu_1_1kdl_1_1Number" kind="struct"><name>eu::kdl::Number</name>
     <member refid="structeu_1_1kdl_1_1Number_1a373163af7f3f5e00d3f846d1163e578e" kind="variable"><name>m_value</name></member>
     <member refid="structeu_1_1kdl_1_1Number_1a9e05782636755d30939f05d80e7bda80" kind="function"><name>Number</name></member>
@@ -1057,6 +1066,15 @@
     <member refid="structeu_1_1R_1a16291fb716b70bb755ece3fabfdfce2b" kind="variable"><name>upper_bound</name></member>
     <member refid="structeu_1_1R_1aa03a59e319c92bce2c9069eb2c65af65" kind="function"><name>R</name></member>
     <member refid="structeu_1_1R_1aadabaf1c6919f01c4a386cb187df7ac2" kind="function"><name>get_distance</name></member>
+  </compound>
+  <compound refid="structeu_1_1r3" kind="struct"><name>eu::r3</name>
+    <member refid="structeu_1_1r3_1a9c7f672b6a4ff2dd2a36e7f0256779b8" kind="variable"><name>from</name></member>
+    <member refid="structeu_1_1r3_1a72a49c392fae9472036697e995c2b9c3" kind="variable"><name>dir</name></member>
+    <member refid="structeu_1_1r3_1a163b8ae40c7ed6d6a2d318915611c536" kind="function"><name>r3</name></member>
+    <member refid="structeu_1_1r3_1a00e93fbc5fdf0efdb3c332b302e3d631" kind="function"><name>get_point</name></member>
+    <member refid="structeu_1_1r3_1ade3f50bbe369d9ca20d396e4d983f38c" kind="function"><name>get_normalized</name></member>
+    <member refid="structeu_1_1r3_1aa0029a9c8f9840c3469e0123a2ee6790" kind="function"><name>From_To</name></member>
+    <member refid="structeu_1_1r3_1ac5e339dde994f16c7d0b684a106915e1" kind="function"><name>From_Direction</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1RealizeShader" kind="struct"><name>eu::render::RealizeShader</name>
     <member refid="structeu_1_1render_1_1RealizeShader_1acd5134ad8f5c48f7f42d2179aeaa0e14" kind="variable"><name>program</name></member>
@@ -2391,6 +2409,8 @@
   <compound refid="quat_8h" kind="file"><name>quat.h</name>
   </compound>
   <compound refid="range_8h" kind="file"><name>range.h</name>
+  </compound>
+  <compound refid="ray_8h" kind="file"><name>ray.h</name>
   </compound>
   <compound refid="rect_8h" kind="file"><name>rect.h</name>
   </compound>

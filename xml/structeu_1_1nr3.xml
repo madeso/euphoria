@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1nr3" kind="struct" language="C++" prot="public">
+    <compoundname>eu::nr3</compoundname>
+    <includes refid="ray_8h" local="no">ray.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1nr3_1a9495b391773f7756ca3dac0781209056" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1v3" kindref="compound">v3</ref></type>
+        <definition>v3 eu::nr3::from</definition>
+        <argsstring></argsstring>
+        <name>from</name>
+        <qualifiedname>eu::nr3::from</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/base/src/eu/base/ray.h" line="11" column="12" bodyfile="libs/base/src/eu/base/ray.h" bodystart="11" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1nr3_1af731fd271fe95ad2f743345987de2f85" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1n3" kindref="compound">n3</ref></type>
+        <definition>n3 eu::nr3::dir</definition>
+        <argsstring></argsstring>
+        <name>dir</name>
+        <qualifiedname>eu::nr3::dir</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/base/src/eu/base/ray.h" line="12" column="12" bodyfile="libs/base/src/eu/base/ray.h" bodystart="12" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structeu_1_1nr3_1a07cee9704f2baf1c552611a74b5e516c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>eu::nr3::nr3</definition>
+        <argsstring>(const v3 &amp;from, const n3 &amp;dir)</argsstring>
+        <name>nr3</name>
+        <qualifiedname>eu::nr3::nr3</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1v3" kindref="compound">v3</ref> &amp;</type>
+          <declname>from</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1n3" kindref="compound">n3</ref> &amp;</type>
+          <declname>dir</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/base/src/eu/base/ray.h" line="14" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1nr3_1a941c662959a1cb39e80da368ed87f301" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structeu_1_1v3" kindref="compound">v3</ref></type>
+        <definition>v3 eu::nr3::get_point</definition>
+        <argsstring>(float at) const</argsstring>
+        <name>get_point</name>
+        <qualifiedname>eu::nr3::get_point</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>at</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/base/src/eu/base/ray.h" line="19" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1nr3_1aee25d0160564acebe06f7fe85ec2e06e" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structeu_1_1nr3_1a07cee9704f2baf1c552611a74b5e516c" kindref="member">nr3</ref></type>
+        <definition>nr3 eu::nr3::get_transform</definition>
+        <argsstring>(const m4 &amp;m) const</argsstring>
+        <name>get_transform</name>
+        <qualifiedname>eu::nr3::get_transform</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1m4" kindref="compound">m4</ref> &amp;</type>
+          <declname>m</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/base/src/eu/base/ray.h" line="20" column="14"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structeu_1_1nr3_1af5a6958f4e89c8fa5256d2ea55f33675" prot="public" static="yes" nodiscard="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::optional&lt; <ref refid="structeu_1_1nr3_1a07cee9704f2baf1c552611a74b5e516c" kindref="member">nr3</ref> &gt;</type>
+        <definition>static std::optional&lt; nr3 &gt; eu::nr3::From_To</definition>
+        <argsstring>(const v3 &amp;from, const v3 &amp;to)</argsstring>
+        <name>From_To</name>
+        <qualifiedname>eu::nr3::From_To</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1v3" kindref="compound">v3</ref> &amp;</type>
+          <declname>from</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1v3" kindref="compound">v3</ref> &amp;</type>
+          <declname>to</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/base/src/eu/base/ray.h" line="16" column="31"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1nr3_1a6bb3ab1cd2b9f6b0179f1f52b92efe78" prot="public" static="yes" nodiscard="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structeu_1_1nr3_1a07cee9704f2baf1c552611a74b5e516c" kindref="member">nr3</ref></type>
+        <definition>static nr3 eu::nr3::From_Direction</definition>
+        <argsstring>(const n3 &amp;dir)</argsstring>
+        <name>From_Direction</name>
+        <qualifiedname>eu::nr3::From_Direction</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1n3" kindref="compound">n3</ref> &amp;</type>
+          <declname>dir</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/base/src/eu/base/ray.h" line="17" column="21"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>normalized ray in 3d </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="3">
+        <label>eu::n3</label>
+        <link refid="structeu_1_1n3"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>eu::nr3</label>
+        <link refid="structeu_1_1nr3"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>from</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>dir</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>eu::v3</label>
+        <link refid="structeu_1_1v3"/>
+      </node>
+    </collaborationgraph>
+    <location file="libs/base/src/eu/base/ray.h" line="9" column="5" bodyfile="libs/base/src/eu/base/ray.h" bodystart="10" bodyend="21"/>
+    <listofallmembers>
+      <member refid="structeu_1_1nr3_1af731fd271fe95ad2f743345987de2f85" prot="public" virt="non-virtual"><scope>eu::nr3</scope><name>dir</name></member>
+      <member refid="structeu_1_1nr3_1a9495b391773f7756ca3dac0781209056" prot="public" virt="non-virtual"><scope>eu::nr3</scope><name>from</name></member>
+      <member refid="structeu_1_1nr3_1a6bb3ab1cd2b9f6b0179f1f52b92efe78" prot="public" virt="non-virtual"><scope>eu::nr3</scope><name>From_Direction</name></member>
+      <member refid="structeu_1_1nr3_1af5a6958f4e89c8fa5256d2ea55f33675" prot="public" virt="non-virtual"><scope>eu::nr3</scope><name>From_To</name></member>
+      <member refid="structeu_1_1nr3_1a941c662959a1cb39e80da368ed87f301" prot="public" virt="non-virtual"><scope>eu::nr3</scope><name>get_point</name></member>
+      <member refid="structeu_1_1nr3_1aee25d0160564acebe06f7fe85ec2e06e" prot="public" virt="non-virtual"><scope>eu::nr3</scope><name>get_transform</name></member>
+      <member refid="structeu_1_1nr3_1a07cee9704f2baf1c552611a74b5e516c" prot="public" virt="non-virtual"><scope>eu::nr3</scope><name>nr3</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

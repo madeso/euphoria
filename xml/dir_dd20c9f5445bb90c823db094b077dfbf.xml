@@ -22,6 +22,7 @@
     <innerfile refid="base_2src_2eu_2base_2pch_8public_8h">pch.public.h</innerfile>
     <innerfile refid="quat_8h">quat.h</innerfile>
     <innerfile refid="range_8h">range.h</innerfile>
+    <innerfile refid="ray_8h">ray.h</innerfile>
     <innerfile refid="rect_8h">rect.h</innerfile>
     <innerfile refid="size_8h">size.h</innerfile>
     <innerfile refid="std_8h">std.h</innerfile>

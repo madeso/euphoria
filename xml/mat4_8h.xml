@@ -8,6 +8,7 @@
     <includes refid="axisangle_8h" local="yes">eu/base/axisangle.h</includes>
     <includedby refid="base_8h" local="yes">libs/base/src/eu/base/base.h</includedby>
     <includedby refid="quat_8h" local="yes">libs/base/src/eu/base/quat.h</includedby>
+    <includedby refid="ray_8h" local="yes">libs/base/src/eu/base/ray.h</includedby>
     <includedby refid="transform_8h" local="yes">libs/base/src/eu/base/transform.h</includedby>
     <incdepgraph>
       <node id="4">
@@ -113,6 +114,8 @@
         </childnode>
         <childnode refid="9" relation="include">
         </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
         <childnode refid="10" relation="include">
         </childnode>
       </node>
@@ -138,6 +141,12 @@
         <childnode refid="2" relation="include">
         </childnode>
         <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>libs/base/src/eu/base/ray.h</label>
+        <link refid="ray_8h"/>
+        <childnode refid="2" relation="include">
         </childnode>
       </node>
       <node id="10">
