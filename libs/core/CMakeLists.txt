@@ -21,6 +21,9 @@ set(core_src
 
     src/eu/core/key.cc src/eu/core/key.h
     src/eu/core/stringutils.cc src/eu/core/stringutils.h
+    src/eu/core/collisionmesh.cc src/eu/core/collisionmesh.h
+    src/eu/core/intersection.cc src/eu/core/intersection.h
+    src/eu/core/sphere.position.cc src/eu/core/sphere.position.h
 
     src/eu/core/pch.private.h
 )

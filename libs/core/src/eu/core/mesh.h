@@ -45,4 +45,6 @@ struct Mesh
     std::vector<Material> materials;
 };
 
+Aabb calc_aabb(const Mesh& mesh);
+
 }
