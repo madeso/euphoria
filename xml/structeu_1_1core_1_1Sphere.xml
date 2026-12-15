@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1core_1_1Sphere" kind="struct" language="C++" prot="public">
+    <compoundname>eu::core::Sphere</compoundname>
+    <includes refid="sphere_8position_8h" local="no">sphere.position.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1core_1_1Sphere_1a1a7de7386ca92530e78677a228109753" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float eu::core::Sphere::radius</definition>
+        <argsstring></argsstring>
+        <name>radius</name>
+        <qualifiedname>eu::core::Sphere::radius</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/sphere.position.h" line="8" column="15" bodyfile="libs/core/src/eu/core/sphere.position.h" bodystart="8" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/core/src/eu/core/sphere.position.h" line="6" column="5" bodyfile="libs/core/src/eu/core/sphere.position.h" bodystart="7" bodyend="9"/>
+    <listofallmembers>
+      <member refid="structeu_1_1core_1_1Sphere_1a1a7de7386ca92530e78677a228109753" prot="public" virt="non-virtual"><scope>eu::core::Sphere</scope><name>radius</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

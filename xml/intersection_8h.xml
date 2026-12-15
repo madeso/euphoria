@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="intersection_8h" kind="file" language="C++">
+    <compoundname>intersection.h</compoundname>
+    <includes local="no">optional</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>libs/core/src/eu/core/intersection.h</label>
+        <link refid="intersection_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>optional</label>
+      </node>
+    </incdepgraph>
+    <innernamespace refid="namespaceeu">eu</innernamespace>
+    <innernamespace refid="namespaceeu_1_1core">eu::core</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/core/src/eu/core/intersection.h"/>
+  </compounddef>
+</doxygen>

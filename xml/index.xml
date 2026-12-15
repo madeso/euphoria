@@ -169,6 +169,17 @@
     <member refid="structeu_1_1render_1_1CameraVectors_1aec5ac0cba06676ef06fad8085fd925a4" kind="variable"><name>right</name></member>
     <member refid="structeu_1_1render_1_1CameraVectors_1a7c2632b445792e9b0778e9e95e5cd5a5" kind="variable"><name>up</name></member>
   </compound>
+  <compound refid="structeu_1_1core_1_1CollisionFace" kind="struct"><name>eu::core::CollisionFace</name>
+    <member refid="structeu_1_1core_1_1CollisionFace_1a68612f2cbea1913daa4306665a52a416" kind="variable"><name>x</name></member>
+    <member refid="structeu_1_1core_1_1CollisionFace_1a5996e27aae9855400e5bc66c096a4c7b" kind="variable"><name>y</name></member>
+    <member refid="structeu_1_1core_1_1CollisionFace_1a2535caae51c97ba52a9efe240b2c6b86" kind="variable"><name>z</name></member>
+    <member refid="structeu_1_1core_1_1CollisionFace_1a6933041fa3ef098f0e10a182c18d025d" kind="function"><name>CollisionFace</name></member>
+  </compound>
+  <compound refid="structeu_1_1core_1_1CollisionMesh" kind="struct"><name>eu::core::CollisionMesh</name>
+    <member refid="structeu_1_1core_1_1CollisionMesh_1a52717b0749e6b0d0c60f0d551eb846e2" kind="variable"><name>points</name></member>
+    <member refid="structeu_1_1core_1_1CollisionMesh_1a83eb5d33bb283b114f2f994a6c76f1a4" kind="variable"><name>faces</name></member>
+    <member refid="structeu_1_1core_1_1CollisionMesh_1a75e4cb33da55ebc01039b4d05f7c9718" kind="function"><name>add</name></member>
+  </compound>
   <compound refid="structeu_1_1Color" kind="struct"><name>eu::Color</name>
     <member refid="structeu_1_1Color_1ab4344265a109a2542325d310c908b805" kind="variable"><name>rgb</name></member>
     <member refid="structeu_1_1Color_1a663b595718889e0cc1a263c4f99520c6" kind="variable"><name>alpha</name></member>
@@ -1386,6 +1397,13 @@
     <member refid="structeu_1_1render_1_1Skybox_1a1013891f31e6f8a177c1c57299ee34cf" kind="variable"><name>geom</name></member>
     <member refid="structeu_1_1render_1_1Skybox_1a5d6bad91049f4b0b88b56e18b2b4895e" kind="variable"><name>cubemap</name></member>
   </compound>
+  <compound refid="structeu_1_1core_1_1Sphere" kind="struct"><name>eu::core::Sphere</name>
+    <member refid="structeu_1_1core_1_1Sphere_1a1a7de7386ca92530e78677a228109753" kind="variable"><name>radius</name></member>
+  </compound>
+  <compound refid="structeu_1_1core_1_1SphereAndPosition" kind="struct"><name>eu::core::SphereAndPosition</name>
+    <member refid="structeu_1_1core_1_1SphereAndPosition_1a94984fe54968e7694614c179b80f12b8" kind="variable"><name>sphere</name></member>
+    <member refid="structeu_1_1core_1_1SphereAndPosition_1afe21a7762b5ebacdbe81d07623765322" kind="variable"><name>center</name></member>
+  </compound>
   <compound refid="structeu_1_1render_1_1SpriteBatch" kind="struct"><name>eu::render::SpriteBatch</name>
     <member refid="structeu_1_1render_1_1SpriteBatch_1aff323970d4e6f3d924c1dbc565b76e19" kind="variable"><name>max_quads</name></member>
     <member refid="structeu_1_1render_1_1SpriteBatch_1a5e1574a189e6a323255df37013140c4c" kind="variable"><name>states</name></member>
@@ -1405,6 +1423,10 @@
     <member refid="structeu_1_1render_1_1SpriteBatch_1ae6fe69a3ff9cf2bded6cc53c6cff888d" kind="function"><name>operator=</name></member>
     <member refid="structeu_1_1render_1_1SpriteBatch_1a8a0865da36435bebc8ef89b0c3bc6519" kind="function"><name>quad</name></member>
     <member refid="structeu_1_1render_1_1SpriteBatch_1af9c929bd59c81d7126173c4101a1fb67" kind="function"><name>submit</name></member>
+  </compound>
+  <compound refid="structeu_1_1core_1_1StartEndIntersection" kind="struct"><name>eu::core::StartEndIntersection</name>
+    <member refid="structeu_1_1core_1_1StartEndIntersection_1a5274d8d9c304cc912ad48cc02a255410" kind="variable"><name>start</name></member>
+    <member refid="structeu_1_1core_1_1StartEndIntersection_1a2a36c6c38451576158e9d39f7cacb958" kind="variable"><name>end</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1State" kind="struct"><name>eu::render::State</name>
     <member refid="structeu_1_1render_1_1State_1a6a78d5b13160e261835ec4bb862a1ff5" kind="variable"><name>cull_face</name></member>
@@ -2111,17 +2133,22 @@
     <member refid="namespaceeu_1_1core_1a3cf39335b672a096d106a459999efb40" kind="typedef"><name>KerningMap</name></member>
     <member refid="group__vertex-layout_1gadbc01228bcff314cbd83ef3014a44a8b" kind="typedef"><name>ShaderVertexAttributes</name></member>
     <member refid="group__vertex-layout_1ga510273e803bc110171edbb624cd2e937" kind="typedef"><name>VertexTypes</name></member>
+    <member refid="namespaceeu_1_1core_1af94c14f2ea5d459dc72b5e5f51eb66b6" kind="function"><name>get_intersection</name></member>
+    <member refid="namespaceeu_1_1core_1ac74e5963b1d950c629b6d8600e7b1ed4" kind="function"><name>get_intersection</name></member>
     <member refid="namespaceeu_1_1core_1a4f9d9d19b866d718c4f83c0d467064a9" kind="function"><name>color_from_rgba</name></member>
     <member refid="group__geom-builder_1gace7a5ef0ddf784784e402eca80626dd8" kind="function"><name>extract_geom</name></member>
     <member refid="namespaceeu_1_1core_1ab5a041b170ca16c0ddda499e604b2f32" kind="function"><name>paste_image</name></member>
+    <member refid="namespaceeu_1_1core_1a6d3ddb2184d2a4e38a081850c9a5de51" kind="function"><name>get_intersection_ray_triangle</name></member>
     <member refid="namespaceeu_1_1core_1a682ee980d38694a13d9d9ed4e416c99a" kind="function"><name>to_string</name></member>
     <member refid="namespaceeu_1_1core_1a9ed03ed4248b54c877d7503cdde900aa" kind="function"><name>to_mouse_button</name></member>
     <member refid="namespaceeu_1_1core_1a56836d93baabf9afcf430511ca88f815" kind="function"><name>to_string</name></member>
     <member refid="namespaceeu_1_1core_1a1998846e88bbf973d50e93fa06f3cdc5" kind="function"><name>to_key</name></member>
     <member refid="namespaceeu_1_1core_1aa3fd6f79a15211ba7648e232eefd0e7a" kind="function"><name>get_characters_from_single_image</name></member>
     <member refid="namespaceeu_1_1core_1a231fd032185cf76f955c5941bcfe0414" kind="function"><name>get_characters_from_single_image</name></member>
+    <member refid="namespaceeu_1_1core_1a6a4858ea9e96cceecad32326f583a8b5" kind="function"><name>calc_aabb</name></member>
     <member refid="group__scurcve_1ga0cdb84f66f339894b8af5d17cb395f65" kind="function"><name>s_curve_from_input</name></member>
     <member refid="group__scurcve_1ga7b67c48a7749ea27a30bcf466601f027" kind="function"><name>calculate_s_curve</name></member>
+    <member refid="namespaceeu_1_1core_1ad3f36d909999b06a802cccad7d08e004" kind="function"><name>build_bounding_sphere</name></member>
     <member refid="namespaceeu_1_1core_1a6e9e71c020e91ad3cf38ab945c7a1122" kind="function"><name>to_lower</name></member>
     <member refid="namespaceeu_1_1core_1a2c5a8d8e2753204968e487f1de59e8a6" kind="function"><name>perform_table_layout</name></member>
     <member refid="namespaceeu_1_1core_1a1d7eb72b255d2d02eb73214a05c4073a" kind="function"><name>calculate_region</name></member>
@@ -2426,6 +2453,8 @@
   </compound>
   <compound refid="vec4_8h" kind="file"><name>vec4.h</name>
   </compound>
+  <compound refid="collisionmesh_8h" kind="file"><name>collisionmesh.h</name>
+  </compound>
   <compound refid="color_8h" kind="file"><name>color.h</name>
   </compound>
   <compound refid="geom_8builder_8h" kind="file"><name>geom.builder.h</name>
@@ -2442,11 +2471,15 @@
   </compound>
   <compound refid="image_8h" kind="file"><name>image.h</name>
   </compound>
+  <compound refid="intersection_8h" kind="file"><name>intersection.h</name>
+  </compound>
   <compound refid="key_8h" kind="file"><name>key.h</name>
   </compound>
   <compound refid="loadedfont_8h" kind="file"><name>loadedfont.h</name>
   </compound>
   <compound refid="scurve_8h" kind="file"><name>scurve.h</name>
+  </compound>
+  <compound refid="sphere_8position_8h" kind="file"><name>sphere.position.h</name>
   </compound>
   <compound refid="stringutils_8h" kind="file"><name>stringutils.h</name>
   </compound>

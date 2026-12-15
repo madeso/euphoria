@@ -74,6 +74,9 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:CollisionFace" id="r_CollisionFace"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1core_1_1CollisionFace.html">CollisionFace</a></td></tr>
+<tr class="memitem:CollisionMesh" id="r_CollisionMesh"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1core_1_1CollisionMesh.html">CollisionMesh</a></td></tr>
+<tr class="memitem:StartEndIntersection" id="r_StartEndIntersection"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1core_1_1StartEndIntersection.html">StartEndIntersection</a></td></tr>
 <tr class="memitem:ExtractedAttribute" id="r_ExtractedAttribute"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1core_1_1ExtractedAttribute.html">ExtractedAttribute</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A extracted attribute like <span class="tt">float 3</span>.  <a href="structeu_1_1core_1_1ExtractedAttribute.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ExtractedGeom" id="r_ExtractedGeom"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1core_1_1ExtractedGeom.html">ExtractedGeom</a></td></tr>
@@ -98,6 +101,8 @@ Classes</h2></td></tr>
 <tr class="memitem:Mesh" id="r_Mesh"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1core_1_1Mesh.html">Mesh</a></td></tr>
 <tr class="memitem:SCurve" id="r_SCurve"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1core_1_1SCurve.html">SCurve</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Contains the parameters for an S-Curve.  <a href="structeu_1_1core_1_1SCurve.html#details">More...</a><br /></td></tr>
+<tr class="memitem:Sphere" id="r_Sphere"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1core_1_1Sphere.html">Sphere</a></td></tr>
+<tr class="memitem:SphereAndPosition" id="r_SphereAndPosition"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1core_1_1SphereAndPosition.html">SphereAndPosition</a></td></tr>
 <tr class="memitem:UniformBufferSetup" id="r_UniformBufferSetup"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1core_1_1UniformBufferSetup.html">UniformBufferSetup</a></td></tr>
 <tr class="memitem:CompiledUniformProp" id="r_CompiledUniformProp"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structeu_1_1core_1_1CompiledUniformProp.html">CompiledUniformProp</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A compiled uniform buffer property that can be used in a shader.  <a href="structeu_1_1core_1_1CompiledUniformProp.html#details">More...</a><br /></td></tr>
@@ -471,21 +476,26 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:af94c14f2ea5d459dc72b5e5f51eb66b6" id="r_af94c14f2ea5d459dc72b5e5f51eb66b6"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structeu_1_1core_1_1StartEndIntersection.html">StartEndIntersection</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af94c14f2ea5d459dc72b5e5f51eb66b6">get_intersection</a> (const <a class="el" href="structeu_1_1nr3.html">nr3</a> &amp;r, const <a class="el" href="structeu_1_1Aabb.html">Aabb</a> &amp;aabb)</td></tr>
+<tr class="memitem:ac74e5963b1d950c629b6d8600e7b1ed4" id="r_ac74e5963b1d950c629b6d8600e7b1ed4"><td class="memItemLeft" align="right" valign="top">std::optional&lt; float &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac74e5963b1d950c629b6d8600e7b1ed4">get_intersection</a> (const <a class="el" href="structeu_1_1nr3.html">nr3</a> &amp;ray, const <a class="el" href="structeu_1_1core_1_1CollisionMesh.html">CollisionMesh</a> &amp;mesh)</td></tr>
 <tr class="memitem:a4f9d9d19b866d718c4f83c0d467064a9" id="r_a4f9d9d19b866d718c4f83c0d467064a9"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="#a5297201f8de20ca7645efa968ae59df6">SingleColor</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4f9d9d19b866d718c4f83c0d467064a9">color_from_rgba</a> (uint8_t r, uint8_t g, uint8_t b, uint8_t a)</td></tr>
 <tr class="memdesc:a4f9d9d19b866d718c4f83c0d467064a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <a class="el" href="#a5297201f8de20ca7645efa968ae59df6">SingleColor</a> value from individual red, green, blue, and alpha components.  <br /></td></tr>
 <tr class="memitem:gace7a5ef0ddf784784e402eca80626dd8" id="r_gace7a5ef0ddf784784e402eca80626dd8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structeu_1_1core_1_1ExtractedGeom.html">ExtractedGeom</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__geom-builder.html#gace7a5ef0ddf784784e402eca80626dd8">extract_geom</a> (const <a class="el" href="structeu_1_1core_1_1Geom.html">Geom</a> &amp;<a class="el" href="namespaceeu_1_1core_1_1geom.html">geom</a>, const <a class="el" href="structeu_1_1core_1_1CompiledGeomVertexAttributes.html">CompiledGeomVertexAttributes</a> &amp;layout)</td></tr>
 <tr class="memitem:ab5a041b170ca16c0ddda499e604b2f32" id="r_ab5a041b170ca16c0ddda499e604b2f32"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab5a041b170ca16c0ddda499e604b2f32">paste_image</a> (<a class="el" href="structeu_1_1core_1_1Image.html">Image</a> *dst, int dst_x, int dst_y, const <a class="el" href="structeu_1_1core_1_1Image.html">Image</a> &amp;src)</td></tr>
 <tr class="memdesc:ab5a041b170ca16c0ddda499e604b2f32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies pixel data from a source image to a destination image at specified coordinates.  <br /></td></tr>
+<tr class="memitem:a6d3ddb2184d2a4e38a081850c9a5de51" id="r_a6d3ddb2184d2a4e38a081850c9a5de51"><td class="memItemLeft" align="right" valign="top">std::optional&lt; float &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d3ddb2184d2a4e38a081850c9a5de51">get_intersection_ray_triangle</a> (const <a class="el" href="structeu_1_1nr3.html">nr3</a> &amp;ray, const <a class="el" href="structeu_1_1v3.html">v3</a> &amp;v0, const <a class="el" href="structeu_1_1v3.html">v3</a> &amp;v1, const <a class="el" href="structeu_1_1v3.html">v3</a> &amp;<a class="el" href="structeu_1_1v2.html">v2</a>)</td></tr>
 <tr class="memitem:a682ee980d38694a13d9d9ed4e416c99a" id="r_a682ee980d38694a13d9d9ed4e416c99a"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a682ee980d38694a13d9d9ed4e416c99a">to_string</a> (<a class="el" href="#aed290471159c1c537be8afc19208a8ae">MouseButton</a> button)</td></tr>
 <tr class="memitem:a9ed03ed4248b54c877d7503cdde900aa" id="r_a9ed03ed4248b54c877d7503cdde900aa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#aed290471159c1c537be8afc19208a8ae">MouseButton</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ed03ed4248b54c877d7503cdde900aa">to_mouse_button</a> (const std::string &amp;button)</td></tr>
 <tr class="memitem:a56836d93baabf9afcf430511ca88f815" id="r_a56836d93baabf9afcf430511ca88f815"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a56836d93baabf9afcf430511ca88f815">to_string</a> (<a class="el" href="#a6fca7b841e42734cd5c01e04fc9e6511">Key</a> k)</td></tr>
 <tr class="memitem:a1998846e88bbf973d50e93fa06f3cdc5" id="r_a1998846e88bbf973d50e93fa06f3cdc5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a6fca7b841e42734cd5c01e04fc9e6511">Key</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1998846e88bbf973d50e93fa06f3cdc5">to_key</a> (const std::string &amp;name)</td></tr>
 <tr class="memitem:aa3fd6f79a15211ba7648e232eefd0e7a" id="r_aa3fd6f79a15211ba7648e232eefd0e7a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structeu_1_1core_1_1LoadedFont.html">LoadedFont</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3fd6f79a15211ba7648e232eefd0e7a">get_characters_from_single_image</a> (const std::string &amp;image_file, const std::string &amp;image_alias, float image_scale, float image_bearing_x, float image_bearing_y, float image_advance)</td></tr>
 <tr class="memitem:a231fd032185cf76f955c5941bcfe0414" id="r_a231fd032185cf76f955c5941bcfe0414"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structeu_1_1core_1_1LoadedFont.html">LoadedFont</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a231fd032185cf76f955c5941bcfe0414">get_characters_from_single_image</a> (const <a class="el" href="structeu_1_1core_1_1Image.html">Image</a> &amp;image, const std::string &amp;image_alias, float image_scale, float image_bearing_x, float image_bearing_y, float image_advance)</td></tr>
+<tr class="memitem:a6a4858ea9e96cceecad32326f583a8b5" id="r_a6a4858ea9e96cceecad32326f583a8b5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structeu_1_1Aabb.html">Aabb</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a4858ea9e96cceecad32326f583a8b5">calc_aabb</a> (const <a class="el" href="structeu_1_1core_1_1Mesh.html">Mesh</a> &amp;mesh)</td></tr>
 <tr class="memitem:ga0cdb84f66f339894b8af5d17cb395f65" id="r_ga0cdb84f66f339894b8af5d17cb395f65"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structeu_1_1core_1_1SCurve.html">SCurve</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__scurcve.html#ga0cdb84f66f339894b8af5d17cb395f65">s_curve_from_input</a> (float x, float y)</td></tr>
 <tr class="memdesc:ga0cdb84f66f339894b8af5d17cb395f65"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate an S-Curve from user input.  <br /></td></tr>
 <tr class="memitem:ga7b67c48a7749ea27a30bcf466601f027" id="r_ga7b67c48a7749ea27a30bcf466601f027"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__scurcve.html#ga7b67c48a7749ea27a30bcf466601f027">calculate_s_curve</a> (float x, float slope, float threshold)</td></tr>
 <tr class="memdesc:ga7b67c48a7749ea27a30bcf466601f027"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates an S-Curve.  <br /></td></tr>
+<tr class="memitem:ad3f36d909999b06a802cccad7d08e004" id="r_ad3f36d909999b06a802cccad7d08e004"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structeu_1_1core_1_1SphereAndPosition.html">SphereAndPosition</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad3f36d909999b06a802cccad7d08e004">build_bounding_sphere</a> (const std::vector&lt; <a class="el" href="structeu_1_1v3.html">v3</a> &gt; &amp;positions)</td></tr>
 <tr class="memitem:a6e9e71c020e91ad3cf38ab945c7a1122" id="r_a6e9e71c020e91ad3cf38ab945c7a1122"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e9e71c020e91ad3cf38ab945c7a1122">to_lower</a> (const std::string &amp;str)</td></tr>
 <tr class="memitem:a2c5a8d8e2753204968e487f1de59e8a6" id="r_a2c5a8d8e2753204968e487f1de59e8a6"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:a2c5a8d8e2753204968e487f1de59e8a6 template"><td class="memItemLeft" align="right" valign="top">std::vector&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c5a8d8e2753204968e487f1de59e8a6">perform_table_layout</a> (const std::vector&lt; T &gt; &amp;pieces, T total_size, T zero=0)</td></tr>
@@ -842,6 +852,40 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="ad3f36d909999b06a802cccad7d08e004" name="ad3f36d909999b06a802cccad7d08e004"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3f36d909999b06a802cccad7d08e004">&#9670;&#160;</a></span>build_bounding_sphere()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structeu_1_1core_1_1SphereAndPosition.html">SphereAndPosition</a> eu::core::build_bounding_sphere </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structeu_1_1v3.html">v3</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>positions</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6a4858ea9e96cceecad32326f583a8b5" name="a6a4858ea9e96cceecad32326f583a8b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a4858ea9e96cceecad32326f583a8b5">&#9670;&#160;</a></span>calc_aabb()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structeu_1_1Aabb.html">Aabb</a> eu::core::calc_aabb </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1core_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a41ad1633e55b198e905a26b9dd2493d4" name="a41ad1633e55b198e905a26b9dd2493d4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a41ad1633e55b198e905a26b9dd2493d4">&#9670;&#160;</a></span>calc_utf8_to_codepoints()</h2>
 
@@ -1032,6 +1076,79 @@ template&lt;typename TString, typename TOnCodepointFunc&gt; </div>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>image_advance</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af94c14f2ea5d459dc72b5e5f51eb66b6" name="af94c14f2ea5d459dc72b5e5f51eb66b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af94c14f2ea5d459dc72b5e5f51eb66b6">&#9670;&#160;</a></span>get_intersection() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; <a class="el" href="structeu_1_1core_1_1StartEndIntersection.html">StartEndIntersection</a> &gt; eu::core::get_intersection </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1nr3.html">nr3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>r</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1Aabb.html">Aabb</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>aabb</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac74e5963b1d950c629b6d8600e7b1ed4" name="ac74e5963b1d950c629b6d8600e7b1ed4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac74e5963b1d950c629b6d8600e7b1ed4">&#9670;&#160;</a></span>get_intersection() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; float &gt; eu::core::get_intersection </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1nr3.html">nr3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>ray</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1core_1_1CollisionMesh.html">CollisionMesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6d3ddb2184d2a4e38a081850c9a5de51" name="a6d3ddb2184d2a4e38a081850c9a5de51"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d3ddb2184d2a4e38a081850c9a5de51">&#9670;&#160;</a></span>get_intersection_ray_triangle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; float &gt; eu::core::get_intersection_ray_triangle </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1nr3.html">nr3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>ray</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1v3.html">v3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>v0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1v3.html">v3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>v1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1v3.html">v3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>v2</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

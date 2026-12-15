@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1core_1_1StartEndIntersection" kind="struct" language="C++" prot="public">
+    <compoundname>eu::core::StartEndIntersection</compoundname>
+    <includes refid="collisionmesh_8h" local="no">collisionmesh.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1core_1_1StartEndIntersection_1a5274d8d9c304cc912ad48cc02a255410" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float eu::core::StartEndIntersection::start</definition>
+        <argsstring></argsstring>
+        <name>start</name>
+        <qualifiedname>eu::core::StartEndIntersection::start</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="34" column="11" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1StartEndIntersection_1a2a36c6c38451576158e9d39f7cacb958" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float eu::core::StartEndIntersection::end</definition>
+        <argsstring></argsstring>
+        <name>end</name>
+        <qualifiedname>eu::core::StartEndIntersection::end</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="35" column="11" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/core/src/eu/core/collisionmesh.h" line="32" column="1" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="33" bodyend="36"/>
+    <listofallmembers>
+      <member refid="structeu_1_1core_1_1StartEndIntersection_1a2a36c6c38451576158e9d39f7cacb958" prot="public" virt="non-virtual"><scope>eu::core::StartEndIntersection</scope><name>end</name></member>
+      <member refid="structeu_1_1core_1_1StartEndIntersection_1a5274d8d9c304cc912ad48cc02a255410" prot="public" virt="non-virtual"><scope>eu::core::StartEndIntersection</scope><name>start</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

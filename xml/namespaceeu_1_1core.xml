@@ -2,6 +2,9 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="namespaceeu_1_1core" kind="namespace" language="C++">
     <compoundname>eu::core</compoundname>
+    <innerclass refid="structeu_1_1core_1_1CollisionFace" prot="public">eu::core::CollisionFace</innerclass>
+    <innerclass refid="structeu_1_1core_1_1CollisionMesh" prot="public">eu::core::CollisionMesh</innerclass>
+    <innerclass refid="structeu_1_1core_1_1StartEndIntersection" prot="public">eu::core::StartEndIntersection</innerclass>
     <innerclass refid="structeu_1_1core_1_1ExtractedAttribute" prot="public">eu::core::ExtractedAttribute</innerclass>
     <innerclass refid="structeu_1_1core_1_1ExtractedGeom" prot="public">eu::core::ExtractedGeom</innerclass>
     <innerclass refid="structeu_1_1core_1_1Vertex" prot="public">eu::core::Vertex</innerclass>
@@ -17,6 +20,8 @@
     <innerclass refid="structeu_1_1core_1_1Material" prot="public">eu::core::Material</innerclass>
     <innerclass refid="structeu_1_1core_1_1Mesh" prot="public">eu::core::Mesh</innerclass>
     <innerclass refid="structeu_1_1core_1_1SCurve" prot="public">eu::core::SCurve</innerclass>
+    <innerclass refid="structeu_1_1core_1_1Sphere" prot="public">eu::core::Sphere</innerclass>
+    <innerclass refid="structeu_1_1core_1_1SphereAndPosition" prot="public">eu::core::SphereAndPosition</innerclass>
     <innerclass refid="structeu_1_1core_1_1UniformBufferSetup" prot="public">eu::core::UniformBufferSetup</innerclass>
     <innerclass refid="structeu_1_1core_1_1CompiledUniformProp" prot="public">eu::core::CompiledUniformProp</innerclass>
     <innerclass refid="structeu_1_1core_1_1UniformProp" prot="public">eu::core::UniformProp</innerclass>
@@ -1801,6 +1806,50 @@
       <member refid="group__vertex-layout_1ga510273e803bc110171edbb624cd2e937" kind="typedef"><name>VertexTypes</name></member>
     </sectiondef>
     <sectiondef kind="func">
+      <memberdef kind="function" id="namespaceeu_1_1core_1af94c14f2ea5d459dc72b5e5f51eb66b6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::optional&lt; <ref refid="structeu_1_1core_1_1StartEndIntersection" kindref="compound">StartEndIntersection</ref> &gt;</type>
+        <definition>std::optional&lt; StartEndIntersection &gt; eu::core::get_intersection</definition>
+        <argsstring>(const nr3 &amp;r, const Aabb &amp;aabb)</argsstring>
+        <name>get_intersection</name>
+        <qualifiedname>eu::core::get_intersection</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1nr3" kindref="compound">nr3</ref> &amp;</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1Aabb" kindref="compound">Aabb</ref> &amp;</type>
+          <declname>aabb</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="39" column="1" declfile="libs/core/src/eu/core/collisionmesh.h" declline="39" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1core_1ac74e5963b1d950c629b6d8600e7b1ed4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::optional&lt; float &gt;</type>
+        <definition>std::optional&lt; float &gt; eu::core::get_intersection</definition>
+        <argsstring>(const nr3 &amp;ray, const CollisionMesh &amp;mesh)</argsstring>
+        <name>get_intersection</name>
+        <qualifiedname>eu::core::get_intersection</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1nr3" kindref="compound">nr3</ref> &amp;</type>
+          <declname>ray</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1CollisionMesh" kindref="compound">CollisionMesh</ref> &amp;</type>
+          <declname>mesh</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="42" column="1" declfile="libs/core/src/eu/core/collisionmesh.h" declline="42" declcolumn="1"/>
+      </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1core_1a4f9d9d19b866d718c4f83c0d467064a9" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespaceeu_1_1core_1a5297201f8de20ca7645efa968ae59df6" kindref="member">SingleColor</ref></type>
         <definition>SingleColor eu::core::color_from_rgba</definition>
@@ -1933,6 +1982,36 @@
         <inbodydescription>
         </inbodydescription>
         <location file="libs/core/src/eu/core/image.h" line="62" column="6" declfile="libs/core/src/eu/core/image.h" declline="62" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1core_1a6d3ddb2184d2a4e38a081850c9a5de51" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::optional&lt; float &gt;</type>
+        <definition>std::optional&lt; float &gt; eu::core::get_intersection_ray_triangle</definition>
+        <argsstring>(const nr3 &amp;ray, const v3 &amp;v0, const v3 &amp;v1, const v3 &amp;v2)</argsstring>
+        <name>get_intersection_ray_triangle</name>
+        <qualifiedname>eu::core::get_intersection_ray_triangle</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1nr3" kindref="compound">nr3</ref> &amp;</type>
+          <declname>ray</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1v3" kindref="compound">v3</ref> &amp;</type>
+          <declname>v0</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1v3" kindref="compound">v3</ref> &amp;</type>
+          <declname>v1</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1v3" kindref="compound">v3</ref> &amp;</type>
+          <declname>v2</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/intersection.h" line="8" column="5" declfile="libs/core/src/eu/core/intersection.h" declline="8" declcolumn="5"/>
       </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1core_1a682ee980d38694a13d9d9ed4e416c99a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
@@ -2082,8 +2161,44 @@
         </inbodydescription>
         <location file="libs/core/src/eu/core/loadedfont.h" line="84" column="5" declfile="libs/core/src/eu/core/loadedfont.h" declline="84" declcolumn="5"/>
       </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1core_1a6a4858ea9e96cceecad32326f583a8b5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structeu_1_1Aabb" kindref="compound">Aabb</ref></type>
+        <definition>Aabb eu::core::calc_aabb</definition>
+        <argsstring>(const Mesh &amp;mesh)</argsstring>
+        <name>calc_aabb</name>
+        <qualifiedname>eu::core::calc_aabb</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1Mesh" kindref="compound">Mesh</ref> &amp;</type>
+          <declname>mesh</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/mesh.h" line="48" column="6" declfile="libs/core/src/eu/core/mesh.h" declline="48" declcolumn="6"/>
+      </memberdef>
       <member refid="group__scurcve_1ga0cdb84f66f339894b8af5d17cb395f65" kind="function"><name>s_curve_from_input</name></member>
       <member refid="group__scurcve_1ga7b67c48a7749ea27a30bcf466601f027" kind="function"><name>calculate_s_curve</name></member>
+      <memberdef kind="function" id="namespaceeu_1_1core_1ad3f36d909999b06a802cccad7d08e004" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structeu_1_1core_1_1SphereAndPosition" kindref="compound">SphereAndPosition</ref></type>
+        <definition>SphereAndPosition eu::core::build_bounding_sphere</definition>
+        <argsstring>(const std::vector&lt; v3 &gt; &amp;positions)</argsstring>
+        <name>build_bounding_sphere</name>
+        <qualifiedname>eu::core::build_bounding_sphere</qualifiedname>
+        <param>
+          <type>const std::vector&lt; <ref refid="structeu_1_1v3" kindref="compound">v3</ref> &gt; &amp;</type>
+          <declname>positions</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/sphere.position.h" line="17" column="5" declfile="libs/core/src/eu/core/sphere.position.h" declline="17" declcolumn="5"/>
+      </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1core_1a6e9e71c020e91ad3cf38ab945c7a1122" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
         <definition>std::string eu::core::to_lower</definition>
@@ -2213,6 +2328,6 @@
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libs/core/src/eu/core/color.h" line="3" column="1"/>
+    <location file="libs/core/src/eu/core/collisionmesh.h" line="7" column="1"/>
   </compounddef>
 </doxygen>

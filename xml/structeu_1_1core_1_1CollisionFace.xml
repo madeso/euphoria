@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1core_1_1CollisionFace" kind="struct" language="C++" prot="public">
+    <compoundname>eu::core::CollisionFace</compoundname>
+    <includes refid="collisionmesh_8h" local="no">collisionmesh.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1core_1_1CollisionFace_1a68612f2cbea1913daa4306665a52a416" prot="public" static="no" mutable="no">
+        <type><ref refid="namespaceeu_1a9a724f18ad2eb0410f8da5a23b19a2d8" kindref="member">u32</ref></type>
+        <definition>u32 eu::core::CollisionFace::x</definition>
+        <argsstring></argsstring>
+        <name>x</name>
+        <qualifiedname>eu::core::CollisionFace::x</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="15" column="9" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="15" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1CollisionFace_1a5996e27aae9855400e5bc66c096a4c7b" prot="public" static="no" mutable="no">
+        <type><ref refid="namespaceeu_1a9a724f18ad2eb0410f8da5a23b19a2d8" kindref="member">u32</ref></type>
+        <definition>u32 eu::core::CollisionFace::y</definition>
+        <argsstring></argsstring>
+        <name>y</name>
+        <qualifiedname>eu::core::CollisionFace::y</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="16" column="9" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1CollisionFace_1a2535caae51c97ba52a9efe240b2c6b86" prot="public" static="no" mutable="no">
+        <type><ref refid="namespaceeu_1a9a724f18ad2eb0410f8da5a23b19a2d8" kindref="member">u32</ref></type>
+        <definition>u32 eu::core::CollisionFace::z</definition>
+        <argsstring></argsstring>
+        <name>z</name>
+        <qualifiedname>eu::core::CollisionFace::z</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="17" column="9" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="17" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structeu_1_1core_1_1CollisionFace_1a6933041fa3ef098f0e10a182c18d025d" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>constexpr</type>
+        <definition>eu::core::CollisionFace::CollisionFace</definition>
+        <argsstring>(int xx, int yy, int zz)</argsstring>
+        <name>CollisionFace</name>
+        <qualifiedname>eu::core::CollisionFace::CollisionFace</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>xx</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>yy</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>zz</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="19" column="15" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="19" bodyend="20"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/core/src/eu/core/collisionmesh.h" line="13" column="1" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="14" bodyend="21"/>
+    <listofallmembers>
+      <member refid="structeu_1_1core_1_1CollisionFace_1a6933041fa3ef098f0e10a182c18d025d" prot="public" virt="non-virtual"><scope>eu::core::CollisionFace</scope><name>CollisionFace</name></member>
+      <member refid="structeu_1_1core_1_1CollisionFace_1a68612f2cbea1913daa4306665a52a416" prot="public" virt="non-virtual"><scope>eu::core::CollisionFace</scope><name>x</name></member>
+      <member refid="structeu_1_1core_1_1CollisionFace_1a5996e27aae9855400e5bc66c096a4c7b" prot="public" virt="non-virtual"><scope>eu::core::CollisionFace</scope><name>y</name></member>
+      <member refid="structeu_1_1core_1_1CollisionFace_1a2535caae51c97ba52a9efe240b2c6b86" prot="public" virt="non-virtual"><scope>eu::core::CollisionFace</scope><name>z</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

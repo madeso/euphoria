@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="collisionmesh_8h" kind="file" language="C++">
+    <compoundname>collisionmesh.h</compoundname>
+    <includes local="no">optional</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>libs/core/src/eu/core/collisionmesh.h</label>
+        <link refid="collisionmesh_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>optional</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="structeu_1_1core_1_1CollisionFace" prot="public">eu::core::CollisionFace</innerclass>
+    <innerclass refid="structeu_1_1core_1_1CollisionMesh" prot="public">eu::core::CollisionMesh</innerclass>
+    <innerclass refid="structeu_1_1core_1_1StartEndIntersection" prot="public">eu::core::StartEndIntersection</innerclass>
+    <innernamespace refid="namespaceeu">eu</innernamespace>
+    <innernamespace refid="namespaceeu_1_1core">eu::core</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/core/src/eu/core/collisionmesh.h"/>
+  </compounddef>
+</doxygen>
