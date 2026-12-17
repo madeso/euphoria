@@ -17,7 +17,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="172" column="15" bodyfile="libs/base/src/eu/base/mat4.h" bodystart="172" bodyend="-1"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="178" column="15" bodyfile="libs/base/src/eu/base/mat4.h" bodystart="178" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-static-func">
@@ -592,6 +592,33 @@
         </inbodydescription>
         <location file="libs/base/src/eu/base/mat4.h" line="114" column="16"/>
       </memberdef>
+      <memberdef kind="function" id="structeu_1_1m4_1a190dbc3ebe07f1706b946615e6921a3c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void eu::m4::set</definition>
+        <argsstring>(int row, int col, float v)</argsstring>
+        <name>set</name>
+        <qualifiedname>eu::m4::set</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>row</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>col</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+<para>Sets a single value given a row and column (note: zero/0 based index). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/base/src/eu/base/mat4.h" line="117" column="14"/>
+      </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1a3143565a88390442c28aac73a66c4619" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>float</type>
         <definition>float eu::m4::get1</definition>
@@ -613,7 +640,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="117" column="16"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="120" column="16"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1ac7a76a023788418920fc7df439b77749" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1v4" kindref="compound">v4</ref></type>
@@ -632,7 +659,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="120" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="123" column="13"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1a22ce98de455dd1288dbc11090812f947" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1v3" kindref="compound">v3</ref></type>
@@ -651,7 +678,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="123" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="126" column="13"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1a35a55c13852fefa0117d2f529eedc360" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1v3" kindref="compound">v3</ref></type>
@@ -670,7 +697,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="126" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="129" column="13"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1a4200aff0f233b6cc4d8737b7902d09f6" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1v3" kindref="compound">v3</ref></type>
@@ -689,7 +716,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="129" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="132" column="13"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1a1badedce78b896c369dce5bf9fbe2501" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1n3" kindref="compound">n3</ref></type>
@@ -708,7 +735,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="132" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="135" column="13"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1a365aa70652a02f999cffcba9b9e7fb0c" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1v4" kindref="compound">v4</ref></type>
@@ -727,7 +754,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="135" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="138" column="13"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1a077151f1e96cf410bab33a1cec955941" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1v4" kindref="compound">v4</ref></type>
@@ -746,7 +773,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="138" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="141" column="13"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1aba8c57d5749a35d55dfcba7720a346f8" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>m4</type>
@@ -765,7 +792,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="141" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="144" column="13"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1a962b8dc916fba399bce71f71e63d8def" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>m4</type>
@@ -784,7 +811,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="144" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="147" column="13"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1adeac0478f4b0cf3524a6307423c61b0d" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1v3" kindref="compound">v3</ref></type>
@@ -799,7 +826,26 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="147" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="150" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1m4_1ad098ce5867b948cb6f750f47609da23e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void eu::m4::set_translation</definition>
+        <argsstring>(const v3 &amp;v)</argsstring>
+        <name>set_translation</name>
+        <qualifiedname>eu::m4::set_translation</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1v3" kindref="compound">v3</ref> &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+<para>Set the current translation of the transformation matrix. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/base/src/eu/base/mat4.h" line="153" column="14"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1aaa003fa4e4763c74e009b1577e1c7f72" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1v4" kindref="compound">v4</ref></type>
@@ -814,7 +860,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="150" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="156" column="13"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1af13b7226a0a5013932ebb9945cc065e1" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1n3" kindref="compound">n3</ref></type>
@@ -829,7 +875,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="153" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="159" column="13"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1afbfa1868818fd2601cf2dcc48663cf8b" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1n3" kindref="compound">n3</ref></type>
@@ -844,7 +890,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="156" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="162" column="13"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1a2b52dc7ef3c427768e694d12722922a9" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1n3" kindref="compound">n3</ref></type>
@@ -859,7 +905,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="159" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="165" column="13"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1a157926a01b83b752f5aca39fcc610992" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>m4</type>
@@ -875,7 +921,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="163" column="13"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="169" column="13"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1a83c2d5a73883139aa0b97e37357bb22e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -893,7 +939,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="166" column="14"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="172" column="14"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1a21b31d9f1ffceb8c98c98fc01bb2b4ad" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -911,7 +957,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="167" column="14"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="173" column="14"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="private-func">
@@ -927,7 +973,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="173" column="9"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="179" column="9"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1m4_1a62fa0da192dbb86ce59e53575bda7d86" prot="private" static="no" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>constexpr</type>
@@ -1005,7 +1051,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/mat4.h" line="175" column="19" bodyfile="libs/base/src/eu/base/mat4.h" bodystart="175" bodyend="186"/>
+        <location file="libs/base/src/eu/base/mat4.h" line="181" column="19" bodyfile="libs/base/src/eu/base/mat4.h" bodystart="181" bodyend="192"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -1013,7 +1059,7 @@
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libs/base/src/eu/base/mat4.h" line="25" column="5" bodyfile="libs/base/src/eu/base/mat4.h" bodystart="26" bodyend="187"/>
+    <location file="libs/base/src/eu/base/mat4.h" line="25" column="5" bodyfile="libs/base/src/eu/base/mat4.h" bodystart="26" bodyend="193"/>
     <listofallmembers>
       <member refid="structeu_1_1m4_1a0693575c137615f8b51890bdc7bec742" prot="public" virt="non-virtual"><scope>eu::m4</scope><name>Create_Ortho_Lrud</name></member>
       <member refid="structeu_1_1m4_1a2b91aeea789d48d734da016e866379ca" prot="public" virt="non-virtual"><scope>eu::m4</scope><name>Create_Perspective</name></member>
@@ -1055,6 +1101,8 @@
       <member refid="structeu_1_1m4_1a62fa0da192dbb86ce59e53575bda7d86" prot="private" virt="non-virtual"><scope>eu::m4</scope><name>m4</name></member>
       <member refid="structeu_1_1m4_1a83c2d5a73883139aa0b97e37357bb22e" prot="public" virt="non-virtual"><scope>eu::m4</scope><name>operator+=</name></member>
       <member refid="structeu_1_1m4_1a21b31d9f1ffceb8c98c98fc01bb2b4ad" prot="public" virt="non-virtual"><scope>eu::m4</scope><name>operator-=</name></member>
+      <member refid="structeu_1_1m4_1a190dbc3ebe07f1706b946615e6921a3c" prot="public" virt="non-virtual"><scope>eu::m4</scope><name>set</name></member>
+      <member refid="structeu_1_1m4_1ad098ce5867b948cb6f750f47609da23e" prot="public" virt="non-virtual"><scope>eu::m4</scope><name>set_translation</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

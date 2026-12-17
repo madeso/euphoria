@@ -815,6 +815,7 @@
     <member refid="structeu_1_1m4_1a346dce537e994a3987082b7b3bb9c08a" kind="function"><name>invert</name></member>
     <member refid="structeu_1_1m4_1a7f9269dbbcf3f8dfdae73d470580fe93" kind="function"><name>get_inverted</name></member>
     <member refid="structeu_1_1m4_1a6014565213c198695d0c43f2ffd4f392" kind="function"><name>get</name></member>
+    <member refid="structeu_1_1m4_1a190dbc3ebe07f1706b946615e6921a3c" kind="function"><name>set</name></member>
     <member refid="structeu_1_1m4_1a3143565a88390442c28aac73a66c4619" kind="function"><name>get1</name></member>
     <member refid="structeu_1_1m4_1ac7a76a023788418920fc7df439b77749" kind="function"><name>get_transformed</name></member>
     <member refid="structeu_1_1m4_1a22ce98de455dd1288dbc11090812f947" kind="function"><name>get_transformed_point</name></member>
@@ -826,6 +827,7 @@
     <member refid="structeu_1_1m4_1aba8c57d5749a35d55dfcba7720a346f8" kind="function"><name>get_translated</name></member>
     <member refid="structeu_1_1m4_1a962b8dc916fba399bce71f71e63d8def" kind="function"><name>get_rotated</name></member>
     <member refid="structeu_1_1m4_1adeac0478f4b0cf3524a6307423c61b0d" kind="function"><name>get_translation</name></member>
+    <member refid="structeu_1_1m4_1ad098ce5867b948cb6f750f47609da23e" kind="function"><name>set_translation</name></member>
     <member refid="structeu_1_1m4_1aaa003fa4e4763c74e009b1577e1c7f72" kind="function"><name>get_major</name></member>
     <member refid="structeu_1_1m4_1af13b7226a0a5013932ebb9945cc065e1" kind="function"><name>get_x_axis</name></member>
     <member refid="structeu_1_1m4_1afbfa1868818fd2601cf2dcc48663cf8b" kind="function"><name>get_y_axis</name></member>

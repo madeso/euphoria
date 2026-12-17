@@ -83,6 +83,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a7f9269dbbcf3f8dfdae73d470580fe93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the inverted matrix.  <br /></td></tr>
 <tr class="memitem:a6014565213c198695d0c43f2ffd4f392" id="r_a6014565213c198695d0c43f2ffd4f392"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6014565213c198695d0c43f2ffd4f392">get</a> (int row, int col) const</td></tr>
 <tr class="memdesc:a6014565213c198695d0c43f2ffd4f392"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a single value given a row and column (note: zero/0 based index).  <br /></td></tr>
+<tr class="memitem:a190dbc3ebe07f1706b946615e6921a3c" id="r_a190dbc3ebe07f1706b946615e6921a3c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a190dbc3ebe07f1706b946615e6921a3c">set</a> (int row, int col, float v)</td></tr>
+<tr class="memdesc:a190dbc3ebe07f1706b946615e6921a3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets a single value given a row and column (note: zero/0 based index).  <br /></td></tr>
 <tr class="memitem:a3143565a88390442c28aac73a66c4619" id="r_a3143565a88390442c28aac73a66c4619"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3143565a88390442c28aac73a66c4619">get1</a> (int row, int col) const</td></tr>
 <tr class="memdesc:a3143565a88390442c28aac73a66c4619"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a single value given a row and column (note: one/1 based index).  <br /></td></tr>
 <tr class="memitem:ac7a76a023788418920fc7df439b77749" id="r_ac7a76a023788418920fc7df439b77749"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structeu_1_1v4.html">v4</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7a76a023788418920fc7df439b77749">get_transformed</a> (const <a class="el" href="structeu_1_1v4.html">v4</a> &amp;p) const</td></tr>
@@ -105,6 +107,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a962b8dc916fba399bce71f71e63d8def"><td class="mdescLeft">&#160;</td><td class="mdescRight">Combine this with a rotation matrix.  <br /></td></tr>
 <tr class="memitem:adeac0478f4b0cf3524a6307423c61b0d" id="r_adeac0478f4b0cf3524a6307423c61b0d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structeu_1_1v3.html">v3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adeac0478f4b0cf3524a6307423c61b0d">get_translation</a> () const</td></tr>
 <tr class="memdesc:adeac0478f4b0cf3524a6307423c61b0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the current translation of the transformation matrix.  <br /></td></tr>
+<tr class="memitem:ad098ce5867b948cb6f750f47609da23e" id="r_ad098ce5867b948cb6f750f47609da23e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad098ce5867b948cb6f750f47609da23e">set_translation</a> (const <a class="el" href="structeu_1_1v3.html">v3</a> &amp;v)</td></tr>
+<tr class="memdesc:ad098ce5867b948cb6f750f47609da23e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the current translation of the transformation matrix.  <br /></td></tr>
 <tr class="memitem:aaa003fa4e4763c74e009b1577e1c7f72" id="r_aaa003fa4e4763c74e009b1577e1c7f72"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structeu_1_1v4.html">v4</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaa003fa4e4763c74e009b1577e1c7f72">get_major</a> () const</td></tr>
 <tr class="memdesc:aaa003fa4e4763c74e009b1577e1c7f72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the major vector.  <br /></td></tr>
 <tr class="memitem:af13b7226a0a5013932ebb9945cc065e1" id="r_af13b7226a0a5013932ebb9945cc065e1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structeu_1_1n3.html">n3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af13b7226a0a5013932ebb9945cc065e1">get_x_axis</a> () const</td></tr>
@@ -1331,6 +1335,53 @@ Static Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a190dbc3ebe07f1706b946615e6921a3c" name="a190dbc3ebe07f1706b946615e6921a3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a190dbc3ebe07f1706b946615e6921a3c">&#9670;&#160;</a></span>set()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void eu::m4::set </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>row</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>col</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>v</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets a single value given a row and column (note: zero/0 based index). </p>
+
+</div>
+</div>
+<a id="ad098ce5867b948cb6f750f47609da23e" name="ad098ce5867b948cb6f750f47609da23e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad098ce5867b948cb6f750f47609da23e">&#9670;&#160;</a></span>set_translation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void eu::m4::set_translation </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1v3.html">v3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set the current translation of the transformation matrix. </p>
 
 </div>
 </div>
