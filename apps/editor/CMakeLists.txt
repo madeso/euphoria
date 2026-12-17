@@ -22,6 +22,7 @@ set(src
     src/eu/editor/grid.cc src/eu/editor/grid.h
     src/eu/editor/filelist.cc src/eu/editor/filelist.h
     src/eu/editor/guizmo.cc src/eu/editor/guizmo.h
+    src/eu/editor/app.cc src/eu/editor/app.h
 
     src/eu/editor/pch.private.h
 )
