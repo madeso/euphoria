@@ -16,7 +16,12 @@ set(src
     src/eu/editor/tool.cc src/eu/editor/tool.h
     src/eu/editor/keyboardstate.cc src/eu/editor/keyboardstate.h
     src/eu/editor/toolstack.cc src/eu/editor/toolstack.h
+
     src/eu/editor/editor.cc src/eu/editor/editor.h
+    src/eu/editor/tilelibrary.cc src/eu/editor/tilelibrary.h
+    src/eu/editor/grid.cc src/eu/editor/grid.h
+    src/eu/editor/filelist.cc src/eu/editor/filelist.h
+    src/eu/editor/guizmo.cc src/eu/editor/guizmo.h
 
     src/eu/editor/pch.private.h
 )
@@ -46,5 +51,6 @@ target_link_libraries(editor
         external::sdl3
         external::opengl
         external::glad
+        external::imguizmo
 )
 

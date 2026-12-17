@@ -340,20 +340,20 @@ add_library(external::dear_imgui ALIAS dear_imgui)
 
 ###################################################################################################
 ## imguizmo
-# add_library(imguizmo STATIC
-#     imguizmo/imguizmo/ImGuizmo.cpp
-#     imguizmo/imguizmo/ImGuizmo.h
-# )
-# set_target_properties(imguizmo PROPERTIES FOLDER "Dependencies")
-# target_include_directories(imguizmo SYSTEM
-#     PUBLIC
-#         imguizmo
-# )
-# target_link_libraries(imguizmo
-#     PUBLIC
-#         external::dear_imgui
-# )
-# add_library(external::imguizmo ALIAS imguizmo)
+add_library(imguizmo STATIC
+    imguizmo/imguizmo/src/ImGuizmo.cpp
+    imguizmo/imguizmo/src/ImGuizmo.h
+)
+set_target_properties(imguizmo PROPERTIES FOLDER "Dependencies")
+target_include_directories(imguizmo SYSTEM
+    PUBLIC
+        imguizmo/imguizmo
+)
+target_link_libraries(imguizmo
+    PUBLIC
+        external::dear_imgui
+)
+add_library(external::imguizmo ALIAS imguizmo)
 
 
 

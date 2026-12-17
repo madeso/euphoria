@@ -113,6 +113,9 @@ namespace eu
         /// Return a single value given a row and column (note: zero/0 based index).
         [[nodiscard]] float get(int row, int col) const;
 
+        /// Sets a single value given a row and column (note: zero/0 based index).
+        void set(int row, int col, float v);
+
         /// Return a single value given a row and column (note: one/1 based index).
         [[nodiscard]] float get1(int row, int col) const;
 
@@ -145,6 +148,9 @@ namespace eu
         
         /// Get the current translation of the transformation matrix.
         [[nodiscard]] v3 get_translation() const;
+
+        /// Set the current translation of the transformation matrix.
+        void set_translation(const v3& v);
 
         /// Get the major vector.
         [[nodiscard]] v4 get_major() const;

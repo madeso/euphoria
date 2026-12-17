@@ -131,6 +131,14 @@ namespace eu
         return {get(0, 3), get(1, 3), get(2, 3)};
     }
 
+    void
+    m4::set_translation(const v3& v)
+    {
+        set(0, 3, v.x);
+        set(1, 3, v.y);
+        set(2, 3, v.z);
+    }
+
     [[nodiscard]]
     m4
     m4::From_Rot_X(const An& a)
@@ -476,6 +484,12 @@ namespace eu
     m4::get(int row, int col) const
     {
         return data[col * 4 + row];
+    }
+
+    void
+    m4::set(int row, int col, float val)
+    {
+        data[col * 4 + row] = val;
     }
 
     float
