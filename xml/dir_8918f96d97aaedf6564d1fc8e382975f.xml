@@ -11,6 +11,7 @@
     <innerfile refid="enable__high__performance__graphics_8h">enable_high_performance_graphics.h</innerfile>
     <innerfile refid="font_8h">font.h</innerfile>
     <innerfile refid="fullscreen_8h">fullscreen.h</innerfile>
+    <innerfile refid="io_8h">io.h</innerfile>
     <innerfile refid="linebatch_8h">linebatch.h</innerfile>
     <innerfile refid="material_8h">material.h</innerfile>
     <innerfile refid="opengl__labels_8h">opengl_labels.h</innerfile>
