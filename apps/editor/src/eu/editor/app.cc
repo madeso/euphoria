@@ -12,6 +12,7 @@
 #include "eu/render/state.h"
 #include "eu/render/font.h"
 #include "eu/render/opengl_utils.h"
+#include "eu/render/io.h"
 
 #include "dear_imgui/imgui.h"
 #include "dear_imgui/imgui_internal.h"
@@ -27,6 +28,11 @@
 
 
 #include "eu/editor/app.h"
+
+#include "eu/io/file.h"
+#include "eu/render/assets.h"
+#include "eu/render/camera.h"
+#include "eu/render/renderer.h"
 
 
 namespace
@@ -90,6 +96,18 @@ AppState App::create()
         return AppState::exit_failure;
     }
 
+    {
+        const auto str = [](int version)
+            {
+                const auto major = SDL_VERSIONNUM_MAJOR(version);
+                const auto minor = SDL_VERSIONNUM_MINOR(version);
+                const auto micro = SDL_VERSIONNUM_MICRO(version);
+                return fmt::format("{0}.{1}.{2}", major, minor, micro);
+            };
+        const int version_loaded = SDL_GetVersion();
+        LOG_INFO("SDL {0} initialized with {1}", str(SDL_VERSION), str(version_loaded));
+    }
+
     const auto app_scale = eu::imgui::calculate_app_scale();
     std::tie(window_width, window_height) = eu::imgui::rescale_window(1280, 720, app_scale);
 
@@ -151,15 +169,25 @@ AppState App::create()
     ImGui_ImplOpenGL3_Init(glsl_version);
 
     {
-        const std::string gl_vendor = reinterpret_cast<const char*>(glGetString(GL_VENDOR));
-        const std::string gl_renderer = reinterpret_cast<const char*>(glGetString(GL_RENDERER));
-        const std::string gl_version = reinterpret_cast<const char*>(glGetString(GL_VERSION));
-        const std::string gl_shading_language_version = reinterpret_cast<const char*>(glGetString(GL_SHADING_LANGUAGE_VERSION));
+        if (GLAD_GL_VERSION_1_0 != 0) {
+            const std::string gl_vendor = reinterpret_cast<const char*>(glGetString(GL_VENDOR));
+            const std::string gl_renderer = reinterpret_cast<const char*>(glGetString(GL_RENDERER));
+            const std::string gl_version = reinterpret_cast<const char*>(glGetString(GL_VERSION));
+            LOG_INFO("OpenGL Vendor:   {0}", gl_vendor);
+            LOG_INFO("OpenGL Renderer: {0}", gl_renderer);
+            LOG_INFO("OpenGL Version:  {0}", gl_version);
+        }
 
-        LOG_INFO("Vendor:         {0}", gl_vendor);
-        LOG_INFO("Renderer:       {0}", gl_renderer);
-        LOG_INFO("Version OpenGL: {0}", gl_version);
-        LOG_INFO("Version GLSL:   {0}", gl_shading_language_version);
+        if (GLAD_GL_VERSION_2_0 != 0) {
+            const std::string gl_shading_language_version = reinterpret_cast<const char*>(glGetString(GL_SHADING_LANGUAGE_VERSION));
+            LOG_INFO("Version GLSL:   {0}", gl_shading_language_version);
+        }
+    }
+
+    if (GLAD_GL_VERSION_4_3 == 0)
+    {
+        LOG_ERR("OpenGL 4.3 not supported ({0}.{1} detected), aborting...", GLVersion.major, GLVersion.minor);
+        return AppState::exit_failure;
     }
 
     {
@@ -179,6 +207,30 @@ AppState App::create()
 
     states = std::make_unique<eu::render::State>();
     render = std::make_unique<eu::render::Render2>(states.get());
+
+
+    assets = std::make_unique<eu::render::Assets>();
+
+    assets->black = create_texture(SEND_DEBUG_LABEL_MANY("black") eu::core::color_from_rgba(0, 0, 0, 255), eu::render::ColorData::dont_care);
+    assets->white = create_texture(SEND_DEBUG_LABEL_MANY("white") eu::core::color_from_rgba(255, 255, 255, 255), eu::render::ColorData::dont_care);
+
+    assets->default_shader_source = render::load_shader("default_shader");
+    assets->skybox_shader_source = render::load_shader("skybox");
+
+    assets->pp_vert_glsl = eu::io::string_from_file("pp_vert.glsl");
+    assets->pp_realize_frag_glsl = eu::io::string_from_file("pp_realize.frag.glsl");
+    assets->pp_extract_frag_glsl = eu::io::string_from_file("pp_extract.frag.glsl");
+    assets->pp_ping_pong_blur_frag_glsl = eu::io::string_from_file("pp_ping_pong_blur.frag.glsl");
+
+    renderer = std::make_unique<eu::render::Renderer>(states.get(), assets.get(), eu::render::RenderSettings{});
+    if (renderer->is_loaded() == false)
+    {
+        return AppState::exit_failure;
+    }
+
+    render_world = std::make_unique<eu::render::World>();
+    effects = std::make_unique<eu::render::EffectStack>();
+
 
     LOG_INFO("Editor started");
     return AppState::continue_running;
@@ -307,16 +359,28 @@ AppState App::iterate()
     ImGui::End();
 
     {
-        const eu::render::RenderCommand cmd {.states = states.get(), .render = render.get(), .size = {.width = window_width, .height = window_height} };
+        const eu::render::RenderCommand cmd{ .states = states.get(), .render = render.get(), .size = {.width = window_width, .height = window_height} };
 
-        // todo(Gustav): provide a pixel layout
-        const auto screen = eu::render::LayoutData{ .style = eu::render::ViewportStyle::extended,
-                                                 .requested_width = static_cast<float>(window_width), .requested_height = static_cast<float>(window_height) };
+        // render 3d world
+        {
+            const auto screen = eu::render::LayoutData{ .style = eu::render::ViewportStyle::extended, .requested_width = 800, .requested_height = 600 };
+            cmd.clear(eu::colors::blue_sky, screen);
+            auto layer = eu::render::with_layer3(cmd, screen);
+            // todo(Gustav): get dt from actual timer!
+            float dt = 0.0f;
+            effects->update(dt);
+            
+            // todo(Gustav): update to use editor camera!
+            const eu::render::Camera camera;
 
-        cmd.clear(eu::colors::blue_sky, screen);
-
-        auto layer = eu::render::with_layer2(cmd, screen);
-        eu::render::Quad{ .tint = eu::colors::green_bluish }.draw(layer.batch, layer.viewport_aabb_in_worldspace.get_bottom(50));
+            effects->render(eu::render::PostProcArg{
+                .world = render_world.get(),
+                .window_size = render::size_from_v2(layer.screen.get_size()),
+                .final_rect = layer.screen,
+                .camera = &camera,
+                .renderer = renderer.get()
+            });
+        }
     }
 
     ImGui::Render();

@@ -2,6 +2,8 @@
 
 #include "eu/render/canvas.h"
 #include "eu/render/state.h"
+#include "eu/render/assets.h"
+#include "eu/render/renderer.h"
 
 #include "SDL.h"
 
@@ -36,6 +38,10 @@ struct App
 
     std::unique_ptr<eu::render::State> states;
     std::unique_ptr<eu::render::Render2> render;
+    std::unique_ptr<eu::render::Assets> assets;
+    std::unique_ptr<eu::render::Renderer> renderer;
+    std::unique_ptr<eu::render::World> render_world;
+    std::unique_ptr<eu::render::EffectStack> effects;
 };
 
 
