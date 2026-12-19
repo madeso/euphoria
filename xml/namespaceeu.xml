@@ -47,6 +47,7 @@
     <innernamespace refid="namespaceeu_1_1kdl">eu::kdl</innernamespace>
     <innernamespace refid="namespaceeu_1_1log">eu::log</innernamespace>
     <innernamespace refid="namespaceeu_1_1mrgui">eu::mrgui</innernamespace>
+    <innernamespace refid="namespaceeu_1_1window">eu::window</innernamespace>
     <sectiondef kind="enum">
       <memberdef kind="enum" id="namespaceeu_1a85307e96edc76ca2a8fdbb1624211c68" prot="public" static="no" strong="yes">
         <type></type>

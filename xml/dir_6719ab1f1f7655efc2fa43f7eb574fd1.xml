@@ -12,6 +12,7 @@
     <innerdir refid="dir_29a5e1422e0fbab2769746d85f117cd7">libs/log</innerdir>
     <innerdir refid="dir_0a1781f11db6b66de901ef1b1a6cfa83">libs/mrgui</innerdir>
     <innerdir refid="dir_5ff146e0f6e8e07917ded14199fb1c6f">libs/render</innerdir>
+    <innerdir refid="dir_bbee8afadf8cc28d659a13bb6f0669f2">libs/window</innerdir>
     <briefdescription>
     </briefdescription>
     <detaileddescription>

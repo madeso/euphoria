@@ -1488,6 +1488,12 @@
     <member refid="structeu_1_1render_1_1TextureReference_1aa9af87ec8ad12d6605f569f381699963" kind="variable"><name>path</name></member>
     <member refid="structeu_1_1render_1_1TextureReference_1a9bb20954d765b71854bb752f66a20fff" kind="variable"><name>color_data</name></member>
   </compound>
+  <compound refid="structeu_1_1window_1_1Time" kind="struct"><name>eu::window::Time</name>
+    <member refid="structeu_1_1window_1_1Time_1ad980f4a0d2caf7c92f6699655daba8a8" kind="variable"><name>now</name></member>
+    <member refid="structeu_1_1window_1_1Time_1acb1e3a2ce58c52a479dd076321403683" kind="variable"><name>last</name></member>
+    <member refid="structeu_1_1window_1_1Time_1acaad2208917899b64309fd03256df1db" kind="function"><name>Time</name></member>
+    <member refid="structeu_1_1window_1_1Time_1ad121c1ed23ba980f613354dc86263160" kind="function"><name>calculate</name></member>
+  </compound>
   <compound refid="structeu_1_1Transform" kind="struct"><name>eu::Transform</name>
     <member refid="structeu_1_1Transform_1af16aa13dbb9f36ec60f30d479d292ee4" kind="variable"><name>position</name></member>
     <member refid="structeu_1_1Transform_1afccad52df0e2adbfbc4424596f0adea1" kind="variable"><name>rotation</name></member>
@@ -2372,6 +2378,8 @@
     <member refid="group__render_1ga420c8a229e7b1a8eb166df6e7c47abb4" kind="function"><name>render_geom_instanced</name></member>
     <member refid="group__render_1gadd9fe4779c1c20e9cb4a7d044ba7f3f9" kind="function"><name>create_vectors</name></member>
   </compound>
+  <compound refid="namespaceeu_1_1window" kind="namespace"><name>eu::window</name>
+  </compound>
   <compound refid="namespacestd" kind="namespace"><name>std</name>
   </compound>
   <compound refid="namespacestd_1_1literals_1_1string__view__literals" kind="namespace"><name>std::literals::string_view_literals</name>
@@ -2540,6 +2548,8 @@
   </compound>
   <compound refid="render_2src_2eu_2render_2pch_8private_8h" kind="file"><name>pch.private.h</name>
   </compound>
+  <compound refid="window_2src_2eu_2window_2pch_8private_8h" kind="file"><name>pch.private.h</name>
+  </compound>
   <compound refid="widgets_8h" kind="file"><name>widgets.h</name>
   </compound>
   <compound refid="assets_8h" kind="file"><name>assets.h</name>
@@ -2617,6 +2627,8 @@
   <compound refid="render_2src_2eu_2render_2uniform__buffer_8h" kind="file"><name>uniform_buffer.h</name>
   </compound>
   <compound refid="world_8h" kind="file"><name>world.h</name>
+  </compound>
+  <compound refid="time_8h" kind="file"><name>time.h</name>
   </compound>
   <compound refid="libs_2readme_8md" kind="file"><name>readme.md</name>
   </compound>
@@ -2949,6 +2961,8 @@
   </compound>
   <compound refid="dir_4a397dec2969df4abbcca5d03a5f9fcc" kind="dir"><name>libs/render/src/eu</name>
   </compound>
+  <compound refid="dir_72d7f29fb5e85b2dd6129eb49a6425ff" kind="dir"><name>libs/window/src/eu</name>
+  </compound>
   <compound refid="dir_c48d6870f00bd6cec871dec0a01d8f04" kind="dir"><name>libs/fmt</name>
   </compound>
   <compound refid="dir_9503d4f2d6f85df3475639c8fc356571" kind="dir"><name>libs/fmt/src/eu/fmt</name>
@@ -3000,6 +3014,12 @@
   <compound refid="dir_64aac8b9a32447fb5564500192d20f63" kind="dir"><name>libs/mrgui/src</name>
   </compound>
   <compound refid="dir_95dc3cc0a7a420dd18aa45b0124daefa" kind="dir"><name>libs/render/src</name>
+  </compound>
+  <compound refid="dir_ff8d66b38a64997d3d536f0a283a72d2" kind="dir"><name>libs/window/src</name>
+  </compound>
+  <compound refid="dir_bbee8afadf8cc28d659a13bb6f0669f2" kind="dir"><name>libs/window</name>
+  </compound>
+  <compound refid="dir_5ad5836a4342babfa754bd8c28a177f1" kind="dir"><name>libs/window/src/eu/window</name>
   </compound>
   <compound refid="indexpage" kind="page"><name>index</name>
   </compound>

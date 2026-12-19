@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="dir_5ad5836a4342babfa754bd8c28a177f1" kind="dir">
+    <compoundname>libs/window/src/eu/window</compoundname>
+    <innerfile refid="window_2src_2eu_2window_2pch_8private_8h">pch.private.h</innerfile>
+    <innerfile refid="time_8h">time.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/window/src/eu/window/"/>
+  </compounddef>
+</doxygen>

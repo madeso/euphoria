@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1window_1_1Time" kind="struct" language="C++" prot="public">
+    <compoundname>eu::window::Time</compoundname>
+    <includes refid="time_8h" local="no">time.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1window_1_1Time_1ad980f4a0d2caf7c92f6699655daba8a8" prot="public" static="no" mutable="no">
+        <type><ref refid="namespaceeu_1a71ee399e74f0202698296f0a27e896ef" kindref="member">u64</ref></type>
+        <definition>u64 eu::window::Time::now</definition>
+        <argsstring></argsstring>
+        <name>now</name>
+        <qualifiedname>eu::window::Time::now</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/window/src/eu/window/time.h" line="8" column="9" bodyfile="libs/window/src/eu/window/time.h" bodystart="8" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1window_1_1Time_1acb1e3a2ce58c52a479dd076321403683" prot="public" static="no" mutable="no">
+        <type><ref refid="namespaceeu_1a71ee399e74f0202698296f0a27e896ef" kindref="member">u64</ref></type>
+        <definition>u64 eu::window::Time::last</definition>
+        <argsstring></argsstring>
+        <name>last</name>
+        <qualifiedname>eu::window::Time::last</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/window/src/eu/window/time.h" line="9" column="9" bodyfile="libs/window/src/eu/window/time.h" bodystart="9" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structeu_1_1window_1_1Time_1acaad2208917899b64309fd03256df1db" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>eu::window::Time::Time</definition>
+        <argsstring>()</argsstring>
+        <name>Time</name>
+        <qualifiedname>eu::window::Time::Time</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/window/src/eu/window/time.h" line="11" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1window_1_1Time_1ad121c1ed23ba980f613354dc86263160" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float eu::window::Time::calculate</definition>
+        <argsstring>()</argsstring>
+        <name>calculate</name>
+        <qualifiedname>eu::window::Time::calculate</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/window/src/eu/window/time.h" line="12" column="11"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/window/src/eu/window/time.h" line="6" column="1" bodyfile="libs/window/src/eu/window/time.h" bodystart="7" bodyend="13"/>
+    <listofallmembers>
+      <member refid="structeu_1_1window_1_1Time_1ad121c1ed23ba980f613354dc86263160" prot="public" virt="non-virtual"><scope>eu::window::Time</scope><name>calculate</name></member>
+      <member refid="structeu_1_1window_1_1Time_1acb1e3a2ce58c52a479dd076321403683" prot="public" virt="non-virtual"><scope>eu::window::Time</scope><name>last</name></member>
+      <member refid="structeu_1_1window_1_1Time_1ad980f4a0d2caf7c92f6699655daba8a8" prot="public" virt="non-virtual"><scope>eu::window::Time</scope><name>now</name></member>
+      <member refid="structeu_1_1window_1_1Time_1acaad2208917899b64309fd03256df1db" prot="public" virt="non-virtual"><scope>eu::window::Time</scope><name>Time</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>
