@@ -49,7 +49,7 @@ target_link_libraries(editor
         euph::render
         external::dear_imgui
         euph::imgui
-        external::sdl3
+        euph::window
         external::opengl
         external::glad
         external::imguizmo

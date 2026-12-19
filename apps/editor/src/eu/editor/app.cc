@@ -231,6 +231,7 @@ AppState App::create()
     render_world = std::make_unique<eu::render::World>();
     effects = std::make_unique<eu::render::EffectStack>();
 
+    time = std::make_unique<eu::window::Time>();
 
     LOG_INFO("Editor started");
     return AppState::continue_running;
@@ -257,6 +258,8 @@ AppState App::on_event(const SDL_Event& ev)
 
 AppState App::iterate()
 {
+    const auto dt = time->calculate();
+
     eu::imgui::setup_colors();
 
     ImGui_ImplOpenGL3_NewFrame();
@@ -366,8 +369,6 @@ AppState App::iterate()
             const auto screen = eu::render::LayoutData{ .style = eu::render::ViewportStyle::extended, .requested_width = 800, .requested_height = 600 };
             cmd.clear(eu::colors::blue_sky, screen);
             auto layer = eu::render::with_layer3(cmd, screen);
-            // todo(Gustav): get dt from actual timer!
-            float dt = 0.0f;
             effects->update(dt);
             
             // todo(Gustav): update to use editor camera!

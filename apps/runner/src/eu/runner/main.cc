@@ -31,6 +31,8 @@
 #include "eu/runner/input.h"
 #include "eu/runner/entity.h"
 
+#include "eu/window/time.h"
+
 #include "eu/kdl/kdl.h"
 #include "eu/render/texture.file.h"
 
@@ -196,25 +198,6 @@ struct Level
                 LOG_WARN("Unknown node in level file: '{}'", node.name);
             }
         }
-    }
-};
-
-
-
-struct Time
-{
-    Uint64 now = SDL_GetPerformanceCounter();
-    Uint64 last = 0;
-    
-
-    float calculate()
-    {
-        last = now;
-        now = SDL_GetPerformanceCounter();
-
-        const auto diff = static_cast<float>(now - last);
-        const auto pfc = static_cast<float>(SDL_GetPerformanceFrequency());
-        return diff / pfc;
     }
 };
 
@@ -793,7 +776,7 @@ int main(int, char**)
 
     LOG_INFO("Runner started");
     bool running = true;
-    Time time;
+    window::Time time;
     while (running)
     {
         const auto dt = time.calculate();

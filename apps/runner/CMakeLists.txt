@@ -28,8 +28,8 @@ target_link_libraries(runner
         euph::io
         euph::render
         euph::kdl
+        euph::window
         lax::liblax
-        external::sdl3
         external::opengl
         external::glad
 )
