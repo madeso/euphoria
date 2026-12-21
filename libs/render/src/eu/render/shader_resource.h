@@ -8,7 +8,8 @@
 
 namespace eu::core
 {
-	struct CompiledGeomVertexAttributes;
+struct CompiledGeomVertexAttributes;
+struct CompiledCamera;
 }
 
 namespace eu::render
@@ -16,7 +17,6 @@ namespace eu::render
 struct FullScreenGeom;
 struct RenderSettings;
 struct ShaderProgram;
-struct CompiledCamera;
 struct ShadowContext;
 struct Assets;
 
@@ -44,7 +44,7 @@ struct CameraUniformBuffer
 
 	std::unique_ptr<UniformBuffer> buffer;
 
-	void set_props(const CompiledCamera& cc);
+	void set_props(const core::CompiledCamera& cc);
 };
 
 

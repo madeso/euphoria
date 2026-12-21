@@ -2,9 +2,13 @@
 
 // #include "eu/render/color.h"
 
+namespace eu::core
+{
+    struct CompiledCamera;
+}
+
 namespace eu::render
 {
-struct CompiledCamera;
 
 /** \addtogroup render Renderer
  *  @{
@@ -27,7 +31,7 @@ struct DebugRender
 	void add_line(const v3& from, const v3& to, const Rgb& color);
 };
 
-void draw_frustum(DebugRender* debug, const CompiledCamera& camera, const Rgb& color);
+void draw_frustum(DebugRender* debug, const core::CompiledCamera& camera, const Rgb& color);
 
 /**
  * @}

@@ -14,6 +14,8 @@
 
 #include "eu/base/colors.h"
 
+#include "eu/core/layer.h"
+
 
 namespace eu::render
 {
@@ -22,10 +24,6 @@ struct SpriteBatch;
 struct State;
 struct ShaderProgram;
 struct Render2;
-
-
-enum class ViewportStyle { black_bars, extended};
-
 
 struct Vertex2
 {
@@ -91,19 +89,11 @@ struct Render2
     SpriteBatch batch;
 };
 
-struct Layer
-{
-    Rect viewport_aabb_in_worldspace;
-    Rect screen;
-
-    [[nodiscard]] v2 mouse_to_world(const v2& p) const;
-};
-
-struct RenderLayer2 : Layer
+struct RenderLayer2 : core::Layer
 {
     SpriteBatch* batch;
 
-    RenderLayer2(const Layer& l, SpriteBatch* batch);
+    RenderLayer2(const core::Layer& l, SpriteBatch* batch);
     ~RenderLayer2();
 
     RenderLayer2(RenderLayer2&&) = delete;
@@ -112,30 +102,9 @@ struct RenderLayer2 : Layer
     void operator=(const RenderLayer2&) = delete;
 };
 
-struct RenderLayer3 : Layer
+struct RenderLayer3 : core::Layer
 {
-    RenderLayer3(const Layer& l);
-};
-
-
-struct LayoutData
-{
-    ViewportStyle style;
-    float requested_width;
-    float requested_height;
-};
-
-struct LerpData
-{
-    LayoutData lhs;
-    LayoutData rhs;
-    float t;
-};
-
-
-struct InputCommand
-{
-    Size size;
+    RenderLayer3(const core::Layer& l);
 };
 
 struct RenderCommand
@@ -145,8 +114,8 @@ struct RenderCommand
     Size size;
 
     // todo(Gustav): add clear to color function
-    void clear(const Rgb& color, const LayoutData& ld) const;
-    void clear(const Rgb& color, const LerpData& ld) const;
+    void clear(const Rgb& color, const core::LayoutData& ld) const;
+    void clear(const Rgb& color, const core::LerpData& ld) const;
 };
 
 
@@ -157,12 +126,10 @@ struct RenderCommand
 // todo(Gustav): pass camera to with_ functions
 // todo(Gustav): move to member functions
 
-RenderLayer2 with_layer2(const RenderCommand& rc, const LayoutData& ld);
-RenderLayer3 with_layer3(const RenderCommand& rc, const LayoutData& ld);
-Layer with_layer(const InputCommand& rc, const LayoutData& ld);
+RenderLayer2 with_layer2(const RenderCommand& rc, const core::LayoutData& ld);
+RenderLayer3 with_layer3(const RenderCommand& rc, const core::LayoutData& ld);
 
-RenderLayer2 with_layer2(const RenderCommand& rc, const LerpData& ld);
-RenderLayer3 with_layer3(const RenderCommand& rc, const LerpData& ld);
-Layer with_layer(const InputCommand& rc, const LerpData& ld);
+RenderLayer2 with_layer2(const RenderCommand& rc, const core::LerpData& ld);
+RenderLayer3 with_layer3(const RenderCommand& rc, const core::LerpData& ld);
 
 }

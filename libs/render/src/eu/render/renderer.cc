@@ -4,7 +4,7 @@
 
 #include "eu/log/log.h"
 
-#include "eu/render/camera.h"
+#include "eu/core/camera.h"
 #include "eu/render/fullscreen.h"
 #include "eu/core/geom.builder.h"
 #include "eu/core/geom.h"
@@ -62,7 +62,7 @@ namespace internal
             drawer->submit();
         }
 
-        void render_debug_lines(const std::vector<DebugLine>& debug_lines, State* states, LineDrawer* drawer, const CompiledCamera& compiled_camera, const Size& window_size, float gamma)
+        void render_debug_lines(const std::vector<DebugLine>& debug_lines, State* states, LineDrawer* drawer, const core::CompiledCamera& compiled_camera, const Size& window_size, float gamma)
         {
             if (debug_lines.empty())
             {
@@ -143,7 +143,7 @@ m4 transform_from_rotation(const v3& position, const Ypr& ypr)
     const auto rotation = m4::From(Q::From(ypr));
     return translation * rotation;
 }
-m4 transform_from_billboard(const v3& position, Billboarding billboarding, const CompiledCamera& cc)
+m4 transform_from_billboard(const v3& position, Billboarding billboarding, const core::CompiledCamera& cc)
 {
 	const auto calc_fixed_right = [](const n3& normal, const n3& up)
 	{
@@ -197,7 +197,7 @@ m4 transform_from_billboard(const v3& position, Billboarding billboarding, const
 };
 
 
-void Renderer::render_world(const Size& window_size, const World& world, const CompiledCamera& compiled_camera, const ShadowContext& shadow_context)
+void Renderer::render_world(const Size& window_size, const World& world, const core::CompiledCamera& compiled_camera, const ShadowContext& shadow_context)
 {
 	SCOPED_DEBUG_GROUP("render world call"sv);
 	const auto has_outlined_meshes = std::ranges::any_of(world.meshes,
@@ -391,7 +391,7 @@ void Renderer::render_world(const Size& window_size, const World& world, const C
 	}
 }
 
-void Renderer::render_shadows(const Size& window_size, const World& world, const CompiledCamera& compiled_camera) const
+void Renderer::render_shadows(const Size& window_size, const World& world, const core::CompiledCamera& compiled_camera) const
 {
     const auto commands = internal::build_commands(world);
 

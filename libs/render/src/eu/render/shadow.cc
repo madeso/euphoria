@@ -1,6 +1,6 @@
 #include "eu/render/shadow.h"
 
-#include "eu/render/camera.h"
+#include "eu/core/camera.h"
 #include "eu/render/render_settings.h"
 #include "eu/render/world.h"
 
@@ -19,9 +19,9 @@ namespace internal
         using namespace eu;
         using namespace eu::render;
 
-        OrthoCamera shadow_cam_from_light(const DirectionalLight& light, const World& world, const Camera& camera)
+        core::OrthoCamera shadow_cam_from_light(const DirectionalLight& light, const World& world, const core::Camera& camera)
         {
-            auto cam = OrthoCamera{};
+            auto cam = core::OrthoCamera{};
             const auto light_local_space = create_vectors(light);
             const auto shadow_offset = light_local_space.front * world.lights.shadow_offset;
             cam.position = camera.world_from_view.get_translation() - shadow_offset;
@@ -67,8 +67,8 @@ namespace internal
             return sum / static_cast<float>(corners.size());
         }
 
-        CompiledCamera calculate_tight_fitting_camera_around_perspective(
-            const CompiledCamera& perspective, const n3& light_direction
+        core::CompiledCamera calculate_tight_fitting_camera_around_perspective(
+            const core::CompiledCamera& perspective, const n3& light_direction
         )
         {
             // algorithm inspired by learn open gl: https://learnopengl.com/Guest-Articles/2021/CSM
@@ -110,9 +110,12 @@ namespace internal
             const auto light_clip_from_view
                 = m4::Create_Ortho_Lrud(view_pos_min.x, view_pos_max.x, view_pos_max.y, view_pos_min.y, min_z, max_z);
 
+            const auto light_clip_from_world = light_clip_from_view * light_view_from_world;
             return {
                 .clip_from_view = light_clip_from_view,
                 .view_from_world = light_view_from_world,
+                .clip_from_world = light_clip_from_world,
+                .world_from_clip = light_clip_from_world.get_inverted(),
                 .position = world_pos_eye,
                 .in = dir
             };
@@ -149,8 +152,8 @@ float signed_distance(const Plane& plane, const v3& Pt)
 	return plane.a * Pt.x + plane.b * Pt.y + plane.c * Pt.z + plane.d;
 }
 
-CompiledCamera calculate_tight_fitting_camera_around_perspective(
-	const CompiledCamera& perspective, const CameraVectors& light
+core::CompiledCamera calculate_tight_fitting_camera_around_perspective(
+	const core::CompiledCamera& perspective, const CameraVectors& light
 )
 {
 	const auto world_pos_frustum_corners = calculate_frustum_corners_in_world_space(
@@ -181,8 +184,8 @@ CompiledCamera calculate_tight_fitting_camera_around_perspective(
 }
 #endif
 
-CompiledCamera compile_the_shadow_camera(
-	const Camera& camera,
+core::CompiledCamera compile_the_shadow_camera(
+	const core::Camera& camera,
 	const Size& window_size,
 	const DirectionalLight& light,
 	const RenderSettings& settings,
@@ -192,13 +195,13 @@ CompiledCamera compile_the_shadow_camera(
 	if (settings.use_tight_fit_shadows)
 	{
 		return internal::calculate_tight_fitting_camera_around_perspective(
-			compile(camera, window_size), create_vectors(light).front
+			core::compile(camera, window_size), create_vectors(light).front
 		);
 	}
 	else
 	{
 		const auto cam = internal::shadow_cam_from_light(light, world, camera);
-		return compile(cam, settings.shadow_map_resolution);
+		return core::compile(cam, settings.shadow_map_resolution);
 	}
 }
 

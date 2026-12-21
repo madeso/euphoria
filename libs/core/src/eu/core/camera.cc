@@ -1,4 +1,4 @@
-#include "eu/render/camera.h"
+#include "eu/core/camera.h"
 
 #include <cmath>
 
@@ -23,7 +23,7 @@ namespace internal
     }
 }
 
-namespace eu::render
+namespace eu::core
 {
 
 // todo(Gustav): this bit is weird, build a matrix directly and extract the in vector from it is probably better
@@ -40,9 +40,14 @@ CompiledCamera compile(const Camera& cam, const Size& window_size)
 	const float aspect = window_size.height <= 0 ? 1.0f : static_cast<float>(window_size.width) / static_cast<float>(window_size.height);
 	const auto clip_from_view = m4::Create_Perspective(cam.fov, aspect, cam.near, cam.far);
 
+    const auto view_from_world = cam.world_from_view.get_inverted();
+
+    const auto clip_from_world = clip_from_view * view_from_world;
 	return CompiledCamera{
 	    .clip_from_view = clip_from_view,
-        .view_from_world = cam.world_from_view.get_inverted(),
+        .view_from_world = view_from_world,
+        .clip_from_world = clip_from_world,
+        .world_from_clip = clip_from_world.get_inverted(), 
         .position = cam.world_from_view.get_translation(),
         .in = cam.world_from_view.get_transformed_vec(kk::in)
 	};
@@ -60,9 +65,12 @@ CompiledCamera compile(const OrthoCamera& cam, const Size& window_size)
 	const auto camera_space = create_vectors(cam.rotation);
 	const auto view_from_world = create_view_from_world_mat(cam.position, camera_space);
 
+    const auto clip_from_world = clip_from_view * view_from_world;
 	return CompiledCamera{
 	    .clip_from_view = clip_from_view,
         .view_from_world = view_from_world,
+        .clip_from_world = clip_from_world,
+        .world_from_clip = clip_from_world.get_inverted(),
         .position = cam.position,
         .in = camera_space.front
 	};
@@ -74,4 +82,4 @@ v2 screen_from_world(const CompiledCamera& cam, const v3& world_pos, const v2& r
 	return internal::screen_from_clip(resolution, clip_pos);
 }
 
-}  //  namespace eu::render
+}

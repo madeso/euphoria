@@ -3,7 +3,7 @@
 #include "eu/assert/assert.h"
 
 #include "eu/render/opengl_utils.h"
-#include "eu/render/camera.h"
+#include "eu/core/camera.h"
 
 #include "eu/render/dependency_glad.h"
 
@@ -195,7 +195,7 @@ void LineDrawer::line(const v3& world_from, const v3& world_to, const Lin_rgb& c
 	add_vertex(world_to);
 }
 
-void LineDrawer::set_camera(const CompiledCamera& compiled_camera)
+void LineDrawer::set_camera(const core::CompiledCamera& compiled_camera)
 {
 	shader.set_mat(clip_from_view_uni, compiled_camera.clip_from_view);
 	shader.set_mat(view_from_world_uni, compiled_camera.view_from_world);

@@ -1,6 +1,6 @@
 #include "eu/render/debug.h"
 
-#include "eu/render/camera.h"
+#include "eu/core/camera.h"
 
 namespace internal
 {
@@ -9,7 +9,7 @@ namespace internal
         using namespace eu;
         using namespace eu::render;
 
-        v3 world_from_ndc(const CompiledCamera& camera, const v3& ndc)
+        v3 world_from_ndc(const core::CompiledCamera& camera, const v3& ndc)
         {
             const auto clip_space_pos = v4{ ndc, 1.0f };
             const auto view_from_clip = camera.clip_from_view.get_inverted();
@@ -35,7 +35,7 @@ void DebugRender::add_line(const v3& from, const v3& to, const Rgb& color)
 	});
 }
 
-void draw_frustum(DebugRender* debug, const CompiledCamera& camera, const Rgb& color)
+void draw_frustum(DebugRender* debug, const core::CompiledCamera& camera, const Rgb& color)
 {
 	const auto near_bot_left = internal::world_from_ndc(camera, {-1.0f, -1.0f, -1.0f});
 	const auto near_bot_right = internal::world_from_ndc(camera, {+1.0f, -1.0f, -1.0f});

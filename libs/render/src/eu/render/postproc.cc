@@ -11,7 +11,7 @@
 #include "eu/render/shader_resource.h"
 #include "eu/render/shader.h"
 #include "eu/render/state.h"
-#include "eu/render/camera.h"
+#include "eu/core/camera.h"
 #include "eu/render/shadow.h"
 
 #if FF_HAS(EU_DEBUG_RUNNER)
@@ -103,7 +103,7 @@ void RenderWorld::update(const PostProcArg& arg)
 		}
 	}
 
-    std::optional<CompiledCamera> opt_compiled_shadow_camera;
+    std::optional<core::CompiledCamera> opt_compiled_shadow_camera;
 
 	if (arg.world->lights.directional_lights.empty() == false)
 	{

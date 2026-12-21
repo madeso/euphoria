@@ -186,7 +186,7 @@ int  main(int, char**)
             const eu::render::RenderCommand cmd {.states = &states, .render = &render, .size = {.width = window_width, .height = window_height} };
 
             // todo(Gustav): provide a pixel layout
-            const auto screen = eu::render::LayoutData{ .style = eu::render::ViewportStyle::extended,
+            const auto screen = eu::core::LayoutData{ .style = eu::core::ViewportStyle::extended,
                                                      .requested_width = static_cast<float>(window_width), .requested_height = static_cast<float>(window_height) };
 
             cmd.clear(eu::colors::blue_sky, screen);

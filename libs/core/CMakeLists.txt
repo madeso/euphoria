@@ -25,6 +25,17 @@ set(core_src
     src/eu/core/intersection.cc src/eu/core/intersection.h
     src/eu/core/sphere.position.cc src/eu/core/sphere.position.h
 
+    src/eu/core/camera.cc src/eu/core/camera.h
+    src/eu/core/space.cc src/eu/core/space.h
+
+    src/eu/core/mousebehaviour.cc src/eu/core/mousebehaviour.h
+    src/eu/core/fpscontroller.cc src/eu/core/fpscontroller.h
+    src/eu/core/easing.cc src/eu/core/easing.h
+    src/eu/core/camera3.editor.cc src/eu/core/camera3.editor.h
+    src/eu/core/sensitivity.cc src/eu/core/sensitivity.h
+    src/eu/core/layer.cc src/eu/core/layer.h
+
+
     src/eu/core/pch.private.h
 )
 

@@ -3,7 +3,7 @@
 #include <optional>
 
 #include "eu/core/key.h"
-#include "eu/render/camera.h"
+#include "eu/core/camera.h"
 #include "eu/core/sphere.position.h"
 
 #include "eu/editor/toolstack.h"
@@ -38,7 +38,7 @@ namespace eu::editor
         editor::Grid* grid;
         render::World* world;
         editor::TileLibrary* tile_library;
-        render::CompiledCamera camera;
+        core::CompiledCamera camera;
         Rect viewport;
 
         v2 mouse;
@@ -105,7 +105,7 @@ namespace eu::editor
         void
         run_tools
         (
-            bool is_translate, bool global_space, const render::CompiledCamera& cc,
+            bool is_translate, bool global_space, const core::CompiledCamera& cc,
             bool translate_x, bool translate_y, bool translate_z,
             bool rotate_x, bool rotate_y, bool rotate_z
         );

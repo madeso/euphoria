@@ -7,7 +7,7 @@
 
 #include "eu/render/material.h"
 #include "eu/core/vertex_layout.h"
-#include "eu/render/space.h"
+#include "eu/core/space.h"
 
 namespace eu::core
 {
@@ -115,7 +115,7 @@ struct MeshInstance
 };
 
 m4 transform_from_rotation(const v3& position, const Ypr& ypr);
-m4 transform_from_billboard(const v3& position, Billboarding billboarding, const CompiledCamera& cc);
+m4 transform_from_billboard(const v3& position, Billboarding billboarding, const core::CompiledCamera& cc);
 
 std::shared_ptr<MeshInstance> make_mesh_instance(std::shared_ptr<CompiledMesh> mesh);
 
@@ -163,7 +163,7 @@ struct PointLight
 	float diffuse_strength = 1.0f;
 };
 
-CameraVectors create_vectors(const DirectionalLight& p);
+core::CameraVectors create_vectors(const DirectionalLight& p);
 
 /// Like a spotlight but can be positioned with a transform, supports light cookies and can use a "view frustum" when culling.
 struct FrustumLight

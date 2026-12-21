@@ -1,6 +1,6 @@
-#include "eu/render/space.h"
+#include "eu/core/space.h"
 
-namespace eu::render
+namespace eu::core
 {
 
 

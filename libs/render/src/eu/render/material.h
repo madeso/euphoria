@@ -7,9 +7,13 @@
 #include <memory>
 #include <optional>
 
-namespace eu::render
+namespace eu::core
 {
 struct CompiledCamera;
+}
+
+namespace eu::render
+{
 struct LoadedShader_Default_Container;
 struct LoadedShader_Unlit_Container;
 struct RenderSettings;
@@ -36,7 +40,7 @@ struct CompiledMaterial
 	void operator=(CompiledMaterial&&) = delete;
 
 	virtual void use_shader(const RenderContext&) = 0;
-	virtual void set_uniforms(const RenderContext&, const CompiledCamera&, const std::optional<m4>&) = 0;
+	virtual void set_uniforms(const RenderContext&, const core::CompiledCamera&, const std::optional<m4>&) = 0;
 	virtual void bind_textures(const RenderContext&, State* states, Assets* assets) = 0;
 	virtual void apply_lights(
 		const RenderContext&, const Lights& lights, const RenderSettings& settings, State* states, Assets* assets
@@ -55,7 +59,7 @@ struct UnlitCompiledMaterial : CompiledMaterial
 
 	explicit UnlitCompiledMaterial(const ShaderResource& resource);
 	void use_shader(const RenderContext&) override;
-	void set_uniforms(const RenderContext&, const CompiledCamera&, const std::optional<m4>&) override;
+	void set_uniforms(const RenderContext&, const core::CompiledCamera&, const std::optional<m4>&) override;
 	void bind_textures(const RenderContext&, State* states, Assets* assets) override;
 	void apply_lights(
 		const RenderContext&, const Lights& lights, const RenderSettings& settings, State* states, Assets* assets
@@ -82,7 +86,7 @@ struct DefaultCompiledMaterial : CompiledMaterial
 
 	explicit DefaultCompiledMaterial(const ShaderResource& resource);
 	void use_shader(const RenderContext&) override;
-	void set_uniforms(const RenderContext&, const CompiledCamera&, const std::optional<m4>&) override;
+	void set_uniforms(const RenderContext&, const core::CompiledCamera&, const std::optional<m4>&) override;
 	void bind_textures(const RenderContext&, State* states, Assets* assets) override;
 	void apply_lights(
 		const RenderContext&, const Lights& lights, const RenderSettings& settings, State* states, Assets* assets

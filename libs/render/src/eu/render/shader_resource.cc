@@ -3,7 +3,7 @@
 #include "eu/assert/assert.h"
 
 
-#include "eu/render/camera.h"
+#include "eu/core/camera.h"
 #include "eu/render/constants.h"
 #include "eu/render/fullscreen.h"
 #include "eu/render/render_settings.h"
@@ -126,7 +126,7 @@ namespace eu::render
 
 
 
-void CameraUniformBuffer::set_props(const CompiledCamera& cc) // NOLINT(readability-make-member-function-const)
+void CameraUniformBuffer::set_props(const core::CompiledCamera& cc) // NOLINT(readability-make-member-function-const)
 {
 	buffer->set_mat4(clip_from_view_uni, cc.clip_from_view);
 	buffer->set_mat4(view_from_world_uni, cc.view_from_world);

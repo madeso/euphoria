@@ -57,9 +57,9 @@ struct Renderer
 	[[nodiscard]] bool is_loaded() const;
 
 	/// doesn't set the size, prefer EffectStack::render
-	void render_world(const Size& window_size, const World&, const CompiledCamera&, const ShadowContext& shadow_context);
+	void render_world(const Size& window_size, const World&, const core::CompiledCamera&, const ShadowContext& shadow_context);
 
-	void render_shadows(const Size& window_size, const World&, const CompiledCamera&) const;
+	void render_shadows(const Size& window_size, const World&, const core::CompiledCamera&) const;
 };
 
 /**

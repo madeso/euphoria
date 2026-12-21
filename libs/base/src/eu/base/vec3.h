@@ -17,6 +17,7 @@ namespace eu
 
     struct Q;
 
+    struct v2;
     struct v3;
     struct n3;
 
@@ -31,6 +32,7 @@ namespace eu
 
         explicit v3(float a);
         explicit v3(const std::tuple<float, float, float> &a);
+        v3(const v2& xy, float za);
         constexpr v3(float ax, float ay, float az)
             : x(ax), y(ay), z(az)
         {
@@ -84,6 +86,11 @@ namespace eu
 
         bool operator==(const v3 &rhs) = delete;
     };
+
+    constexpr bool is_equal(const v3& lhs, const v3& rhs, float epsilon = kk::epsilon)
+    {
+        return is_equal(lhs.x, rhs.x, epsilon) && is_equal(lhs.y, rhs.y, epsilon) && is_equal(lhs.z, rhs.z, epsilon);
+    }
 
     constexpr v3 zero3f = v3{0.0f, 0.0f, 0.0f};
 

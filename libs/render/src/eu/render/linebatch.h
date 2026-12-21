@@ -2,10 +2,14 @@
 
 #include "eu/render/shader.h"
 
+namespace eu::core
+{
+struct CompiledCamera;
+}
+
 namespace eu::render
 {
 
-struct CompiledCamera;
 // struct Lin_rgb; // in base/colors.h
 
 /// A utility to draw 3d lines.
@@ -37,7 +41,7 @@ struct LineDrawer
 	LineDrawer(LineDrawer&&) = delete;
 	void operator=(LineDrawer&&) = delete;
 
-	void set_camera(const CompiledCamera& cc);
+	void set_camera(const core::CompiledCamera& cc);
 	void set_line_to_dash(const v2& resolution, float dash_size, float gap_size);
 	void set_line_to_solid();
 	void line(const v3& world_from, const v3& world_to, const Lin_rgb& color);

@@ -4,17 +4,21 @@
 
 #include "eu/render/texture.h"
 
+namespace eu::core
+{
+struct Camera;
+}
+
 namespace eu::imgui
 {
-    struct PropTable;
-    struct ImguiShaderCache;
+struct PropTable;
+struct ImguiShaderCache;
 }
 
 namespace eu::render
 {
 struct Texture2d;
 struct Renderer;
-struct Camera;
 struct World;
 struct RenderWorld;
 
@@ -29,7 +33,7 @@ struct PostProcArg
 	const World* world = nullptr;
 	Size window_size = {.width = 0, .height = 0};
     Rect final_rect = {};
-	const Camera* camera = nullptr;
+	const core::Camera* camera = nullptr;
 	Renderer* renderer = nullptr;
 };
 

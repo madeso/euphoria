@@ -20,7 +20,7 @@
 #include "eu/render/font.h"
 #include "eu/render/opengl_utils.h"
 #include "eu/render/texture.io.h"
-#include "eu/render/camera.h"
+#include "eu/core/camera.h"
 #include "eu/render/enable_high_performance_graphics.h"
 #include "eu/render/postproc.h"
 #include "eu/render/renderer.h"
@@ -508,9 +508,9 @@ struct CameraFetcherSystem : runner::WorldSystem
         transform = camera->get_transform();
     }
 
-    [[nodiscard]] render::Camera fetch() const
+    [[nodiscard]] core::Camera fetch() const
     {
-        render::Camera r;
+        core::Camera r;
         r.world_from_view = transform;
         return r;
     }
@@ -853,7 +853,7 @@ int main(int, char**)
         // clear
         {
             {
-                const auto screen = eu::render::LayoutData{ .style = eu::render::ViewportStyle::extended,
+                const auto screen = eu::core::LayoutData{ .style = eu::core::ViewportStyle::extended,
                                         .requested_width = 800, .requested_height = 600 };
                 cmd.clear(eu::colors::black, screen);
             }
@@ -863,13 +863,13 @@ int main(int, char**)
 
         // render 3d world
         {
-            const auto screen = eu::render::LayoutData{ .style = eu::render::ViewportStyle::black_bars,
+            const auto screen = eu::core::LayoutData{ .style = eu::core::ViewportStyle::black_bars,
                                     .requested_width = 800, .requested_height = 600 };
             cmd.clear(eu::colors::blue_sky, screen);
             auto layer = eu::render::with_layer3(cmd, screen);
             // todo(Gustav): get transform from camera entity
             effects.update(dt);
-            const eu::render::Camera camera = camera_fetcher->fetch();
+            const eu::core::Camera camera = camera_fetcher->fetch();
             effects.render(eu::render::PostProcArg{
                 .world = &render_world,
                 .window_size = render::size_from_v2(layer.screen.get_size()),
@@ -881,7 +881,7 @@ int main(int, char**)
 
         // render hud
         {
-            const auto screen = eu::render::LayoutData{ .style = eu::render::ViewportStyle::black_bars,
+            const auto screen = eu::core::LayoutData{ .style = eu::core::ViewportStyle::black_bars,
                                                      .requested_width = 1280, .requested_height = 720 };
 
             auto layer = eu::render::with_layer2(cmd, screen);

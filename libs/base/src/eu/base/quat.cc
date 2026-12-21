@@ -165,6 +165,15 @@ namespace eu
     n3 Q::get_local_down () const { return get_rotated(-kk::y_axis); }
 
 
+    v3 Q::get_local_rui(float right, float up, float in) const
+    {
+        return
+            get_local_right() * right +
+            get_local_up() * up +
+            get_local_in() * in ;
+    }
+
+
     n3
     Q::get_rotated(const n3& v) const
     {

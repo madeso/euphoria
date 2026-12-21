@@ -1,8 +1,8 @@
 #pragma once
 
-#include "eu/render/space.h"
+#include "eu/core/space.h"
 
-namespace eu::render
+namespace eu::core
 {
 
 /** \addtogroup render
@@ -47,6 +47,10 @@ struct CompiledCamera
 
 	/// also known as view matrix
 	m4 view_from_world;
+
+    m4 clip_from_world;
+    m4 world_from_clip;
+
 	v3 position;
 	n3 in;
 };

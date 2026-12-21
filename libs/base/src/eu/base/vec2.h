@@ -68,6 +68,11 @@ namespace eu
         void operator*=(const v2& rhs);
     };
 
+    constexpr bool is_equal(const v2& lhs, const v2& rhs, float epsilon = kk::epsilon)
+    {
+        return is_equal(lhs.x, rhs.x, epsilon) && is_equal(lhs.y, rhs.y, epsilon);
+    }
+
     constexpr v2 zero2f = v2{ 0, 0 };
 
     /// a 2d unit (vector)

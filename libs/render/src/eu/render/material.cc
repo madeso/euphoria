@@ -5,7 +5,7 @@
 
 #include "eu/render/renderer.h"
 // #include "eu/render/assets.h"
-#include "eu/render/camera.h"
+#include "eu/core/camera.h"
 #include "eu/render/render_settings.h"
 #include "eu/render/shader.h"
 #include "eu/render/shader_resource.h"
@@ -84,7 +84,7 @@ v3 vec_from_lin(const Lin_rgb& lin)
 }
 
 void UnlitCompiledMaterial::set_uniforms(
-	const RenderContext& rc, const CompiledCamera&, const std::optional<m4>& world_from_local
+	const RenderContext& rc, const core::CompiledCamera&, const std::optional<m4>& world_from_local
 )
 {
 	const auto& shader = shader_from_container(*shader_container, rc);
@@ -125,7 +125,7 @@ void DefaultCompiledMaterial::use_shader(const RenderContext& rc)
 }
 
 void DefaultCompiledMaterial::set_uniforms(
-	const RenderContext& rc, const CompiledCamera& cc, const std::optional<m4>& world_from_local
+	const RenderContext& rc, const core::CompiledCamera& cc, const std::optional<m4>& world_from_local
 )
 {
 	const auto& shader = shader_from_container(*shader_container, rc);
@@ -213,7 +213,7 @@ void DefaultCompiledMaterial::apply_lights(
 		shader.program->set_vec3(u.world_pos_uni, p.position);
 		shader.program->set_vec4(u.attenuation_uni, {p.min_range, p.max_range, p.curve.slope, p.curve.threshold});
 
-		const auto view_from_world = create_view_from_world_mat(p.position, create_vectors(p.rotation));
+		const auto view_from_world = create_view_from_world_mat(p.position, core::create_vectors(p.rotation));
 		const auto clip_from_view = m4::Create_Perspective(p.fov, p.aspect, 0.1f, p.max_range);
 		shader.program->set_mat(u.clip_from_world_uni, clip_from_view * view_from_world);
 

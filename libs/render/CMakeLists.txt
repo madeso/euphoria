@@ -14,7 +14,6 @@ set(render_src
     src/eu/render/font.cc src/eu/render/font.h
     
     src/eu/render/assets.cc src/eu/render/assets.h
-    src/eu/render/camera.cc src/eu/render/camera.h
     src/eu/render/debug.cc src/eu/render/debug.h
     src/eu/render/fullscreen.cc src/eu/render/fullscreen.h
     src/eu/render/linebatch.cc src/eu/render/linebatch.h
@@ -27,7 +26,6 @@ set(render_src
     src/eu/render/shader.source.cc src/eu/render/shader.source.h
     src/eu/render/shader_resource.cc src/eu/render/shader_resource.h
     src/eu/render/shadow.cc src/eu/render/shadow.h
-    src/eu/render/space.cc src/eu/render/space.h
     src/eu/render/state.cc src/eu/render/state.h
     src/eu/render/world.cc src/eu/render/world.h
     src/eu/render/io.cc src/eu/render/io.h

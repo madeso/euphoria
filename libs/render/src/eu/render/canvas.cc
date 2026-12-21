@@ -23,7 +23,6 @@ namespace internal
         using namespace eu;
         using namespace eu::render;
 
-
         void add_vertex(SpriteBatch* batch, const Vertex2& v)
         {
             batch->data.push_back(v.position.x);
@@ -39,134 +38,7 @@ namespace internal
             batch->data.push_back(v.texturecoord.y);
         }
 
-
-
-        struct ViewportDef
-        {
-            Rect screen_rect;
-
-            float virtual_width;
-            float virtual_height;
-        };
-
-
-        ViewportDef
-        fit_with_black_bars
-            (
-                float width,
-                float height,
-                int window_width,
-                int window_height
-            )
-        {
-            ASSERTX(width > 0, width);
-            ASSERTX(height > 0, height);
-            ASSERTX(window_width >= 0, window_width);
-            ASSERTX(window_height >= 0, window_height);
-            const float w = float_from_int(window_width) / width;
-            const float h = float_from_int(window_height) / height;
-            const float s = std::min(w, h);
-            ASSERTX(s > 0, s, w, h);
-            const float new_width = width * s;
-            const float new_height = height * s;
-
-            return ViewportDef
-            {
-                .screen_rect = Rect::From_Size({new_width, new_height}).with_bottom_left_at
-                ({
-                    (float_from_int(window_width) - new_width) / 2.0f,
-                    (float_from_int(window_height) - new_height) / 2.0f
-                }),
-                .virtual_width = width,
-                .virtual_height = height
-            };
-        }
-
-
-        float
-        determine_extend_scale(float scale, float height, int window_height)
-        {
-            const auto scaled_height = height * scale;
-            const auto s = static_cast<float>(window_height) / scaled_height;
-            return s;
-        }
-
-
-        ViewportDef
-        extended_viewport
-            (
-                float width,
-                float height,
-                int window_width,
-                int window_height
-            )
-        {
-            ASSERTX(width > 0, width);
-            ASSERTX(height > 0, height);
-            ASSERTX(window_width >= 0, window_width);
-            ASSERTX(window_height >= 0, window_height);
-            const auto w = float_from_int(window_width) / width;
-            const auto h = float_from_int(window_height) / height;
-            const auto r = Rect::From_Size({ float_from_int(window_width), float_from_int(window_height) }).with_bottom_left_at({ 0, 0 });
-            if (w < h)
-            {
-                const auto s = determine_extend_scale(w, height, window_height);
-                return ViewportDef{ .screen_rect = r, .virtual_width = width, .virtual_height = height * s };
-            }
-            else
-            {
-                const auto s = determine_extend_scale(h, width, window_width);
-                return ViewportDef{ .screen_rect = r, .virtual_width = width * s, .virtual_height = height };
-            }
-        }
-
-
-        float lerp(float lhs, float t, float rhs)
-        {
-            return lhs + t * (rhs - lhs);
-        }
-
-        Rect lerp(const Rect& lhs, float t, const Rect& rhs)
-        {
-#define V(x) lerp(lhs.x, t, rhs.x)
-            return Rect::From_Left_Right_Top_Bottom
-            (
-                V(left),
-                V(right),
-                V(top),
-                V(bottom)
-            );
-#undef V
-        }
-
-
-        [[nodiscard]]
-        ViewportDef
-        lerp
-            (
-                const ViewportDef& lhs,
-                float t,
-                const ViewportDef& rhs
-            )
-        {
-#define V(x) lerp(lhs.x, t, rhs.x)
-            return
-            {
-                .screen_rect = V(screen_rect),
-                .virtual_width = V(virtual_width),
-                .virtual_height = V(virtual_height)
-            };
-#undef V
-        }
-
-
-        Layer create_layer(const ViewportDef& vp)
-        {
-            return { .viewport_aabb_in_worldspace = Rect::From_Size({vp.virtual_width, vp.virtual_height}), .screen = vp.screen_rect };
-        }
-
-
-        RenderLayer2 create_layer2(const RenderCommand& rc, const ViewportDef& vp)
+        RenderLayer2 create_layer2(const RenderCommand& rc, const core::ViewportDef& vp)
         {
             set_gl_viewport(vp.screen_rect);
 
@@ -184,55 +56,20 @@ namespace internal
             rc.render->quad_shader.set_mat(rc.render->transform_uniform, camera);
 
             // todo(Gustav): transform viewport according to the camera
-            return RenderLayer2{ create_layer(vp), &rc.render->batch };
+            return RenderLayer2{ core::create_layer(vp), &rc.render->batch };
         }
 
-        RenderLayer3 create_layer3(const RenderCommand&, const ViewportDef& vp)
+        RenderLayer3 create_layer3(const RenderCommand&, const core::ViewportDef& vp)
         {
             // set_gl_viewport(vp.screen_rect);
 
             // todo(Gustav): prepare states for 3d rendering
             // StateChanger{rc.states}.depth_test(true).blending(false);
 
-            return RenderLayer3{ create_layer(vp) };
+            return RenderLayer3{ core::create_layer(vp) };
         }
 
 
-        ViewportDef create_viewport(const LayoutData& ld, const Size& size)
-        {
-            if (ld.style == ViewportStyle::black_bars)
-            {
-                return fit_with_black_bars(ld.requested_width, ld.requested_height, size.width, size.height);
-            }
-            else
-            {
-                return extended_viewport(ld.requested_width, ld.requested_height, size.width, size.height);
-            }
-        }
-
-
-        ViewportDef create_viewport(const LerpData& ld, const Size& size)
-        {
-            return lerp
-            (
-                create_viewport(ld.lhs, size),
-                ld.t,
-                create_viewport(ld.rhs, size)
-            );
-        }
-
-
-        bool
-        is_fullscreen(const LerpData& ld)
-        {
-            if (ld.lhs.style == ld.rhs.style || (ld.t <= 0.0f || ld.t >= 1.0f))
-            {
-                const auto style = ld.t >= 1.0f ? ld.rhs.style : ld.lhs.style;
-                return style == ViewportStyle::extended;
-            }
-
-            return false;
-        }
     }
 }
 
@@ -490,17 +327,10 @@ RenderLayer3::RenderLayer3(const Layer& l)
 {
 }
 
-v2 Layer::mouse_to_world(const v2& p) const
-{
-    // transform from mouse pixels to window 0-1
-    const auto n = to_01(screen, p);
-    return from_01(viewport_aabb_in_worldspace, n);
-}
-
 void
-RenderCommand::clear(const Rgb& color, const LayoutData& ld) const
+RenderCommand::clear(const Rgb& color, const core::LayoutData& ld) const
 {
-    if(ld.style == ViewportStyle::extended)
+    if(ld.style == core::ViewportStyle::extended)
     {
         glClearColor(color.r, color.g, color.b, 1.0f);
         glClear(GL_COLOR_BUFFER_BIT);
@@ -516,9 +346,9 @@ RenderCommand::clear(const Rgb& color, const LayoutData& ld) const
 
 
 void
-RenderCommand::clear(const Rgb& color, const LerpData& ld) const
+RenderCommand::clear(const Rgb& color, const core::LerpData& ld) const
 {
-    if(internal::is_fullscreen(ld))
+    if(core::is_fullscreen(ld))
     {
         glClearColor(color.r, color.g, color.b, 1.0f);
         glClear(GL_COLOR_BUFFER_BIT);
@@ -531,48 +361,36 @@ RenderCommand::clear(const Rgb& color, const LerpData& ld) const
 }
 
 
-RenderLayer2 with_layer2(const RenderCommand& rc, const LayoutData& ld)
+RenderLayer2 with_layer2(const RenderCommand& rc, const core::LayoutData& ld)
 {
-    const auto vp = internal::create_viewport(ld, rc.size);
+    const auto vp = core::create_viewport(ld, rc.size);
     return internal::create_layer2(rc, vp);
 }
 
 
-RenderLayer3 with_layer3(const RenderCommand& rc, const LayoutData& ld)
+RenderLayer3 with_layer3(const RenderCommand& rc, const core::LayoutData& ld)
 {
-    const auto vp = internal::create_viewport(ld, rc.size);
+    const auto vp = core::create_viewport(ld, rc.size);
     return internal::create_layer3(rc, vp);
 }
 
 
-Layer with_layer(const InputCommand& rc, const LayoutData& ld)
+
+
+
+
+RenderLayer2 with_layer2(const RenderCommand& rc, const core::LerpData& ld)
 {
-    const auto vp = internal::create_viewport(ld, rc.size);
-    return internal::create_layer(vp);
-}
-
-
-
-
-
-RenderLayer2 with_layer2(const RenderCommand& rc, const LerpData& ld)
-{
-    const auto vp = internal::create_viewport(ld, rc.size);
+    const auto vp = core::create_viewport(ld, rc.size);
     return internal::create_layer2(rc, vp);
 }
 
 
-RenderLayer3 with_layer3(const RenderCommand& rc, const LerpData& ld)
+RenderLayer3 with_layer3(const RenderCommand& rc, const core::LerpData& ld)
 {
-    const auto vp = internal::create_viewport(ld, rc.size);
+    const auto vp = core::create_viewport(ld, rc.size);
     return internal::create_layer3(rc, vp);
 }
 
-
-Layer with_layer(const InputCommand& rc, const LerpData& ld)
-{
-    const auto vp = internal::create_viewport(ld, rc.size);
-    return internal::create_layer(vp);
-}
 
 }

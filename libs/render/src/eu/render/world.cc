@@ -322,9 +322,9 @@ CompiledGeom_TransformInstance::~CompiledGeom_TransformInstance()
 	destroy_vertex_array(vao);
 }
 
-CameraVectors create_vectors(const DirectionalLight& p)
+core::CameraVectors create_vectors(const DirectionalLight& p)
 {
-	return create_vectors(p.rotation);
+	return core::create_vectors(p.rotation);
 }
 
 }  //  namespace eu::render

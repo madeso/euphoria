@@ -22,7 +22,7 @@ namespace eu::editor
         : grid(agrid)
         , world(aworld)
         , tile_library(atile_library)
-        , camera(m4_identity, m4_identity, {0,0,0}, kk::in)
+        , camera(m4_identity, m4_identity, m4_identity, m4_identity, {0,0,0}, kk::in)
         , viewport(Rect::From_Size({ 10, 10 }))
         , mouse(0, 0)
     {
@@ -239,7 +239,7 @@ namespace eu::editor
         run_single_selection
         (
             const Grid& grid, std::shared_ptr<PlacedMesh> mesh,
-            bool is_translate, bool global_space, const render::CompiledCamera& cc,
+            bool is_translate, bool global_space, const core::CompiledCamera& cc,
             bool translate_x, bool translate_y, bool translate_z,
             bool rotate_x, bool rotate_y, bool rotate_z
         )
@@ -348,7 +348,7 @@ namespace eu::editor
         (
             const Grid& grid,
             std::vector<std::shared_ptr<PlacedMesh>>* meshes_ptr, const std::vector<int>& selections,
-            bool global_space, const render::CompiledCamera& cc,
+            bool global_space, const core::CompiledCamera& cc,
             bool translate_x, bool translate_y, bool translate_z
         )
         {
@@ -387,7 +387,7 @@ namespace eu::editor
         (
             const Grid& grid,
             std::vector<std::shared_ptr<PlacedMesh>>* meshes_ptr, const std::vector<int>& selections,
-            bool global_space, const render::CompiledCamera& cc,
+            bool global_space, const core::CompiledCamera& cc,
             bool rotate_x, bool rotate_y, bool rotate_z
         )
         {
@@ -427,7 +427,7 @@ namespace eu::editor
         (
             const Grid& grid,
             std::vector<std::shared_ptr<PlacedMesh>>* meshes_ptr, const std::vector<int>& selections,
-            bool is_translate, bool global_space, const render::CompiledCamera& cc,
+            bool is_translate, bool global_space, const core::CompiledCamera& cc,
             bool translate_x, bool translate_y, bool translate_z,
             bool rotate_x, bool rotate_y, bool rotate_z
         )
@@ -459,7 +459,7 @@ namespace eu::editor
     void
     Editor::run_tools
     (
-        bool is_translate, bool global_space, const render::CompiledCamera& cc,
+        bool is_translate, bool global_space, const core::CompiledCamera& cc,
         bool translate_x, bool translate_y, bool translate_z,
         bool rotate_x, bool rotate_y, bool rotate_z
     )

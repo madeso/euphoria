@@ -3,6 +3,7 @@
 #include <cmath>
 
 #include "eu/base/quat.h"
+#include "eu/base/vec2.h"
 
 namespace eu
 {
@@ -28,6 +29,11 @@ namespace eu
 
     v3::v3(const std::tuple<float, float, float> &a)
         : x(std::get<0>(a)), y(std::get<1>(a)), z(std::get<2>(a))
+    {
+    }
+
+    v3::v3(const v2& xy, float za)
+        : x(xy.x), y(xy.y), z(za)
     {
     }
 

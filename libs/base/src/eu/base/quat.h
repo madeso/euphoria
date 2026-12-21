@@ -108,6 +108,8 @@ namespace eu
         /// Get the local down vector.
         [[nodiscard]] n3 get_local_down() const;
 
+        [[nodiscard]] v3 get_local_rui(float right, float up, float in) const;
+
         void operator*=(float rhs);
         void operator*=(const Q& rhs);
 
