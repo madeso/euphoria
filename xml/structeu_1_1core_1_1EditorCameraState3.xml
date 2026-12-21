@@ -1,0 +1,295 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1core_1_1EditorCameraState3" kind="struct" language="C++" prot="public" abstract="yes">
+    <compoundname>eu::core::EditorCameraState3</compoundname>
+    <includes refid="camera3_8editor_8h" local="no">camera3.editor.h</includes>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1a1fcb7cc4d50008706068b908e1432ba3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>eu::core::EditorCameraState3::EditorCameraState3</definition>
+        <argsstring>()=default</argsstring>
+        <name>EditorCameraState3</name>
+        <qualifiedname>eu::core::EditorCameraState3::EditorCameraState3</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="38" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1a74ff3d788ff4620c64029e9557e35cde" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type></type>
+        <definition>virtual eu::core::EditorCameraState3::~EditorCameraState3</definition>
+        <argsstring>()=default</argsstring>
+        <name>~EditorCameraState3</name>
+        <qualifiedname>eu::core::EditorCameraState3::~EditorCameraState3</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="39" column="17"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1a9ce4c4a214574138bf1d11ddd66505ff" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>eu::core::EditorCameraState3::EditorCameraState3</definition>
+        <argsstring>(EditorCameraState3 &amp;&amp;)=delete</argsstring>
+        <name>EditorCameraState3</name>
+        <qualifiedname>eu::core::EditorCameraState3::EditorCameraState3</qualifiedname>
+        <param>
+          <type>EditorCameraState3 &amp;&amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="41" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1a8932044b916b45384a697dbcab64a930" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>eu::core::EditorCameraState3::EditorCameraState3</definition>
+        <argsstring>(const EditorCameraState3 &amp;)=delete</argsstring>
+        <name>EditorCameraState3</name>
+        <qualifiedname>eu::core::EditorCameraState3::EditorCameraState3</qualifiedname>
+        <param>
+          <type>const EditorCameraState3 &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="42" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1a660c2d06dc303add4699d83a9182f4be" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void eu::core::EditorCameraState3::operator=</definition>
+        <argsstring>(EditorCameraState3 &amp;&amp;)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>eu::core::EditorCameraState3::operator=</qualifiedname>
+        <param>
+          <type><ref refid="structeu_1_1core_1_1EditorCameraState3_1a1fcb7cc4d50008706068b908e1432ba3" kindref="member">EditorCameraState3</ref> &amp;&amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="43" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1ab754a2026811a11860fcd2041c93e58e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void eu::core::EditorCameraState3::operator=</definition>
+        <argsstring>(const EditorCameraState3 &amp;)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>eu::core::EditorCameraState3::operator=</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1EditorCameraState3_1a1fcb7cc4d50008706068b908e1432ba3" kindref="member">EditorCameraState3</ref> &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="44" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1a17bb1f2ee38eb59366795bf092ebdd21" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type>void</type>
+        <definition>virtual void eu::core::EditorCameraState3::on_mouse_move</definition>
+        <argsstring>(EditorCamera3 *owner, float dx, float dy)=0</argsstring>
+        <name>on_mouse_move</name>
+        <qualifiedname>eu::core::EditorCameraState3::on_mouse_move</qualifiedname>
+        <param>
+          <type><ref refid="structeu_1_1core_1_1EditorCamera3" kindref="compound">EditorCamera3</ref> *</type>
+          <declname>owner</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>dx</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>dy</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="46" column="22"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1a9fd7c3aef11c71610cec739a4b901d2f" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type>void</type>
+        <definition>virtual void eu::core::EditorCameraState3::on_key</definition>
+        <argsstring>(EditorCamera3 *owner, Key key, bool down)=0</argsstring>
+        <name>on_key</name>
+        <qualifiedname>eu::core::EditorCameraState3::on_key</qualifiedname>
+        <param>
+          <type><ref refid="structeu_1_1core_1_1EditorCamera3" kindref="compound">EditorCamera3</ref> *</type>
+          <declname>owner</declname>
+        </param>
+        <param>
+          <type><ref refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511" kindref="member">Key</ref></type>
+          <declname>key</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>down</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="47" column="22"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1a0ce3f0a6f6831c57da6a0976d4bbac5c" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type>void</type>
+        <definition>virtual void eu::core::EditorCameraState3::update</definition>
+        <argsstring>(EditorCamera3 *owner, bool shift_state, const v2 &amp;mouse, const CompiledCamera &amp;camera, const Layer &amp;viewport, float dt)=0</argsstring>
+        <name>update</name>
+        <qualifiedname>eu::core::EditorCameraState3::update</qualifiedname>
+        <param>
+          <type><ref refid="structeu_1_1core_1_1EditorCamera3" kindref="compound">EditorCamera3</ref> *</type>
+          <declname>owner</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>shift_state</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1v2" kindref="compound">v2</ref> &amp;</type>
+          <declname>mouse</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1CompiledCamera" kindref="compound">CompiledCamera</ref> &amp;</type>
+          <declname>camera</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1Layer" kindref="compound">Layer</ref> &amp;</type>
+          <declname>viewport</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>dt</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="48" column="22"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1a713c02a6d6c27cfc0b723b48c9cb180b" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type>void</type>
+        <definition>virtual void eu::core::EditorCameraState3::on_scroll</definition>
+        <argsstring>(EditorCamera3 *owner, int dx, int dy)=0</argsstring>
+        <name>on_scroll</name>
+        <qualifiedname>eu::core::EditorCameraState3::on_scroll</qualifiedname>
+        <param>
+          <type><ref refid="structeu_1_1core_1_1EditorCamera3" kindref="compound">EditorCamera3</ref> *</type>
+          <declname>owner</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>dx</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>dy</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="59" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1a0767d8129dcafed9eda77652c806f681" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type>void</type>
+        <definition>virtual void eu::core::EditorCameraState3::on_camera_start</definition>
+        <argsstring>(EditorCamera3 *owner)=0</argsstring>
+        <name>on_camera_start</name>
+        <qualifiedname>eu::core::EditorCameraState3::on_camera_start</qualifiedname>
+        <param>
+          <type><ref refid="structeu_1_1core_1_1EditorCamera3" kindref="compound">EditorCamera3</ref> *</type>
+          <declname>owner</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="61" column="22"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1a35994c32b0ec187d735480223ab81e1e" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type>void</type>
+        <definition>virtual void eu::core::EditorCameraState3::on_camera_stop</definition>
+        <argsstring>(EditorCamera3 *owner)=0</argsstring>
+        <name>on_camera_stop</name>
+        <qualifiedname>eu::core::EditorCameraState3::on_camera_stop</qualifiedname>
+        <param>
+          <type><ref refid="structeu_1_1core_1_1EditorCamera3" kindref="compound">EditorCamera3</ref> *</type>
+          <declname>owner</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="62" column="22"/>
+      </memberdef>
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1a660e3db62cd9cf78e21f664d8906448c" prot="public" static="no" const="yes" explicit="no" inline="no" virt="pure-virtual">
+        <type><ref refid="namespaceeu_1_1core_1af4fa494e006059dce5d3f4187bbb80f6" kindref="member">MouseBehaviour</ref></type>
+        <definition>virtual MouseBehaviour eu::core::EditorCameraState3::get_mouse</definition>
+        <argsstring>(const EditorCamera3 *owner) const =0</argsstring>
+        <name>get_mouse</name>
+        <qualifiedname>eu::core::EditorCameraState3::get_mouse</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1EditorCamera3" kindref="compound">EditorCamera3</ref> *</type>
+          <declname>owner</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="64" column="32"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/core/src/eu/core/camera3.editor.h" line="36" column="5" bodyfile="libs/core/src/eu/core/camera3.editor.h" bodystart="37" bodyend="65"/>
+    <listofallmembers>
+      <member refid="structeu_1_1core_1_1EditorCameraState3_1a1fcb7cc4d50008706068b908e1432ba3" prot="public" virt="non-virtual"><scope>eu::core::EditorCameraState3</scope><name>EditorCameraState3</name></member>
+      <member refid="structeu_1_1core_1_1EditorCameraState3_1a9ce4c4a214574138bf1d11ddd66505ff" prot="public" virt="non-virtual"><scope>eu::core::EditorCameraState3</scope><name>EditorCameraState3</name></member>
+      <member refid="structeu_1_1core_1_1EditorCameraState3_1a8932044b916b45384a697dbcab64a930" prot="public" virt="non-virtual"><scope>eu::core::EditorCameraState3</scope><name>EditorCameraState3</name></member>
+      <member refid="structeu_1_1core_1_1EditorCameraState3_1a660e3db62cd9cf78e21f664d8906448c" prot="public" virt="pure-virtual"><scope>eu::core::EditorCameraState3</scope><name>get_mouse</name></member>
+      <member refid="structeu_1_1core_1_1EditorCameraState3_1a0767d8129dcafed9eda77652c806f681" prot="public" virt="pure-virtual"><scope>eu::core::EditorCameraState3</scope><name>on_camera_start</name></member>
+      <member refid="structeu_1_1core_1_1EditorCameraState3_1a35994c32b0ec187d735480223ab81e1e" prot="public" virt="pure-virtual"><scope>eu::core::EditorCameraState3</scope><name>on_camera_stop</name></member>
+      <member refid="structeu_1_1core_1_1EditorCameraState3_1a9fd7c3aef11c71610cec739a4b901d2f" prot="public" virt="pure-virtual"><scope>eu::core::EditorCameraState3</scope><name>on_key</name></member>
+      <member refid="structeu_1_1core_1_1EditorCameraState3_1a17bb1f2ee38eb59366795bf092ebdd21" prot="public" virt="pure-virtual"><scope>eu::core::EditorCameraState3</scope><name>on_mouse_move</name></member>
+      <member refid="structeu_1_1core_1_1EditorCameraState3_1a713c02a6d6c27cfc0b723b48c9cb180b" prot="public" virt="pure-virtual"><scope>eu::core::EditorCameraState3</scope><name>on_scroll</name></member>
+      <member refid="structeu_1_1core_1_1EditorCameraState3_1a660c2d06dc303add4699d83a9182f4be" prot="public" virt="non-virtual"><scope>eu::core::EditorCameraState3</scope><name>operator=</name></member>
+      <member refid="structeu_1_1core_1_1EditorCameraState3_1ab754a2026811a11860fcd2041c93e58e" prot="public" virt="non-virtual"><scope>eu::core::EditorCameraState3</scope><name>operator=</name></member>
+      <member refid="structeu_1_1core_1_1EditorCameraState3_1a0ce3f0a6f6831c57da6a0976d4bbac5c" prot="public" virt="pure-virtual"><scope>eu::core::EditorCameraState3</scope><name>update</name></member>
+      <member refid="structeu_1_1core_1_1EditorCameraState3_1a74ff3d788ff4620c64029e9557e35cde" prot="public" virt="virtual"><scope>eu::core::EditorCameraState3</scope><name>~EditorCameraState3</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -17,7 +17,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/material.h" line="51" column="36" bodyfile="libs/render/src/eu/render/material.h" bodystart="51" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/material.h" line="55" column="36" bodyfile="libs/render/src/eu/render/material.h" bodystart="55" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1UnlitCompiledMaterial_1acd3906e234e502662eb22e417322e296" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1Rgb" kindref="compound">Rgb</ref></type>
@@ -32,7 +32,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/material.h" line="52" column="5" bodyfile="libs/render/src/eu/render/material.h" bodystart="52" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/material.h" line="56" column="5" bodyfile="libs/render/src/eu/render/material.h" bodystart="56" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1UnlitCompiledMaterial_1a3ad5aaffeed6e82b7303b1e583e48da2" prot="public" static="no" mutable="no">
         <type>float</type>
@@ -47,7 +47,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/material.h" line="53" column="7" bodyfile="libs/render/src/eu/render/material.h" bodystart="53" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/material.h" line="57" column="7" bodyfile="libs/render/src/eu/render/material.h" bodystart="57" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1UnlitCompiledMaterial_1a76dbb0f234048f30ba18aaacd08f4b1f" prot="public" static="no" mutable="no">
         <type>std::shared_ptr&lt; <ref refid="structeu_1_1render_1_1Texture2d" kindref="compound">Texture2d</ref> &gt;</type>
@@ -61,7 +61,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/material.h" line="54" column="17" bodyfile="libs/render/src/eu/render/material.h" bodystart="54" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/material.h" line="58" column="17" bodyfile="libs/render/src/eu/render/material.h" bodystart="58" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -81,7 +81,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/material.h" line="56" column="10"/>
+        <location file="libs/render/src/eu/render/material.h" line="60" column="10"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1render_1_1UnlitCompiledMaterial_1a9dd9cd1da7f3fde9e748c2f15918ed0b" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
@@ -99,20 +99,20 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/material.h" line="57" column="6"/>
+        <location file="libs/render/src/eu/render/material.h" line="61" column="6"/>
       </memberdef>
-      <memberdef kind="function" id="structeu_1_1render_1_1UnlitCompiledMaterial_1af0dfdaafca15e0fce204168ce15657ea" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+      <memberdef kind="function" id="structeu_1_1render_1_1UnlitCompiledMaterial_1a7140a4ef6eb6d4848b77256542d762a6" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
         <definition>void eu::render::UnlitCompiledMaterial::set_uniforms</definition>
-        <argsstring>(const RenderContext &amp;, const CompiledCamera &amp;, const std::optional&lt; m4 &gt; &amp;) override</argsstring>
+        <argsstring>(const RenderContext &amp;, const core::CompiledCamera &amp;, const std::optional&lt; m4 &gt; &amp;) override</argsstring>
         <name>set_uniforms</name>
         <qualifiedname>eu::render::UnlitCompiledMaterial::set_uniforms</qualifiedname>
-        <reimplements refid="structeu_1_1render_1_1CompiledMaterial_1ab4d3edb9b4e6c867c1e6d7a4079b8be0">set_uniforms</reimplements>
+        <reimplements refid="structeu_1_1render_1_1CompiledMaterial_1aeba32aa5e29120b558d1a30c53ea7274">set_uniforms</reimplements>
         <param>
           <type>const <ref refid="structeu_1_1render_1_1RenderContext" kindref="compound">RenderContext</ref> &amp;</type>
         </param>
         <param>
-          <type>const <ref refid="structeu_1_1render_1_1CompiledCamera" kindref="compound">CompiledCamera</ref> &amp;</type>
+          <type>const <ref refid="structeu_1_1core_1_1CompiledCamera" kindref="compound">core::CompiledCamera</ref> &amp;</type>
         </param>
         <param>
           <type>const std::optional&lt; <ref refid="structeu_1_1m4" kindref="compound">m4</ref> &gt; &amp;</type>
@@ -123,7 +123,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/material.h" line="58" column="6"/>
+        <location file="libs/render/src/eu/render/material.h" line="62" column="6"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1render_1_1UnlitCompiledMaterial_1a5b84b6c3ab47054c75271bcd48266dbb" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
@@ -149,7 +149,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/material.h" line="59" column="6"/>
+        <location file="libs/render/src/eu/render/material.h" line="63" column="6"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1render_1_1UnlitCompiledMaterial_1ae6fb995df57738d4aea91f12ea95e14f" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type>void</type>
@@ -183,7 +183,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/material.h" line="60" column="6"/>
+        <location file="libs/render/src/eu/render/material.h" line="64" column="6"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1render_1_1UnlitCompiledMaterial_1a1158024b4b677758ba25b572730b146f" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="virtual">
         <type>bool</type>
@@ -198,7 +198,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/material.h" line="64" column="7"/>
+        <location file="libs/render/src/eu/render/material.h" line="68" column="7"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -267,7 +267,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libs/render/src/eu/render/material.h" line="49" column="1" bodyfile="libs/render/src/eu/render/material.h" bodystart="50" bodyend="65"/>
+    <location file="libs/render/src/eu/render/material.h" line="53" column="1" bodyfile="libs/render/src/eu/render/material.h" bodystart="54" bodyend="69"/>
     <listofallmembers>
       <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a3ad5aaffeed6e82b7303b1e583e48da2" prot="public" virt="non-virtual"><scope>eu::render::UnlitCompiledMaterial</scope><name>alpha</name></member>
       <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1ae6fb995df57738d4aea91f12ea95e14f" prot="public" virt="virtual"><scope>eu::render::UnlitCompiledMaterial</scope><name>apply_lights</name></member>
@@ -279,7 +279,7 @@
       <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a1158024b4b677758ba25b572730b146f" prot="public" virt="virtual"><scope>eu::render::UnlitCompiledMaterial</scope><name>is_transparent</name></member>
       <member refid="structeu_1_1render_1_1CompiledMaterial_1a411b9b43d0f30d70df3ff49670dbbfa0" prot="public" virt="non-virtual"><scope>eu::render::UnlitCompiledMaterial</scope><name>operator=</name></member>
       <member refid="structeu_1_1render_1_1CompiledMaterial_1aabf944921d1f990e4e952399d2a892ef" prot="public" virt="non-virtual"><scope>eu::render::UnlitCompiledMaterial</scope><name>operator=</name></member>
-      <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1af0dfdaafca15e0fce204168ce15657ea" prot="public" virt="virtual"><scope>eu::render::UnlitCompiledMaterial</scope><name>set_uniforms</name></member>
+      <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a7140a4ef6eb6d4848b77256542d762a6" prot="public" virt="virtual"><scope>eu::render::UnlitCompiledMaterial</scope><name>set_uniforms</name></member>
       <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a589ae6219c48ad9207db15d55a849244" prot="public" virt="non-virtual"><scope>eu::render::UnlitCompiledMaterial</scope><name>shader_container</name></member>
       <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a76dbb0f234048f30ba18aaacd08f4b1f" prot="public" virt="non-virtual"><scope>eu::render::UnlitCompiledMaterial</scope><name>texture</name></member>
       <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a345966250ae3dde06d897d1163819180" prot="public" virt="non-virtual"><scope>eu::render::UnlitCompiledMaterial</scope><name>UnlitCompiledMaterial</name></member>

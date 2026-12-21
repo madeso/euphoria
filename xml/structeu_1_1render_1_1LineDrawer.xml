@@ -17,7 +17,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="15" column="22" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="15" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="19" column="22" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="19" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-attrib">
@@ -33,7 +33,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="17" column="34" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="17" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="21" column="34" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="21" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1LineDrawer_1a262c2590855f0faacaf6505e81f62166" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1core_1_1CompiledShaderVertexAttributes" kindref="compound">core::CompiledShaderVertexAttributes</ref></type>
@@ -47,7 +47,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="18" column="42" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="18" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="22" column="42" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="22" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1LineDrawer_1af413802d313901070ec06db8191e55f1" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1render_1_1ShaderProgram" kindref="compound">ShaderProgram</ref></type>
@@ -61,7 +61,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="19" column="15" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="19" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="23" column="15" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="23" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1LineDrawer_1aa76d20cdb6d61586f8e600f414913383" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1render_1_1Uniform" kindref="compound">Uniform</ref></type>
@@ -75,7 +75,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="20" column="9" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="20" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="24" column="9" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="24" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1LineDrawer_1a2832fa1267e3a3b9f4af6cb7276b6111" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1render_1_1Uniform" kindref="compound">Uniform</ref></type>
@@ -89,7 +89,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="21" column="9" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="21" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="25" column="9" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="25" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1LineDrawer_1a9d23ff21139a11d65ed34c981853ce86" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1render_1_1Uniform" kindref="compound">Uniform</ref></type>
@@ -103,7 +103,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="22" column="9" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="22" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="26" column="9" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="26" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1LineDrawer_1a5386db3cc8977f128e22f8f00114cfea" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1render_1_1Uniform" kindref="compound">Uniform</ref></type>
@@ -117,7 +117,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="23" column="9" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="23" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="27" column="9" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="27" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1LineDrawer_1ae984b363be09d2cee78f6c596b457ac2" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1render_1_1Uniform" kindref="compound">Uniform</ref></type>
@@ -131,7 +131,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="24" column="9" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="24" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="28" column="9" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="28" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1LineDrawer_1a77c2d71a30799878fb4d78b949216797" prot="public" static="no" mutable="no">
         <type>std::vector&lt; float &gt;</type>
@@ -145,7 +145,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="26" column="13" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="26" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="30" column="13" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="30" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1LineDrawer_1a706eabd1d09fc0926cef9d14e7f12052" prot="public" static="no" mutable="no">
         <type>int</type>
@@ -160,7 +160,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="27" column="5" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="27" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="31" column="5" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="31" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1LineDrawer_1a9a314173626cce5097bcc776f7585ba0" prot="public" static="no" mutable="no">
         <type><ref refid="namespaceeu_1a9a724f18ad2eb0410f8da5a23b19a2d8" kindref="member">u32</ref></type>
@@ -174,7 +174,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="28" column="5" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="28" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="32" column="5" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="32" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1LineDrawer_1a59f87b4cbd4031fd962fcdce91168c62" prot="public" static="no" mutable="no">
         <type><ref refid="namespaceeu_1a9a724f18ad2eb0410f8da5a23b19a2d8" kindref="member">u32</ref></type>
@@ -188,7 +188,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="29" column="5" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="29" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="33" column="5" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="33" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1LineDrawer_1a5cf61c2275479be14f70ae8c54a24a2c" prot="public" static="no" mutable="no">
         <type><ref refid="namespaceeu_1a9a724f18ad2eb0410f8da5a23b19a2d8" kindref="member">u32</ref></type>
@@ -202,7 +202,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="30" column="5" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="30" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="34" column="5" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="34" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -218,7 +218,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="32" column="1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="36" column="1"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1render_1_1LineDrawer_1a0c91cd78b33d31d5560bd41dbbeae196" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
@@ -232,7 +232,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="33" column="1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="37" column="1"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1render_1_1LineDrawer_1a7a56e80575a7ffd5fe6b102c3fbb7b94" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
@@ -249,7 +249,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="35" column="1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="39" column="1"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1render_1_1LineDrawer_1a6fab85f82a70203fe6c95a2e013f1913" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -266,7 +266,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="36" column="6"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="40" column="6"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1render_1_1LineDrawer_1a211e4b92efc8c9141e5a000f7b643648" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
@@ -283,7 +283,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="37" column="1"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="41" column="1"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1render_1_1LineDrawer_1a5c284d44f856d72038b690fbfacb7634" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -300,16 +300,16 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="38" column="6"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="42" column="6"/>
       </memberdef>
-      <memberdef kind="function" id="structeu_1_1render_1_1LineDrawer_1a274def93023e3d7070483a43c4e37e10" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="structeu_1_1render_1_1LineDrawer_1ac8ab0ee7111eb114b84a7936da5e4af0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void eu::render::LineDrawer::set_camera</definition>
-        <argsstring>(const CompiledCamera &amp;cc)</argsstring>
+        <argsstring>(const core::CompiledCamera &amp;cc)</argsstring>
         <name>set_camera</name>
         <qualifiedname>eu::render::LineDrawer::set_camera</qualifiedname>
         <param>
-          <type>const <ref refid="structeu_1_1render_1_1CompiledCamera" kindref="compound">CompiledCamera</ref> &amp;</type>
+          <type>const <ref refid="structeu_1_1core_1_1CompiledCamera" kindref="compound">core::CompiledCamera</ref> &amp;</type>
           <declname>cc</declname>
         </param>
         <briefdescription>
@@ -318,7 +318,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="40" column="6"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="44" column="6"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1render_1_1LineDrawer_1acd51d1f4aae0a5aafcf3813d9c9d000d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -344,7 +344,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="41" column="6"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="45" column="6"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1render_1_1LineDrawer_1afe9ce6548fb4575b34e4aec95401c22e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -358,7 +358,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="42" column="6"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="46" column="6"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1render_1_1LineDrawer_1ae4471dffba379f5eb8fcec3718a3532b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -384,7 +384,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="43" column="6"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="47" column="6"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1render_1_1LineDrawer_1ac117612fa147c7ccbb3ea5ba60a83c0a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -398,7 +398,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="44" column="6"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="48" column="6"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1render_1_1LineDrawer_1ab59bb03a677c926a09d05c5428e17821" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -412,7 +412,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/linebatch.h" line="46" column="7"/>
+        <location file="libs/render/src/eu/render/linebatch.h" line="50" column="7"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -452,7 +452,7 @@
         <link refid="structeu_1_1render_1_1Uniform"/>
       </node>
     </collaborationgraph>
-    <location file="libs/render/src/eu/render/linebatch.h" line="13" column="1" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="14" bodyend="47"/>
+    <location file="libs/render/src/eu/render/linebatch.h" line="17" column="1" bodyfile="libs/render/src/eu/render/linebatch.h" bodystart="18" bodyend="51"/>
     <listofallmembers>
       <member refid="structeu_1_1render_1_1LineDrawer_1aa76d20cdb6d61586f8e600f414913383" prot="public" virt="non-virtual"><scope>eu::render::LineDrawer</scope><name>clip_from_view_uni</name></member>
       <member refid="structeu_1_1render_1_1LineDrawer_1a5386db3cc8977f128e22f8f00114cfea" prot="public" virt="non-virtual"><scope>eu::render::LineDrawer</scope><name>dash_size_uni</name></member>
@@ -471,7 +471,7 @@
       <member refid="structeu_1_1render_1_1LineDrawer_1a6fab85f82a70203fe6c95a2e013f1913" prot="public" virt="non-virtual"><scope>eu::render::LineDrawer</scope><name>operator=</name></member>
       <member refid="structeu_1_1render_1_1LineDrawer_1a5c284d44f856d72038b690fbfacb7634" prot="public" virt="non-virtual"><scope>eu::render::LineDrawer</scope><name>operator=</name></member>
       <member refid="structeu_1_1render_1_1LineDrawer_1a9d23ff21139a11d65ed34c981853ce86" prot="public" virt="non-virtual"><scope>eu::render::LineDrawer</scope><name>resolution_uni</name></member>
-      <member refid="structeu_1_1render_1_1LineDrawer_1a274def93023e3d7070483a43c4e37e10" prot="public" virt="non-virtual"><scope>eu::render::LineDrawer</scope><name>set_camera</name></member>
+      <member refid="structeu_1_1render_1_1LineDrawer_1ac8ab0ee7111eb114b84a7936da5e4af0" prot="public" virt="non-virtual"><scope>eu::render::LineDrawer</scope><name>set_camera</name></member>
       <member refid="structeu_1_1render_1_1LineDrawer_1acd51d1f4aae0a5aafcf3813d9c9d000d" prot="public" virt="non-virtual"><scope>eu::render::LineDrawer</scope><name>set_line_to_dash</name></member>
       <member refid="structeu_1_1render_1_1LineDrawer_1afe9ce6548fb4575b34e4aec95401c22e" prot="public" virt="non-virtual"><scope>eu::render::LineDrawer</scope><name>set_line_to_solid</name></member>
       <member refid="structeu_1_1render_1_1LineDrawer_1af413802d313901070ec06db8191e55f1" prot="public" virt="non-virtual"><scope>eu::render::LineDrawer</scope><name>shader</name></member>

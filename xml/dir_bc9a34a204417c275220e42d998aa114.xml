@@ -2,8 +2,12 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="dir_bc9a34a204417c275220e42d998aa114" kind="dir">
     <compoundname>libs/core/src/eu/core</compoundname>
+    <innerfile refid="camera_8h">camera.h</innerfile>
+    <innerfile refid="camera3_8editor_8h">camera3.editor.h</innerfile>
     <innerfile refid="collisionmesh_8h">collisionmesh.h</innerfile>
     <innerfile refid="color_8h">color.h</innerfile>
+    <innerfile refid="easing_8h">easing.h</innerfile>
+    <innerfile refid="fpscontroller_8h">fpscontroller.h</innerfile>
     <innerfile refid="geom_8builder_8h">geom.builder.h</innerfile>
     <innerfile refid="geom_8extract_8h">geom.extract.h</innerfile>
     <innerfile refid="geom_8h">geom.h</innerfile>
@@ -11,10 +15,14 @@
     <innerfile refid="image_8h">image.h</innerfile>
     <innerfile refid="intersection_8h">intersection.h</innerfile>
     <innerfile refid="key_8h">key.h</innerfile>
+    <innerfile refid="layer_8h">layer.h</innerfile>
     <innerfile refid="loadedfont_8h">loadedfont.h</innerfile>
     <innerfile refid="core_2src_2eu_2core_2mesh_8h">mesh.h</innerfile>
+    <innerfile refid="mousebehaviour_8h">mousebehaviour.h</innerfile>
     <innerfile refid="core_2src_2eu_2core_2pch_8private_8h">pch.private.h</innerfile>
     <innerfile refid="scurve_8h">scurve.h</innerfile>
+    <innerfile refid="sensitivity_8h">sensitivity.h</innerfile>
+    <innerfile refid="space_8h">space.h</innerfile>
     <innerfile refid="sphere_8position_8h">sphere.position.h</innerfile>
     <innerfile refid="stringutils_8h">stringutils.h</innerfile>
     <innerfile refid="tablelayout_8h">tablelayout.h</innerfile>

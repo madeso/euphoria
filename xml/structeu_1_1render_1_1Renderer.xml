@@ -259,10 +259,10 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/renderer.h" line="57" column="7"/>
       </memberdef>
-      <memberdef kind="function" id="structeu_1_1render_1_1Renderer_1a1237cad9b3f85985a7a5216206171f1a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="structeu_1_1render_1_1Renderer_1a6397f22426750920a84e7f068e63c9b4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void eu::render::Renderer::render_world</definition>
-        <argsstring>(const Size &amp;window_size, const World &amp;, const CompiledCamera &amp;, const ShadowContext &amp;shadow_context)</argsstring>
+        <argsstring>(const Size &amp;window_size, const World &amp;, const core::CompiledCamera &amp;, const ShadowContext &amp;shadow_context)</argsstring>
         <name>render_world</name>
         <qualifiedname>eu::render::Renderer::render_world</qualifiedname>
         <param>
@@ -273,7 +273,7 @@
           <type>const <ref refid="structeu_1_1render_1_1World" kindref="compound">World</ref> &amp;</type>
         </param>
         <param>
-          <type>const <ref refid="structeu_1_1render_1_1CompiledCamera" kindref="compound">CompiledCamera</ref> &amp;</type>
+          <type>const <ref refid="structeu_1_1core_1_1CompiledCamera" kindref="compound">core::CompiledCamera</ref> &amp;</type>
         </param>
         <param>
           <type>const <ref refid="structeu_1_1render_1_1ShadowContext" kindref="compound">ShadowContext</ref> &amp;</type>
@@ -288,10 +288,10 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/renderer.h" line="60" column="6"/>
       </memberdef>
-      <memberdef kind="function" id="structeu_1_1render_1_1Renderer_1af32c692c18d3e01135ea16e3a660e862" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="structeu_1_1render_1_1Renderer_1a0c63d589b591411357360bf55840267e" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void eu::render::Renderer::render_shadows</definition>
-        <argsstring>(const Size &amp;window_size, const World &amp;, const CompiledCamera &amp;) const</argsstring>
+        <argsstring>(const Size &amp;window_size, const World &amp;, const core::CompiledCamera &amp;) const</argsstring>
         <name>render_shadows</name>
         <qualifiedname>eu::render::Renderer::render_shadows</qualifiedname>
         <param>
@@ -302,7 +302,7 @@
           <type>const <ref refid="structeu_1_1render_1_1World" kindref="compound">World</ref> &amp;</type>
         </param>
         <param>
-          <type>const <ref refid="structeu_1_1render_1_1CompiledCamera" kindref="compound">CompiledCamera</ref> &amp;</type>
+          <type>const <ref refid="structeu_1_1core_1_1CompiledCamera" kindref="compound">core::CompiledCamera</ref> &amp;</type>
         </param>
         <briefdescription>
         </briefdescription>
@@ -372,8 +372,8 @@
       <member refid="structeu_1_1render_1_1Renderer_1ae4b6bfdf39ba8a4c1ae74366a659eca4" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>operator=</name></member>
       <member refid="structeu_1_1render_1_1Renderer_1afe4100a7fd35f7ab4d3aa71b2cd5c370" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>operator=</name></member>
       <member refid="structeu_1_1render_1_1Renderer_1a4e515a8661f6f9ee90fb62ee3646fd73" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>pimpl</name></member>
-      <member refid="structeu_1_1render_1_1Renderer_1af32c692c18d3e01135ea16e3a660e862" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>render_shadows</name></member>
-      <member refid="structeu_1_1render_1_1Renderer_1a1237cad9b3f85985a7a5216206171f1a" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>render_world</name></member>
+      <member refid="structeu_1_1render_1_1Renderer_1a0c63d589b591411357360bf55840267e" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>render_shadows</name></member>
+      <member refid="structeu_1_1render_1_1Renderer_1a6397f22426750920a84e7f068e63c9b4" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>render_world</name></member>
       <member refid="structeu_1_1render_1_1Renderer_1a9cb5cd60a0e727573fff32403d65b081" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>Renderer</name></member>
       <member refid="structeu_1_1render_1_1Renderer_1af0d68ec745b92bd02e6b421dc9fef10e" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>Renderer</name></member>
       <member refid="structeu_1_1render_1_1Renderer_1a8725dc405821dd20c6e3d168c3fe0db7" prot="public" virt="non-virtual"><scope>eu::render::Renderer</scope><name>Renderer</name></member>

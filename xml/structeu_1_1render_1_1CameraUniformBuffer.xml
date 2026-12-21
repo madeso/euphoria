@@ -62,14 +62,14 @@
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
-      <memberdef kind="function" id="structeu_1_1render_1_1CameraUniformBuffer_1ae99f0cd6ddffb36a958e7a1ce1ac960a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="structeu_1_1render_1_1CameraUniformBuffer_1a8247736d0a46d41ae9b04072fec3e59f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void eu::render::CameraUniformBuffer::set_props</definition>
-        <argsstring>(const CompiledCamera &amp;cc)</argsstring>
+        <argsstring>(const core::CompiledCamera &amp;cc)</argsstring>
         <name>set_props</name>
         <qualifiedname>eu::render::CameraUniformBuffer::set_props</qualifiedname>
         <param>
-          <type>const <ref refid="structeu_1_1render_1_1CompiledCamera" kindref="compound">CompiledCamera</ref> &amp;</type>
+          <type>const <ref refid="structeu_1_1core_1_1CompiledCamera" kindref="compound">core::CompiledCamera</ref> &amp;</type>
           <declname>cc</declname>
         </param>
         <briefdescription>
@@ -111,7 +111,7 @@
     <listofallmembers>
       <member refid="structeu_1_1render_1_1CameraUniformBuffer_1a4b72239dfa619d2c1c81aee3d88cf2aa" prot="public" virt="non-virtual"><scope>eu::render::CameraUniformBuffer</scope><name>buffer</name></member>
       <member refid="structeu_1_1render_1_1CameraUniformBuffer_1aae7410a80cc610d8cec45e5cfd937b62" prot="public" virt="non-virtual"><scope>eu::render::CameraUniformBuffer</scope><name>clip_from_view_uni</name></member>
-      <member refid="structeu_1_1render_1_1CameraUniformBuffer_1ae99f0cd6ddffb36a958e7a1ce1ac960a" prot="public" virt="non-virtual"><scope>eu::render::CameraUniformBuffer</scope><name>set_props</name></member>
+      <member refid="structeu_1_1render_1_1CameraUniformBuffer_1a8247736d0a46d41ae9b04072fec3e59f" prot="public" virt="non-virtual"><scope>eu::render::CameraUniformBuffer</scope><name>set_props</name></member>
       <member refid="structeu_1_1render_1_1CameraUniformBuffer_1a15c8ef6c8c0d5fa84ff510878da48438" prot="public" virt="non-virtual"><scope>eu::render::CameraUniformBuffer</scope><name>setup</name></member>
       <member refid="structeu_1_1render_1_1CameraUniformBuffer_1aade14b2755d9c86bec08e7bb73186d8b" prot="public" virt="non-virtual"><scope>eu::render::CameraUniformBuffer</scope><name>view_from_world_uni</name></member>
     </listofallmembers>

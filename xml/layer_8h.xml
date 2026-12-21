@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="layer_8h" kind="file" language="C++">
+    <compoundname>layer.h</compoundname>
+    <includedby refid="canvas_8h" local="yes">libs/render/src/eu/render/canvas.h</includedby>
+    <invincdepgraph>
+      <node id="1">
+        <label>libs/core/src/eu/core/layer.h</label>
+        <link refid="layer_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>libs/render/src/eu/render/canvas.h</label>
+        <link refid="canvas_8h"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structeu_1_1core_1_1Layer" prot="public">eu::core::Layer</innerclass>
+    <innerclass refid="structeu_1_1core_1_1LayoutData" prot="public">eu::core::LayoutData</innerclass>
+    <innerclass refid="structeu_1_1core_1_1LerpData" prot="public">eu::core::LerpData</innerclass>
+    <innerclass refid="structeu_1_1core_1_1InputCommand" prot="public">eu::core::InputCommand</innerclass>
+    <innerclass refid="structeu_1_1core_1_1ViewportDef" prot="public">eu::core::ViewportDef</innerclass>
+    <innernamespace refid="namespaceeu">eu</innernamespace>
+    <innernamespace refid="namespaceeu_1_1core">eu::core</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/core/src/eu/core/layer.h"/>
+  </compounddef>
+</doxygen>

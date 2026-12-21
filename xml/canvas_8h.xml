@@ -9,6 +9,7 @@
     <includes refid="shader_8h" local="yes">eu/render/shader.h</includes>
     <includes refid="texture_8h" local="yes">eu/render/texture.h</includes>
     <includes refid="colors_8h" local="yes">eu/base/colors.h</includes>
+    <includes refid="layer_8h" local="yes">eu/core/layer.h</includes>
     <incdepgraph>
       <node id="3">
         <label>eu/assert/assert.h</label>
@@ -100,6 +101,10 @@
         <label>eu/core/color.h</label>
         <link refid="color_8h"/>
       </node>
+      <node id="30">
+        <label>eu/core/layer.h</label>
+        <link refid="layer_8h"/>
+      </node>
       <node id="21">
         <label>eu/core/vertex_layout.h</label>
         <link refid="vertex__layout_8h"/>
@@ -126,6 +131,8 @@
         <childnode refid="25" relation="include">
         </childnode>
         <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
         </childnode>
       </node>
       <node id="19">
@@ -199,12 +206,8 @@
     <innerclass refid="structeu_1_1render_1_1Quad" prot="public">eu::render::Quad</innerclass>
     <innerclass refid="structeu_1_1render_1_1SpriteBatch" prot="public">eu::render::SpriteBatch</innerclass>
     <innerclass refid="structeu_1_1render_1_1Render2" prot="public">eu::render::Render2</innerclass>
-    <innerclass refid="structeu_1_1render_1_1Layer" prot="public">eu::render::Layer</innerclass>
     <innerclass refid="structeu_1_1render_1_1RenderLayer2" prot="public">eu::render::RenderLayer2</innerclass>
     <innerclass refid="structeu_1_1render_1_1RenderLayer3" prot="public">eu::render::RenderLayer3</innerclass>
-    <innerclass refid="structeu_1_1render_1_1LayoutData" prot="public">eu::render::LayoutData</innerclass>
-    <innerclass refid="structeu_1_1render_1_1LerpData" prot="public">eu::render::LerpData</innerclass>
-    <innerclass refid="structeu_1_1render_1_1InputCommand" prot="public">eu::render::InputCommand</innerclass>
     <innerclass refid="structeu_1_1render_1_1RenderCommand" prot="public">eu::render::RenderCommand</innerclass>
     <innernamespace refid="namespaceeu">eu</innernamespace>
     <innernamespace refid="namespaceeu_1_1render">eu::render</innernamespace>

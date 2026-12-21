@@ -1,0 +1,144 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1core_1_1CompiledCamera" kind="struct" language="C++" prot="public">
+    <compoundname>eu::core::CompiledCamera</compoundname>
+    <includes refid="camera_8h" local="no">camera.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1core_1_1CompiledCamera_1a0b54fbc8dbe22f6ce39c541d01f93c49" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1m4" kindref="compound">m4</ref></type>
+        <definition>m4 eu::core::CompiledCamera::clip_from_view</definition>
+        <argsstring></argsstring>
+        <name>clip_from_view</name>
+        <qualifiedname>eu::core::CompiledCamera::clip_from_view</qualifiedname>
+        <briefdescription>
+<para>also known as projection matrix </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera.h" line="46" column="4" bodyfile="libs/core/src/eu/core/camera.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1CompiledCamera_1aaf375086da4ea79343ae7e54f1cc294e" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1m4" kindref="compound">m4</ref></type>
+        <definition>m4 eu::core::CompiledCamera::view_from_world</definition>
+        <argsstring></argsstring>
+        <name>view_from_world</name>
+        <qualifiedname>eu::core::CompiledCamera::view_from_world</qualifiedname>
+        <briefdescription>
+<para>also known as view matrix </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera.h" line="49" column="4" bodyfile="libs/core/src/eu/core/camera.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1CompiledCamera_1a1c3b868304942f7cbc3497f7b9daf8f0" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1m4" kindref="compound">m4</ref></type>
+        <definition>m4 eu::core::CompiledCamera::clip_from_world</definition>
+        <argsstring></argsstring>
+        <name>clip_from_world</name>
+        <qualifiedname>eu::core::CompiledCamera::clip_from_world</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera.h" line="51" column="8" bodyfile="libs/core/src/eu/core/camera.h" bodystart="51" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1CompiledCamera_1aad29a7512d10c47317a6b14258acab3e" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1m4" kindref="compound">m4</ref></type>
+        <definition>m4 eu::core::CompiledCamera::world_from_clip</definition>
+        <argsstring></argsstring>
+        <name>world_from_clip</name>
+        <qualifiedname>eu::core::CompiledCamera::world_from_clip</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera.h" line="52" column="8" bodyfile="libs/core/src/eu/core/camera.h" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1CompiledCamera_1ae2362c0a1e4b8ec9ea99511334a26831" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1v3" kindref="compound">v3</ref></type>
+        <definition>v3 eu::core::CompiledCamera::position</definition>
+        <argsstring></argsstring>
+        <name>position</name>
+        <qualifiedname>eu::core::CompiledCamera::position</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera.h" line="54" column="4" bodyfile="libs/core/src/eu/core/camera.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1CompiledCamera_1a690a8a87d9b003b9f01e6c39c399e3ff" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1n3" kindref="compound">n3</ref></type>
+        <definition>n3 eu::core::CompiledCamera::in</definition>
+        <argsstring></argsstring>
+        <name>in</name>
+        <qualifiedname>eu::core::CompiledCamera::in</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera.h" line="55" column="4" bodyfile="libs/core/src/eu/core/camera.h" bodystart="55" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>A &quot;compiled&quot; camera for use in rendering. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="see"><para>compile_camera </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>eu::core::CompiledCamera</label>
+        <link refid="structeu_1_1core_1_1CompiledCamera"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>clip_from_view</edgelabel>
+          <edgelabel>clip_from_world</edgelabel>
+          <edgelabel>view_from_world</edgelabel>
+          <edgelabel>world_from_clip</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>position</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>in</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>eu::m4</label>
+        <link refid="structeu_1_1m4"/>
+      </node>
+      <node id="4">
+        <label>eu::n3</label>
+        <link refid="structeu_1_1n3"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>eu::v3</label>
+        <link refid="structeu_1_1v3"/>
+      </node>
+    </collaborationgraph>
+    <location file="libs/core/src/eu/core/camera.h" line="43" column="1" bodyfile="libs/core/src/eu/core/camera.h" bodystart="44" bodyend="56"/>
+    <listofallmembers>
+      <member refid="structeu_1_1core_1_1CompiledCamera_1a0b54fbc8dbe22f6ce39c541d01f93c49" prot="public" virt="non-virtual"><scope>eu::core::CompiledCamera</scope><name>clip_from_view</name></member>
+      <member refid="structeu_1_1core_1_1CompiledCamera_1a1c3b868304942f7cbc3497f7b9daf8f0" prot="public" virt="non-virtual"><scope>eu::core::CompiledCamera</scope><name>clip_from_world</name></member>
+      <member refid="structeu_1_1core_1_1CompiledCamera_1a690a8a87d9b003b9f01e6c39c399e3ff" prot="public" virt="non-virtual"><scope>eu::core::CompiledCamera</scope><name>in</name></member>
+      <member refid="structeu_1_1core_1_1CompiledCamera_1ae2362c0a1e4b8ec9ea99511334a26831" prot="public" virt="non-virtual"><scope>eu::core::CompiledCamera</scope><name>position</name></member>
+      <member refid="structeu_1_1core_1_1CompiledCamera_1aaf375086da4ea79343ae7e54f1cc294e" prot="public" virt="non-virtual"><scope>eu::core::CompiledCamera</scope><name>view_from_world</name></member>
+      <member refid="structeu_1_1core_1_1CompiledCamera_1aad29a7512d10c47317a6b14258acab3e" prot="public" virt="non-virtual"><scope>eu::core::CompiledCamera</scope><name>world_from_clip</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

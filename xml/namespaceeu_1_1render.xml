@@ -3,20 +3,13 @@
   <compounddef id="namespaceeu_1_1render" kind="namespace" language="C++">
     <compoundname>eu::render</compoundname>
     <innerclass refid="structeu_1_1render_1_1Assets" prot="public">eu::render::Assets</innerclass>
-    <innerclass refid="structeu_1_1render_1_1Camera" prot="public">eu::render::Camera</innerclass>
-    <innerclass refid="structeu_1_1render_1_1OrthoCamera" prot="public">eu::render::OrthoCamera</innerclass>
-    <innerclass refid="structeu_1_1render_1_1CompiledCamera" prot="public">eu::render::CompiledCamera</innerclass>
     <innerclass refid="structeu_1_1render_1_1Vertex2" prot="public">eu::render::Vertex2</innerclass>
     <innerclass refid="structeu_1_1render_1_1RotateQuad" prot="public">eu::render::RotateQuad</innerclass>
     <innerclass refid="structeu_1_1render_1_1Quad" prot="public">eu::render::Quad</innerclass>
     <innerclass refid="structeu_1_1render_1_1SpriteBatch" prot="public">eu::render::SpriteBatch</innerclass>
     <innerclass refid="structeu_1_1render_1_1Render2" prot="public">eu::render::Render2</innerclass>
-    <innerclass refid="structeu_1_1render_1_1Layer" prot="public">eu::render::Layer</innerclass>
     <innerclass refid="structeu_1_1render_1_1RenderLayer2" prot="public">eu::render::RenderLayer2</innerclass>
     <innerclass refid="structeu_1_1render_1_1RenderLayer3" prot="public">eu::render::RenderLayer3</innerclass>
-    <innerclass refid="structeu_1_1render_1_1LayoutData" prot="public">eu::render::LayoutData</innerclass>
-    <innerclass refid="structeu_1_1render_1_1LerpData" prot="public">eu::render::LerpData</innerclass>
-    <innerclass refid="structeu_1_1render_1_1InputCommand" prot="public">eu::render::InputCommand</innerclass>
     <innerclass refid="structeu_1_1render_1_1RenderCommand" prot="public">eu::render::RenderCommand</innerclass>
     <innerclass refid="structeu_1_1render_1_1DebugLine" prot="public">eu::render::DebugLine</innerclass>
     <innerclass refid="structeu_1_1render_1_1DebugRender" prot="public">eu::render::DebugRender</innerclass>
@@ -74,7 +67,6 @@
     <innerclass refid="structeu_1_1render_1_1ExtractShader" prot="public">eu::render::ExtractShader</innerclass>
     <innerclass refid="structeu_1_1render_1_1PingPongBlurShader" prot="public">eu::render::PingPongBlurShader</innerclass>
     <innerclass refid="structeu_1_1render_1_1ShaderResource" prot="public">eu::render::ShaderResource</innerclass>
-    <innerclass refid="structeu_1_1render_1_1CameraVectors" prot="public">eu::render::CameraVectors</innerclass>
     <innerclass refid="structeu_1_1render_1_1State" prot="public">eu::render::State</innerclass>
     <innerclass refid="structeu_1_1render_1_1StateChanger" prot="public">eu::render::StateChanger</innerclass>
     <innerclass refid="structeu_1_1render_1_1TextureReference" prot="public">eu::render::TextureReference</innerclass>
@@ -101,32 +93,6 @@
     <innerclass refid="structeu_1_1render_1_1Skybox" prot="public">eu::render::Skybox</innerclass>
     <innerclass refid="structeu_1_1render_1_1World" prot="public">eu::render::World</innerclass>
     <sectiondef kind="enum">
-      <memberdef kind="enum" id="namespaceeu_1_1render_1a710e23a3fd65289cad2cbea3aafb2a97" prot="public" static="no" strong="yes">
-        <type></type>
-        <name>ViewportStyle</name>
-        <qualifiedname>eu::render::ViewportStyle</qualifiedname>
-        <enumvalue id="namespaceeu_1_1render_1a710e23a3fd65289cad2cbea3aafb2a97a7173167764af0807c3780c7db0a4ecd0" prot="public">
-          <name>black_bars</name>
-          <briefdescription>
-          </briefdescription>
-          <detaileddescription>
-          </detaileddescription>
-        </enumvalue>
-        <enumvalue id="namespaceeu_1_1render_1a710e23a3fd65289cad2cbea3aafb2a97ad3e78e3d3b68cb0fbd9f66dcaef93cea" prot="public">
-          <name>extended</name>
-          <briefdescription>
-          </briefdescription>
-          <detaileddescription>
-          </detaileddescription>
-        </enumvalue>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libs/render/src/eu/render/canvas.h" line="27" column="1" bodyfile="libs/render/src/eu/render/canvas.h" bodystart="27" bodyend="27"/>
-      </memberdef>
       <memberdef kind="enum" id="namespaceeu_1_1render_1aaf6adcd14a4e060d8a9b6433438be51c" prot="public" static="no" strong="yes">
         <type></type>
         <name>Align</name>
@@ -300,15 +266,10 @@
       <member refid="group__render_1ga09d681306d395fb2cf599d47d8921788" kind="variable"><name>default_light_curve</name></member>
     </sectiondef>
     <sectiondef kind="func">
-      <member refid="group__render_1gadbbc30dc5b709d2c5378943ea468c5a4" kind="function"><name>create_vectors</name></member>
-      <member refid="group__render_1ga294fc5bce51cf7db33bfcfbed0d0afc1" kind="function"><name>create_view_from_world_mat</name></member>
-      <member refid="group__render_1ga49f20d8d8f4cf168bca0b9802eebbbee" kind="function"><name>compile</name></member>
-      <member refid="group__render_1ga883d2f846df7773f611674c3eb6427be" kind="function"><name>compile</name></member>
-      <member refid="group__render_1ga4251ff9323bf6a869c634d6559de3f42" kind="function"><name>screen_from_world</name></member>
-      <memberdef kind="function" id="namespaceeu_1_1render_1a6e910204afc6a0b69ecb82c32c9ffad6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespaceeu_1_1render_1a37f296b43b890138bdb6893872b97b49" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1render_1_1RenderLayer2" kindref="compound">RenderLayer2</ref></type>
         <definition>RenderLayer2 eu::render::with_layer2</definition>
-        <argsstring>(const RenderCommand &amp;rc, const LayoutData &amp;ld)</argsstring>
+        <argsstring>(const RenderCommand &amp;rc, const core::LayoutData &amp;ld)</argsstring>
         <name>with_layer2</name>
         <qualifiedname>eu::render::with_layer2</qualifiedname>
         <param>
@@ -316,7 +277,7 @@
           <declname>rc</declname>
         </param>
         <param>
-          <type>const <ref refid="structeu_1_1render_1_1LayoutData" kindref="compound">LayoutData</ref> &amp;</type>
+          <type>const <ref refid="structeu_1_1core_1_1LayoutData" kindref="compound">core::LayoutData</ref> &amp;</type>
           <declname>ld</declname>
         </param>
         <briefdescription>
@@ -325,12 +286,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/canvas.h" line="160" column="14" declfile="libs/render/src/eu/render/canvas.h" declline="160" declcolumn="14"/>
+        <location file="libs/render/src/eu/render/canvas.h" line="129" column="14" declfile="libs/render/src/eu/render/canvas.h" declline="129" declcolumn="14"/>
       </memberdef>
-      <memberdef kind="function" id="namespaceeu_1_1render_1ae247cae0f80ca3530679bc0e2d1029e0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespaceeu_1_1render_1a6bd87853818ff24290c76ceae98fc5e4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1render_1_1RenderLayer3" kindref="compound">RenderLayer3</ref></type>
         <definition>RenderLayer3 eu::render::with_layer3</definition>
-        <argsstring>(const RenderCommand &amp;rc, const LayoutData &amp;ld)</argsstring>
+        <argsstring>(const RenderCommand &amp;rc, const core::LayoutData &amp;ld)</argsstring>
         <name>with_layer3</name>
         <qualifiedname>eu::render::with_layer3</qualifiedname>
         <param>
@@ -338,7 +299,7 @@
           <declname>rc</declname>
         </param>
         <param>
-          <type>const <ref refid="structeu_1_1render_1_1LayoutData" kindref="compound">LayoutData</ref> &amp;</type>
+          <type>const <ref refid="structeu_1_1core_1_1LayoutData" kindref="compound">core::LayoutData</ref> &amp;</type>
           <declname>ld</declname>
         </param>
         <briefdescription>
@@ -347,34 +308,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/canvas.h" line="161" column="14" declfile="libs/render/src/eu/render/canvas.h" declline="161" declcolumn="14"/>
+        <location file="libs/render/src/eu/render/canvas.h" line="130" column="14" declfile="libs/render/src/eu/render/canvas.h" declline="130" declcolumn="14"/>
       </memberdef>
-      <memberdef kind="function" id="namespaceeu_1_1render_1ab1e912efe3db44511600992ea7927c54" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="structeu_1_1render_1_1Layer" kindref="compound">Layer</ref></type>
-        <definition>Layer eu::render::with_layer</definition>
-        <argsstring>(const InputCommand &amp;rc, const LayoutData &amp;ld)</argsstring>
-        <name>with_layer</name>
-        <qualifiedname>eu::render::with_layer</qualifiedname>
-        <param>
-          <type>const <ref refid="structeu_1_1render_1_1InputCommand" kindref="compound">InputCommand</ref> &amp;</type>
-          <declname>rc</declname>
-        </param>
-        <param>
-          <type>const <ref refid="structeu_1_1render_1_1LayoutData" kindref="compound">LayoutData</ref> &amp;</type>
-          <declname>ld</declname>
-        </param>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libs/render/src/eu/render/canvas.h" line="162" column="7" declfile="libs/render/src/eu/render/canvas.h" declline="162" declcolumn="7"/>
-      </memberdef>
-      <memberdef kind="function" id="namespaceeu_1_1render_1a316fe11add3c979a7c29ddda7dc1496f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespaceeu_1_1render_1ad516e6e95c4272a504061e8010cafdb5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1render_1_1RenderLayer2" kindref="compound">RenderLayer2</ref></type>
         <definition>RenderLayer2 eu::render::with_layer2</definition>
-        <argsstring>(const RenderCommand &amp;rc, const LerpData &amp;ld)</argsstring>
+        <argsstring>(const RenderCommand &amp;rc, const core::LerpData &amp;ld)</argsstring>
         <name>with_layer2</name>
         <qualifiedname>eu::render::with_layer2</qualifiedname>
         <param>
@@ -382,7 +321,7 @@
           <declname>rc</declname>
         </param>
         <param>
-          <type>const <ref refid="structeu_1_1render_1_1LerpData" kindref="compound">LerpData</ref> &amp;</type>
+          <type>const <ref refid="structeu_1_1core_1_1LerpData" kindref="compound">core::LerpData</ref> &amp;</type>
           <declname>ld</declname>
         </param>
         <briefdescription>
@@ -391,12 +330,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/canvas.h" line="164" column="14" declfile="libs/render/src/eu/render/canvas.h" declline="164" declcolumn="14"/>
+        <location file="libs/render/src/eu/render/canvas.h" line="132" column="14" declfile="libs/render/src/eu/render/canvas.h" declline="132" declcolumn="14"/>
       </memberdef>
-      <memberdef kind="function" id="namespaceeu_1_1render_1a806f6ea26afb7507dba8baad30622628" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespaceeu_1_1render_1a843d0d1143d0bb3f5080514f81809dcd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1render_1_1RenderLayer3" kindref="compound">RenderLayer3</ref></type>
         <definition>RenderLayer3 eu::render::with_layer3</definition>
-        <argsstring>(const RenderCommand &amp;rc, const LerpData &amp;ld)</argsstring>
+        <argsstring>(const RenderCommand &amp;rc, const core::LerpData &amp;ld)</argsstring>
         <name>with_layer3</name>
         <qualifiedname>eu::render::with_layer3</qualifiedname>
         <param>
@@ -404,7 +343,7 @@
           <declname>rc</declname>
         </param>
         <param>
-          <type>const <ref refid="structeu_1_1render_1_1LerpData" kindref="compound">LerpData</ref> &amp;</type>
+          <type>const <ref refid="structeu_1_1core_1_1LerpData" kindref="compound">core::LerpData</ref> &amp;</type>
           <declname>ld</declname>
         </param>
         <briefdescription>
@@ -413,31 +352,9 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/canvas.h" line="165" column="14" declfile="libs/render/src/eu/render/canvas.h" declline="165" declcolumn="14"/>
+        <location file="libs/render/src/eu/render/canvas.h" line="133" column="14" declfile="libs/render/src/eu/render/canvas.h" declline="133" declcolumn="14"/>
       </memberdef>
-      <memberdef kind="function" id="namespaceeu_1_1render_1ac5ad467a0e1aca4c0c59105d5c11eea3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="structeu_1_1render_1_1Layer" kindref="compound">Layer</ref></type>
-        <definition>Layer eu::render::with_layer</definition>
-        <argsstring>(const InputCommand &amp;rc, const LerpData &amp;ld)</argsstring>
-        <name>with_layer</name>
-        <qualifiedname>eu::render::with_layer</qualifiedname>
-        <param>
-          <type>const <ref refid="structeu_1_1render_1_1InputCommand" kindref="compound">InputCommand</ref> &amp;</type>
-          <declname>rc</declname>
-        </param>
-        <param>
-          <type>const <ref refid="structeu_1_1render_1_1LerpData" kindref="compound">LerpData</ref> &amp;</type>
-          <declname>ld</declname>
-        </param>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libs/render/src/eu/render/canvas.h" line="166" column="7" declfile="libs/render/src/eu/render/canvas.h" declline="166" declcolumn="7"/>
-      </memberdef>
-      <member refid="group__render_1ga6a8ef58e235dd04c1bb6c5848bff8ce9" kind="function"><name>draw_frustum</name></member>
+      <member refid="group__render_1gace91e1fc1410ed34729843441b95da78" kind="function"><name>draw_frustum</name></member>
       <memberdef kind="function" id="namespaceeu_1_1render_1aec05576eae29c7c8df43073e7ebed70d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1render_1_1ShaderSource" kindref="compound">eu::render::ShaderSource</ref></type>
         <definition>eu::render::ShaderSource eu::render::load_shader</definition>
@@ -897,14 +814,14 @@
       <member refid="group__render_1ga521fe9e6ecd5ce09d12e17b5e3f31e8a" kind="function"><name>shader_from_container</name></member>
       <member refid="group__render_1gab8c7bb982af9cfe2845bb5f5b2d2c5a4" kind="function"><name>shader_from_container</name></member>
       <member refid="group__render_1ga2da81eb08802c13ab472d867c954a7de" kind="function"><name>load_shaders</name></member>
-      <memberdef kind="function" id="namespaceeu_1_1render_1ade07dc9b159239ab503200621463d497" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="structeu_1_1render_1_1CompiledCamera" kindref="compound">CompiledCamera</ref></type>
-        <definition>CompiledCamera eu::render::compile_the_shadow_camera</definition>
-        <argsstring>(const Camera &amp;camera, const Size &amp;window_size, const DirectionalLight &amp;light, const RenderSettings &amp;settings, const World &amp;world)</argsstring>
+      <memberdef kind="function" id="namespaceeu_1_1render_1a75306f017a9e593bb24b482c6006ace7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structeu_1_1core_1_1CompiledCamera" kindref="compound">core::CompiledCamera</ref></type>
+        <definition>core::CompiledCamera eu::render::compile_the_shadow_camera</definition>
+        <argsstring>(const core::Camera &amp;camera, const Size &amp;window_size, const DirectionalLight &amp;light, const RenderSettings &amp;settings, const World &amp;world)</argsstring>
         <name>compile_the_shadow_camera</name>
         <qualifiedname>eu::render::compile_the_shadow_camera</qualifiedname>
         <param>
-          <type>const <ref refid="structeu_1_1render_1_1Camera" kindref="compound">Camera</ref> &amp;</type>
+          <type>const <ref refid="structeu_1_1core_1_1Camera" kindref="compound">core::Camera</ref> &amp;</type>
           <declname>camera</declname>
         </param>
         <param>
@@ -929,26 +846,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/shadow.h" line="12" column="16" declfile="libs/render/src/eu/render/shadow.h" declline="12" declcolumn="16"/>
-      </memberdef>
-      <memberdef kind="function" id="namespaceeu_1_1render_1a2c29259dd0683d1af5d84b8f4327353e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="structeu_1_1render_1_1CameraVectors" kindref="compound">CameraVectors</ref></type>
-        <definition>CameraVectors eu::render::create_vectors</definition>
-        <argsstring>(const Ypr &amp;rotation)</argsstring>
-        <name>create_vectors</name>
-        <qualifiedname>eu::render::create_vectors</qualifiedname>
-        <param>
-          <type>const <ref refid="structeu_1_1Ypr" kindref="compound">Ypr</ref> &amp;</type>
-          <declname>rotation</declname>
-        </param>
-        <briefdescription>
-<para>Capture the local space of a &quot;camera&quot; us ing only the rotation. </para>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="libs/render/src/eu/render/space.h" line="16" column="15" declfile="libs/render/src/eu/render/space.h" declline="16" declcolumn="15"/>
+        <location file="libs/render/src/eu/render/shadow.h" line="12" column="22" declfile="libs/render/src/eu/render/shadow.h" declline="12" declcolumn="22"/>
       </memberdef>
       <member refid="group__render_1ga5bb1733b57b1d0b9e47e84e2d36e02c3" kind="function"><name>bind_texture_2d</name></member>
       <member refid="group__render_1gaade6a54d64cd6ed1b5f737e428e37d11" kind="function"><name>bind_texture_2d</name></member>
@@ -1093,12 +991,12 @@
       <member refid="group__render_1ga437d50f111ca191f8c673b8ddf281663" kind="function"><name>make_compiled_mesh</name></member>
       <member refid="group__render_1gaeefeefe3e495d401bdaccac9f1972797" kind="function"><name>compile_mesh</name></member>
       <member refid="group__render_1gab8f162bec384e0fd82b4237a2bfd32d6" kind="function"><name>transform_from_rotation</name></member>
-      <member refid="group__render_1gaf72cbecec8e96155ad5b06f8cfe8ff2e" kind="function"><name>transform_from_billboard</name></member>
+      <member refid="group__render_1gad39d2997b8b6d8d11bea7237ab2c6b58" kind="function"><name>transform_from_billboard</name></member>
       <member refid="group__render_1gaa4fb3b669881d84f170135b651be80f4" kind="function"><name>make_mesh_instance</name></member>
       <member refid="group__render_1gada3c334d24e594d8ec52ed9cd39de0dd" kind="function"><name>make_mesh_instance</name></member>
       <member refid="group__render_1ga661feb90f9290f9f983f297d559b7956" kind="function"><name>render_geom</name></member>
       <member refid="group__render_1ga420c8a229e7b1a8eb166df6e7c47abb4" kind="function"><name>render_geom_instanced</name></member>
-      <member refid="group__render_1gadd9fe4779c1c20e9cb4a7d044ba7f3f9" kind="function"><name>create_vectors</name></member>
+      <member refid="group__render_1ga117d46cd27773c2283a821e2304bc393" kind="function"><name>create_vectors</name></member>
     </sectiondef>
     <briefdescription>
     </briefdescription>

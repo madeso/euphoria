@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1core_1_1LerpData" kind="struct" language="C++" prot="public">
+    <compoundname>eu::core::LerpData</compoundname>
+    <includes refid="layer_8h" local="no">layer.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1core_1_1LerpData_1adca69137ec1ae5f47be9344fa1dad83b" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1core_1_1LayoutData" kindref="compound">LayoutData</ref></type>
+        <definition>LayoutData eu::core::LerpData::lhs</definition>
+        <argsstring></argsstring>
+        <name>lhs</name>
+        <qualifiedname>eu::core::LerpData::lhs</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="25" column="20" bodyfile="libs/core/src/eu/core/layer.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1LerpData_1aa5321a815ec5e90fa30db9857bd6ca80" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1core_1_1LayoutData" kindref="compound">LayoutData</ref></type>
+        <definition>LayoutData eu::core::LerpData::rhs</definition>
+        <argsstring></argsstring>
+        <name>rhs</name>
+        <qualifiedname>eu::core::LerpData::rhs</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="26" column="20" bodyfile="libs/core/src/eu/core/layer.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1LerpData_1aec1e13e5df32e0981f1c469f3e8e0e85" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float eu::core::LerpData::t</definition>
+        <argsstring></argsstring>
+        <name>t</name>
+        <qualifiedname>eu::core::LerpData::t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="27" column="15" bodyfile="libs/core/src/eu/core/layer.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="2">
+        <label>eu::core::LayoutData</label>
+        <link refid="structeu_1_1core_1_1LayoutData"/>
+      </node>
+      <node id="1">
+        <label>eu::core::LerpData</label>
+        <link refid="structeu_1_1core_1_1LerpData"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>lhs</edgelabel>
+          <edgelabel>rhs</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="libs/core/src/eu/core/layer.h" line="23" column="5" bodyfile="libs/core/src/eu/core/layer.h" bodystart="24" bodyend="28"/>
+    <listofallmembers>
+      <member refid="structeu_1_1core_1_1LerpData_1adca69137ec1ae5f47be9344fa1dad83b" prot="public" virt="non-virtual"><scope>eu::core::LerpData</scope><name>lhs</name></member>
+      <member refid="structeu_1_1core_1_1LerpData_1aa5321a815ec5e90fa30db9857bd6ca80" prot="public" virt="non-virtual"><scope>eu::core::LerpData</scope><name>rhs</name></member>
+      <member refid="structeu_1_1core_1_1LerpData_1aec1e13e5df32e0981f1c469f3e8e0e85" prot="public" virt="non-virtual"><scope>eu::core::LerpData</scope><name>t</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

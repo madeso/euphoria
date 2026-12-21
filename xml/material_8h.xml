@@ -126,6 +126,7 @@
     <innerclass refid="structeu_1_1render_1_1UnlitCompiledMaterial" prot="public">eu::render::UnlitCompiledMaterial</innerclass>
     <innerclass refid="structeu_1_1render_1_1DefaultCompiledMaterial" prot="public">eu::render::DefaultCompiledMaterial</innerclass>
     <innernamespace refid="namespaceeu">eu</innernamespace>
+    <innernamespace refid="namespaceeu_1_1core">eu::core</innernamespace>
     <innernamespace refid="namespaceeu_1_1render">eu::render</innernamespace>
     <briefdescription>
     </briefdescription>

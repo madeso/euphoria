@@ -16,7 +16,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/canvas.h" line="143" column="11" bodyfile="libs/render/src/eu/render/canvas.h" bodystart="143" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/canvas.h" line="112" column="11" bodyfile="libs/render/src/eu/render/canvas.h" bodystart="112" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1RenderCommand_1afc7c30f52b0d269e5de6735b67ca3aaf" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1render_1_1Render2" kindref="compound">Render2</ref> *</type>
@@ -30,7 +30,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/canvas.h" line="144" column="13" bodyfile="libs/render/src/eu/render/canvas.h" bodystart="144" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/canvas.h" line="113" column="13" bodyfile="libs/render/src/eu/render/canvas.h" bodystart="113" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1render_1_1RenderCommand_1a3554b76148440b46a88fafd070e27528" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1Size" kindref="compound">Size</ref></type>
@@ -44,14 +44,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/canvas.h" line="145" column="10" bodyfile="libs/render/src/eu/render/canvas.h" bodystart="145" bodyend="-1"/>
+        <location file="libs/render/src/eu/render/canvas.h" line="114" column="10" bodyfile="libs/render/src/eu/render/canvas.h" bodystart="114" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
-      <memberdef kind="function" id="structeu_1_1render_1_1RenderCommand_1a33bb6a36d510497c116f4c675c25c15c" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="structeu_1_1render_1_1RenderCommand_1a79cf3db81715c1f90a709d55e630ab3b" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void eu::render::RenderCommand::clear</definition>
-        <argsstring>(const Rgb &amp;color, const LayoutData &amp;ld) const</argsstring>
+        <argsstring>(const Rgb &amp;color, const core::LayoutData &amp;ld) const</argsstring>
         <name>clear</name>
         <qualifiedname>eu::render::RenderCommand::clear</qualifiedname>
         <param>
@@ -59,7 +59,7 @@
           <declname>color</declname>
         </param>
         <param>
-          <type>const <ref refid="structeu_1_1render_1_1LayoutData" kindref="compound">LayoutData</ref> &amp;</type>
+          <type>const <ref refid="structeu_1_1core_1_1LayoutData" kindref="compound">core::LayoutData</ref> &amp;</type>
           <declname>ld</declname>
         </param>
         <briefdescription>
@@ -68,12 +68,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/canvas.h" line="148" column="10"/>
+        <location file="libs/render/src/eu/render/canvas.h" line="117" column="10"/>
       </memberdef>
-      <memberdef kind="function" id="structeu_1_1render_1_1RenderCommand_1a6c7aa5e683b18ac22b23ba8979e6053e" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="structeu_1_1render_1_1RenderCommand_1a8810c8f4d1272c82720c8f9dda7f37e6" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void eu::render::RenderCommand::clear</definition>
-        <argsstring>(const Rgb &amp;color, const LerpData &amp;ld) const</argsstring>
+        <argsstring>(const Rgb &amp;color, const core::LerpData &amp;ld) const</argsstring>
         <name>clear</name>
         <qualifiedname>eu::render::RenderCommand::clear</qualifiedname>
         <param>
@@ -81,7 +81,7 @@
           <declname>color</declname>
         </param>
         <param>
-          <type>const <ref refid="structeu_1_1render_1_1LerpData" kindref="compound">LerpData</ref> &amp;</type>
+          <type>const <ref refid="structeu_1_1core_1_1LerpData" kindref="compound">core::LerpData</ref> &amp;</type>
           <declname>ld</declname>
         </param>
         <briefdescription>
@@ -90,7 +90,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/canvas.h" line="149" column="10"/>
+        <location file="libs/render/src/eu/render/canvas.h" line="118" column="10"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -174,10 +174,10 @@
         <link refid="structeu_1_1render_1_1Uniform"/>
       </node>
     </collaborationgraph>
-    <location file="libs/render/src/eu/render/canvas.h" line="141" column="1" bodyfile="libs/render/src/eu/render/canvas.h" bodystart="142" bodyend="150"/>
+    <location file="libs/render/src/eu/render/canvas.h" line="110" column="1" bodyfile="libs/render/src/eu/render/canvas.h" bodystart="111" bodyend="119"/>
     <listofallmembers>
-      <member refid="structeu_1_1render_1_1RenderCommand_1a33bb6a36d510497c116f4c675c25c15c" prot="public" virt="non-virtual"><scope>eu::render::RenderCommand</scope><name>clear</name></member>
-      <member refid="structeu_1_1render_1_1RenderCommand_1a6c7aa5e683b18ac22b23ba8979e6053e" prot="public" virt="non-virtual"><scope>eu::render::RenderCommand</scope><name>clear</name></member>
+      <member refid="structeu_1_1render_1_1RenderCommand_1a79cf3db81715c1f90a709d55e630ab3b" prot="public" virt="non-virtual"><scope>eu::render::RenderCommand</scope><name>clear</name></member>
+      <member refid="structeu_1_1render_1_1RenderCommand_1a8810c8f4d1272c82720c8f9dda7f37e6" prot="public" virt="non-virtual"><scope>eu::render::RenderCommand</scope><name>clear</name></member>
       <member refid="structeu_1_1render_1_1RenderCommand_1afc7c30f52b0d269e5de6735b67ca3aaf" prot="public" virt="non-virtual"><scope>eu::render::RenderCommand</scope><name>render</name></member>
       <member refid="structeu_1_1render_1_1RenderCommand_1a3554b76148440b46a88fafd070e27528" prot="public" virt="non-virtual"><scope>eu::render::RenderCommand</scope><name>size</name></member>
       <member refid="structeu_1_1render_1_1RenderCommand_1a371d1fe249ee2625f2f97e947223fec6" prot="public" virt="non-virtual"><scope>eu::render::RenderCommand</scope><name>states</name></member>

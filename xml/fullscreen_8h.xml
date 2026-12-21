@@ -17,6 +17,10 @@
         <label>eu/core/scurve.h</label>
         <link refid="scurve_8h"/>
       </node>
+      <node id="17">
+        <label>eu/core/space.h</label>
+        <link refid="space_8h"/>
+      </node>
       <node id="13">
         <label>eu/core/vertex_layout.h</label>
         <link refid="vertex__layout_8h"/>
@@ -66,10 +70,6 @@
         <link refid="shader_8source_8h"/>
         <childnode refid="13" relation="include">
         </childnode>
-      </node>
-      <node id="17">
-        <label>eu/render/space.h</label>
-        <link refid="space_8h"/>
       </node>
       <node id="7">
         <label>eu/render/texture.h</label>

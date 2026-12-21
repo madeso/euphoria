@@ -3,7 +3,6 @@
   <compounddef id="dir_8918f96d97aaedf6564d1fc8e382975f" kind="dir">
     <compoundname>libs/render/src/eu/render</compoundname>
     <innerfile refid="assets_8h">assets.h</innerfile>
-    <innerfile refid="camera_8h">camera.h</innerfile>
     <innerfile refid="canvas_8h">canvas.h</innerfile>
     <innerfile refid="constants_8h">constants.h</innerfile>
     <innerfile refid="render_2src_2eu_2render_2debug_8h">debug.h</innerfile>
@@ -26,7 +25,6 @@
     <innerfile refid="shader_8source_8h">shader.source.h</innerfile>
     <innerfile refid="shader__resource_8h">shader_resource.h</innerfile>
     <innerfile refid="shadow_8h">shadow.h</innerfile>
-    <innerfile refid="space_8h">space.h</innerfile>
     <innerfile refid="state_8h">state.h</innerfile>
     <innerfile refid="texture_8file_8h">texture.file.h</innerfile>
     <innerfile refid="texture_8h">texture.h</innerfile>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="mousebehaviour_8h" kind="file" language="C++">
+    <compoundname>mousebehaviour.h</compoundname>
+    <includedby refid="camera3_8editor_8h" local="yes">libs/core/src/eu/core/camera3.editor.h</includedby>
+    <invincdepgraph>
+      <node id="2">
+        <label>libs/core/src/eu/core/camera3.editor.h</label>
+        <link refid="camera3_8editor_8h"/>
+      </node>
+      <node id="1">
+        <label>libs/core/src/eu/core/mousebehaviour.h</label>
+        <link refid="mousebehaviour_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innernamespace refid="namespaceeu">eu</innernamespace>
+    <innernamespace refid="namespaceeu_1_1core">eu::core</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/core/src/eu/core/mousebehaviour.h"/>
+  </compounddef>
+</doxygen>

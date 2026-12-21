@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1core_1_1CameraFrame" kind="struct" language="C++" prot="public">
+    <compoundname>eu::core::CameraFrame</compoundname>
+    <includes refid="camera3_8editor_8h" local="no">camera3.editor.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1core_1_1CameraFrame_1a73357cc40c48fd9d4fcd0b645131233b" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1An" kindref="compound">An</ref></type>
+        <definition>An eu::core::CameraFrame::rotation_angle</definition>
+        <argsstring></argsstring>
+        <name>rotation_angle</name>
+        <qualifiedname>eu::core::CameraFrame::rotation_angle</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="29" column="12" bodyfile="libs/core/src/eu/core/camera3.editor.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1CameraFrame_1a1999f9e1e8306dfe2179c147b3b6caf7" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1An" kindref="compound">An</ref></type>
+        <definition>An eu::core::CameraFrame::look_angle</definition>
+        <argsstring></argsstring>
+        <name>look_angle</name>
+        <qualifiedname>eu::core::CameraFrame::look_angle</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="30" column="12" bodyfile="libs/core/src/eu/core/camera3.editor.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1CameraFrame_1af86a5b4012998744f2a5da5045704ccf" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1v3" kindref="compound">v3</ref></type>
+        <definition>v3 eu::core::CameraFrame::position</definition>
+        <argsstring></argsstring>
+        <name>position</name>
+        <qualifiedname>eu::core::CameraFrame::position</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="31" column="12" bodyfile="libs/core/src/eu/core/camera3.editor.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="2">
+        <label>eu::An</label>
+        <link refid="structeu_1_1An"/>
+      </node>
+      <node id="1">
+        <label>eu::core::CameraFrame</label>
+        <link refid="structeu_1_1core_1_1CameraFrame"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>look_angle</edgelabel>
+          <edgelabel>rotation_angle</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>position</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>eu::v3</label>
+        <link refid="structeu_1_1v3"/>
+      </node>
+    </collaborationgraph>
+    <location file="libs/core/src/eu/core/camera3.editor.h" line="27" column="5" bodyfile="libs/core/src/eu/core/camera3.editor.h" bodystart="28" bodyend="32"/>
+    <listofallmembers>
+      <member refid="structeu_1_1core_1_1CameraFrame_1a1999f9e1e8306dfe2179c147b3b6caf7" prot="public" virt="non-virtual"><scope>eu::core::CameraFrame</scope><name>look_angle</name></member>
+      <member refid="structeu_1_1core_1_1CameraFrame_1af86a5b4012998744f2a5da5045704ccf" prot="public" virt="non-virtual"><scope>eu::core::CameraFrame</scope><name>position</name></member>
+      <member refid="structeu_1_1core_1_1CameraFrame_1a73357cc40c48fd9d4fcd0b645131233b" prot="public" virt="non-virtual"><scope>eu::core::CameraFrame</scope><name>rotation_angle</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

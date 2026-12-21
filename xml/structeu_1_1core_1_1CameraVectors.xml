@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1core_1_1CameraVectors" kind="struct" language="C++" prot="public">
+    <compoundname>eu::core::CameraVectors</compoundname>
+    <includes refid="space_8h" local="no">space.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1core_1_1CameraVectors_1a65f224d865e70195c79d99d0256e5833" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1n3" kindref="compound">n3</ref></type>
+        <definition>n3 eu::core::CameraVectors::front</definition>
+        <argsstring></argsstring>
+        <name>front</name>
+        <qualifiedname>eu::core::CameraVectors::front</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/space.h" line="10" column="4" bodyfile="libs/core/src/eu/core/space.h" bodystart="10" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1CameraVectors_1a835f9a211779ac7c5b0ccfbb1b07519e" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1n3" kindref="compound">n3</ref></type>
+        <definition>n3 eu::core::CameraVectors::right</definition>
+        <argsstring></argsstring>
+        <name>right</name>
+        <qualifiedname>eu::core::CameraVectors::right</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/space.h" line="11" column="4" bodyfile="libs/core/src/eu/core/space.h" bodystart="11" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1CameraVectors_1a3c7113eb709f703c380f751e7007fde9" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1n3" kindref="compound">n3</ref></type>
+        <definition>n3 eu::core::CameraVectors::up</definition>
+        <argsstring></argsstring>
+        <name>up</name>
+        <qualifiedname>eu::core::CameraVectors::up</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/space.h" line="12" column="4" bodyfile="libs/core/src/eu/core/space.h" bodystart="12" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>A temporary view of the local space of a camera. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>todo(Gustav): rename to LocalAxis </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>eu::core::CameraVectors</label>
+        <link refid="structeu_1_1core_1_1CameraVectors"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>front</edgelabel>
+          <edgelabel>right</edgelabel>
+          <edgelabel>up</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>eu::n3</label>
+        <link refid="structeu_1_1n3"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>eu::v3</label>
+        <link refid="structeu_1_1v3"/>
+      </node>
+    </collaborationgraph>
+    <location file="libs/core/src/eu/core/space.h" line="8" column="1" bodyfile="libs/core/src/eu/core/space.h" bodystart="9" bodyend="13"/>
+    <listofallmembers>
+      <member refid="structeu_1_1core_1_1CameraVectors_1a65f224d865e70195c79d99d0256e5833" prot="public" virt="non-virtual"><scope>eu::core::CameraVectors</scope><name>front</name></member>
+      <member refid="structeu_1_1core_1_1CameraVectors_1a835f9a211779ac7c5b0ccfbb1b07519e" prot="public" virt="non-virtual"><scope>eu::core::CameraVectors</scope><name>right</name></member>
+      <member refid="structeu_1_1core_1_1CameraVectors_1a3c7113eb709f703c380f751e7007fde9" prot="public" virt="non-virtual"><scope>eu::core::CameraVectors</scope><name>up</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

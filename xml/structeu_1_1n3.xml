@@ -17,7 +17,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/vec3.h" line="95" column="22" bodyfile="libs/base/src/eu/base/vec3.h" bodystart="95" bodyend="98"/>
+        <location file="libs/base/src/eu/base/vec3.h" line="102" column="22" bodyfile="libs/base/src/eu/base/vec3.h" bodystart="102" bodyend="105"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1n3_1aa68e70e5a5cb06987e61869c66f54232" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
@@ -32,7 +32,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/vec3.h" line="102" column="9" bodyfile="libs/base/src/eu/base/vec3.h" bodystart="102" bodyend="105"/>
+        <location file="libs/base/src/eu/base/vec3.h" line="109" column="9" bodyfile="libs/base/src/eu/base/vec3.h" bodystart="109" bodyend="112"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1n3_1a1c9dc301328a0e9da5e4ea1da860b2dd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -50,7 +50,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/vec3.h" line="107" column="14"/>
+        <location file="libs/base/src/eu/base/vec3.h" line="114" column="14"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1n3_1a20006da90f262b4cf7e5d9f293f21f60" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>constexpr</type>
@@ -77,7 +77,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/vec3.h" line="110" column="19" bodyfile="libs/base/src/eu/base/vec3.h" bodystart="110" bodyend="114"/>
+        <location file="libs/base/src/eu/base/vec3.h" line="117" column="19" bodyfile="libs/base/src/eu/base/vec3.h" bodystart="117" bodyend="121"/>
       </memberdef>
       <memberdef kind="function" id="structeu_1_1n3_1a6ac60a5efa4f1e306a4c7b2fbe5bd969" prot="public" static="no" constexpr="yes" const="no" explicit="yes" inline="yes" virt="non-virtual">
         <type>constexpr</type>
@@ -96,7 +96,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/base/src/eu/base/vec3.h" line="117" column="28" bodyfile="libs/base/src/eu/base/vec3.h" bodystart="117" bodyend="121"/>
+        <location file="libs/base/src/eu/base/vec3.h" line="124" column="28" bodyfile="libs/base/src/eu/base/vec3.h" bodystart="124" bodyend="128"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -128,7 +128,7 @@
         <link refid="structeu_1_1v3"/>
       </node>
     </collaborationgraph>
-    <location file="libs/base/src/eu/base/vec3.h" line="93" column="5" bodyfile="libs/base/src/eu/base/vec3.h" bodystart="94" bodyend="122"/>
+    <location file="libs/base/src/eu/base/vec3.h" line="100" column="5" bodyfile="libs/base/src/eu/base/vec3.h" bodystart="101" bodyend="129"/>
     <listofallmembers>
       <member refid="structeu_1_1v3_1aa99cba50159afb3c350a5eec965de84e" prot="public" virt="non-virtual"><scope>eu::n3</scope><name>cross</name></member>
       <member refid="structeu_1_1v3_1a6639f90ea2a799b95f70dcc47aa7dc5a" prot="public" virt="non-virtual"><scope>eu::n3</scope><name>cross_norm</name></member>
@@ -153,6 +153,7 @@
       <member refid="structeu_1_1v3_1aec2154808567055f1f237d6be4807cec" prot="public" virt="non-virtual" ambiguityscope="eu::v3::"><scope>eu::n3</scope><name>operator==</name></member>
       <member refid="structeu_1_1v3_1a6aa1f8e37882224729ac9e1a76a61cc9" prot="public" virt="non-virtual"><scope>eu::n3</scope><name>v3</name></member>
       <member refid="structeu_1_1v3_1a98f60e5879b3eaa2e47eff51675cefe1" prot="public" virt="non-virtual"><scope>eu::n3</scope><name>v3</name></member>
+      <member refid="structeu_1_1v3_1a559c6a79eb42a028679f7900d411f16f" prot="public" virt="non-virtual"><scope>eu::n3</scope><name>v3</name></member>
       <member refid="structeu_1_1v3_1a2572cb44aaee0a0f7d84be279e8b86b5" prot="public" virt="non-virtual"><scope>eu::n3</scope><name>v3</name></member>
       <member refid="structeu_1_1v3_1af3a6dbb4a7860b85249708b7e32e697c" prot="public" virt="non-virtual"><scope>eu::n3</scope><name>v3</name></member>
       <member refid="structeu_1_1v3_1a8055f3b9688190527bf7a46ad1960970" prot="public" virt="non-virtual"><scope>eu::n3</scope><name>x</name></member>

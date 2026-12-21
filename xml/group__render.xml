@@ -3,13 +3,13 @@
   <compounddef id="group__render" kind="group">
     <compoundname>render</compoundname>
     <title>Renderer</title>
+    <innerclass refid="structeu_1_1core_1_1Camera" prot="public">eu::core::Camera</innerclass>
+    <innerclass refid="structeu_1_1core_1_1OrthoCamera" prot="public">eu::core::OrthoCamera</innerclass>
+    <innerclass refid="structeu_1_1core_1_1CompiledCamera" prot="public">eu::core::CompiledCamera</innerclass>
     <innerclass refid="structeu_1_1core_1_1UniformBufferSetup" prot="public">eu::core::UniformBufferSetup</innerclass>
     <innerclass refid="structeu_1_1core_1_1CompiledUniformProp" prot="public">eu::core::CompiledUniformProp</innerclass>
     <innerclass refid="structeu_1_1core_1_1UniformProp" prot="public">eu::core::UniformProp</innerclass>
     <innerclass refid="structeu_1_1core_1_1UniformBufferCompiler" prot="public">eu::core::UniformBufferCompiler</innerclass>
-    <innerclass refid="structeu_1_1render_1_1Camera" prot="public">eu::render::Camera</innerclass>
-    <innerclass refid="structeu_1_1render_1_1OrthoCamera" prot="public">eu::render::OrthoCamera</innerclass>
-    <innerclass refid="structeu_1_1render_1_1CompiledCamera" prot="public">eu::render::CompiledCamera</innerclass>
     <innerclass refid="structeu_1_1render_1_1DebugLine" prot="public">eu::render::DebugLine</innerclass>
     <innerclass refid="structeu_1_1render_1_1DebugRender" prot="public">eu::render::DebugRender</innerclass>
     <innerclass refid="structeu_1_1render_1_1FullScreenGeom" prot="public">eu::render::FullScreenGeom</innerclass>
@@ -696,12 +696,12 @@
       </memberdef>
     </sectiondef>
     <sectiondef kind="func">
-      <memberdef kind="function" id="group__render_1gadbbc30dc5b709d2c5378943ea468c5a4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="group__render_1gaa8a92d69f9c06e336ae26cc1aaedcb7b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>CameraVectors</type>
-        <definition>CameraVectors eu::render::create_vectors</definition>
+        <definition>CameraVectors eu::core::create_vectors</definition>
         <argsstring>(const Camera &amp;camera)</argsstring>
         <name>create_vectors</name>
-        <qualifiedname>eu::render::create_vectors</qualifiedname>
+        <qualifiedname>eu::core::create_vectors</qualifiedname>
         <param>
           <type>const Camera &amp;</type>
           <declname>camera</declname>
@@ -713,14 +713,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/camera.h" line="58" column="15" declfile="libs/render/src/eu/render/camera.h" declline="58" declcolumn="15"/>
+        <location file="libs/core/src/eu/core/camera.h" line="62" column="15" declfile="libs/core/src/eu/core/camera.h" declline="62" declcolumn="15"/>
       </memberdef>
-      <memberdef kind="function" id="group__render_1ga294fc5bce51cf7db33bfcfbed0d0afc1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="group__render_1gaa8ee1ba48f4c4af22e60847820f7f4e3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>m4</type>
-        <definition>m4 eu::render::create_view_from_world_mat</definition>
+        <definition>m4 eu::core::create_view_from_world_mat</definition>
         <argsstring>(const v3 &amp;pos, const CameraVectors &amp;cv)</argsstring>
         <name>create_view_from_world_mat</name>
-        <qualifiedname>eu::render::create_view_from_world_mat</qualifiedname>
+        <qualifiedname>eu::core::create_view_from_world_mat</qualifiedname>
         <param>
           <type>const v3 &amp;</type>
           <declname>pos</declname>
@@ -735,14 +735,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/camera.h" line="61" column="4" declfile="libs/render/src/eu/render/camera.h" declline="61" declcolumn="4"/>
+        <location file="libs/core/src/eu/core/camera.h" line="65" column="4" declfile="libs/core/src/eu/core/camera.h" declline="65" declcolumn="4"/>
       </memberdef>
-      <memberdef kind="function" id="group__render_1ga49f20d8d8f4cf168bca0b9802eebbbee" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="group__render_1gaef4a76687cdbd5ce5b35e0856499e801" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>CompiledCamera</type>
-        <definition>CompiledCamera eu::render::compile</definition>
+        <definition>CompiledCamera eu::core::compile</definition>
         <argsstring>(const Camera &amp;, const Size &amp;window_size)</argsstring>
         <name>compile</name>
-        <qualifiedname>eu::render::compile</qualifiedname>
+        <qualifiedname>eu::core::compile</qualifiedname>
         <param>
           <type>const Camera &amp;</type>
         </param>
@@ -757,14 +757,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/camera.h" line="64" column="16" declfile="libs/render/src/eu/render/camera.h" declline="64" declcolumn="16"/>
+        <location file="libs/core/src/eu/core/camera.h" line="68" column="16" declfile="libs/core/src/eu/core/camera.h" declline="68" declcolumn="16"/>
       </memberdef>
-      <memberdef kind="function" id="group__render_1ga883d2f846df7773f611674c3eb6427be" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="group__render_1gaf4df8ea3c3d15d907f4cf9f014cab61a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>CompiledCamera</type>
-        <definition>CompiledCamera eu::render::compile</definition>
+        <definition>CompiledCamera eu::core::compile</definition>
         <argsstring>(const OrthoCamera &amp;, const Size &amp;window_size)</argsstring>
         <name>compile</name>
-        <qualifiedname>eu::render::compile</qualifiedname>
+        <qualifiedname>eu::core::compile</qualifiedname>
         <param>
           <type>const OrthoCamera &amp;</type>
         </param>
@@ -779,14 +779,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/camera.h" line="67" column="16" declfile="libs/render/src/eu/render/camera.h" declline="67" declcolumn="16"/>
+        <location file="libs/core/src/eu/core/camera.h" line="71" column="16" declfile="libs/core/src/eu/core/camera.h" declline="71" declcolumn="16"/>
       </memberdef>
-      <memberdef kind="function" id="group__render_1ga4251ff9323bf6a869c634d6559de3f42" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="group__render_1ga27194f2a64ec77e4e108aae63bf6da8c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>v2</type>
-        <definition>v2 eu::render::screen_from_world</definition>
+        <definition>v2 eu::core::screen_from_world</definition>
         <argsstring>(const CompiledCamera &amp;cam, const v3 &amp;world_pos, const v2 &amp;resolution)</argsstring>
         <name>screen_from_world</name>
-        <qualifiedname>eu::render::screen_from_world</qualifiedname>
+        <qualifiedname>eu::core::screen_from_world</qualifiedname>
         <param>
           <type>const CompiledCamera &amp;</type>
           <declname>cam</declname>
@@ -806,12 +806,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/camera.h" line="71" column="4" declfile="libs/render/src/eu/render/camera.h" declline="71" declcolumn="4"/>
+        <location file="libs/core/src/eu/core/camera.h" line="75" column="4" declfile="libs/core/src/eu/core/camera.h" declline="75" declcolumn="4"/>
       </memberdef>
-      <memberdef kind="function" id="group__render_1ga6a8ef58e235dd04c1bb6c5848bff8ce9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="group__render_1gace91e1fc1410ed34729843441b95da78" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void eu::render::draw_frustum</definition>
-        <argsstring>(DebugRender *debug, const CompiledCamera &amp;camera, const Rgb &amp;color)</argsstring>
+        <argsstring>(DebugRender *debug, const core::CompiledCamera &amp;camera, const Rgb &amp;color)</argsstring>
         <name>draw_frustum</name>
         <qualifiedname>eu::render::draw_frustum</qualifiedname>
         <param>
@@ -819,7 +819,7 @@
           <declname>debug</declname>
         </param>
         <param>
-          <type>const CompiledCamera &amp;</type>
+          <type>const core::CompiledCamera &amp;</type>
           <declname>camera</declname>
         </param>
         <param>
@@ -832,7 +832,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/debug.h" line="30" column="6" declfile="libs/render/src/eu/render/debug.h" declline="30" declcolumn="6"/>
+        <location file="libs/render/src/eu/render/debug.h" line="34" column="6" declfile="libs/render/src/eu/render/debug.h" declline="34" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1ga750fd17d78e17bcaf8571acac0fc519b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>v3</type>
@@ -850,7 +850,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/material.h" line="95" column="4" declfile="libs/render/src/eu/render/material.h" declline="95" declcolumn="4"/>
+        <location file="libs/render/src/eu/render/material.h" line="99" column="4" declfile="libs/render/src/eu/render/material.h" declline="99" declcolumn="4"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1ga1070a5874bccc86531c3ad5f1fc1207b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>PostProcSetup</type>
@@ -1152,10 +1152,10 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/world.h" line="117" column="4" declfile="libs/render/src/eu/render/world.h" declline="117" declcolumn="4"/>
       </memberdef>
-      <memberdef kind="function" id="group__render_1gaf72cbecec8e96155ad5b06f8cfe8ff2e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="group__render_1gad39d2997b8b6d8d11bea7237ab2c6b58" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>m4</type>
         <definition>m4 eu::render::transform_from_billboard</definition>
-        <argsstring>(const v3 &amp;position, Billboarding billboarding, const CompiledCamera &amp;cc)</argsstring>
+        <argsstring>(const v3 &amp;position, Billboarding billboarding, const core::CompiledCamera &amp;cc)</argsstring>
         <name>transform_from_billboard</name>
         <qualifiedname>eu::render::transform_from_billboard</qualifiedname>
         <param>
@@ -1167,7 +1167,7 @@
           <declname>billboarding</declname>
         </param>
         <param>
-          <type>const CompiledCamera &amp;</type>
+          <type>const core::CompiledCamera &amp;</type>
           <declname>cc</declname>
         </param>
         <briefdescription>
@@ -1254,9 +1254,9 @@
         </inbodydescription>
         <location file="libs/render/src/eu/render/world.h" line="138" column="6" declfile="libs/render/src/eu/render/world.h" declline="138" declcolumn="6"/>
       </memberdef>
-      <memberdef kind="function" id="group__render_1gadd9fe4779c1c20e9cb4a7d044ba7f3f9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>CameraVectors</type>
-        <definition>CameraVectors eu::render::create_vectors</definition>
+      <memberdef kind="function" id="group__render_1ga117d46cd27773c2283a821e2304bc393" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>core::CameraVectors</type>
+        <definition>core::CameraVectors eu::render::create_vectors</definition>
         <argsstring>(const DirectionalLight &amp;p)</argsstring>
         <name>create_vectors</name>
         <qualifiedname>eu::render::create_vectors</qualifiedname>
@@ -1270,7 +1270,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/world.h" line="166" column="15" declfile="libs/render/src/eu/render/world.h" declline="166" declcolumn="15"/>
+        <location file="libs/render/src/eu/render/world.h" line="166" column="21" declfile="libs/render/src/eu/render/world.h" declline="166" declcolumn="21"/>
       </memberdef>
     </sectiondef>
     <briefdescription>

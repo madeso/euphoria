@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1core_1_1ViewportDef" kind="struct" language="C++" prot="public">
+    <compoundname>eu::core::ViewportDef</compoundname>
+    <includes refid="layer_8h" local="no">layer.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1core_1_1ViewportDef_1a37f4bae7f515872d2e0509614692c5de" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1Rect" kindref="compound">Rect</ref></type>
+        <definition>Rect eu::core::ViewportDef::screen_rect</definition>
+        <argsstring></argsstring>
+        <name>screen_rect</name>
+        <qualifiedname>eu::core::ViewportDef::screen_rect</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="44" column="14" bodyfile="libs/core/src/eu/core/layer.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1ViewportDef_1a1b1cbe86ce3056df816c870b6cd9ae9f" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float eu::core::ViewportDef::virtual_width</definition>
+        <argsstring></argsstring>
+        <name>virtual_width</name>
+        <qualifiedname>eu::core::ViewportDef::virtual_width</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="46" column="15" bodyfile="libs/core/src/eu/core/layer.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1ViewportDef_1ad121d5bbb3ff59250835571d4701c42a" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float eu::core::ViewportDef::virtual_height</definition>
+        <argsstring></argsstring>
+        <name>virtual_height</name>
+        <qualifiedname>eu::core::ViewportDef::virtual_height</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="47" column="15" bodyfile="libs/core/src/eu/core/layer.h" bodystart="47" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para><ref refid="structeu_1_1core_1_1Layer" kindref="compound">Layer</ref> is probably the struct that you need </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="2">
+        <label>eu::Rect</label>
+        <link refid="structeu_1_1Rect"/>
+      </node>
+      <node id="1">
+        <label>eu::core::ViewportDef</label>
+        <link refid="structeu_1_1core_1_1ViewportDef"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>screen_rect</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="libs/core/src/eu/core/layer.h" line="42" column="5" bodyfile="libs/core/src/eu/core/layer.h" bodystart="43" bodyend="48"/>
+    <listofallmembers>
+      <member refid="structeu_1_1core_1_1ViewportDef_1a37f4bae7f515872d2e0509614692c5de" prot="public" virt="non-virtual"><scope>eu::core::ViewportDef</scope><name>screen_rect</name></member>
+      <member refid="structeu_1_1core_1_1ViewportDef_1ad121d5bbb3ff59250835571d4701c42a" prot="public" virt="non-virtual"><scope>eu::core::ViewportDef</scope><name>virtual_height</name></member>
+      <member refid="structeu_1_1core_1_1ViewportDef_1a1b1cbe86ce3056df816c870b6cd9ae9f" prot="public" virt="non-virtual"><scope>eu::core::ViewportDef</scope><name>virtual_width</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

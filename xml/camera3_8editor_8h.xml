@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="camera3_8editor_8h" kind="file" language="C++">
+    <compoundname>camera3.editor.h</compoundname>
+    <includes local="no">memory</includes>
+    <includes local="no">optional</includes>
+    <includes refid="fpscontroller_8h" local="yes">eu/core/fpscontroller.h</includes>
+    <includes refid="mousebehaviour_8h" local="yes">eu/core/mousebehaviour.h</includes>
+    <includes refid="easing_8h" local="yes">eu/core/easing.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>libs/core/src/eu/core/camera3.editor.h</label>
+        <link refid="camera3_8editor_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>eu/core/easing.h</label>
+        <link refid="easing_8h"/>
+      </node>
+      <node id="4">
+        <label>eu/core/fpscontroller.h</label>
+        <link refid="fpscontroller_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>eu/core/key.h</label>
+        <link refid="key_8h"/>
+      </node>
+      <node id="7">
+        <label>eu/core/mousebehaviour.h</label>
+        <link refid="mousebehaviour_8h"/>
+      </node>
+      <node id="6">
+        <label>eu/core/sensitivity.h</label>
+        <link refid="sensitivity_8h"/>
+      </node>
+      <node id="2">
+        <label>memory</label>
+      </node>
+      <node id="3">
+        <label>optional</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="structeu_1_1core_1_1CameraFrame" prot="public">eu::core::CameraFrame</innerclass>
+    <innerclass refid="structeu_1_1core_1_1EditorCameraState3" prot="public">eu::core::EditorCameraState3</innerclass>
+    <innerclass refid="structeu_1_1core_1_1EditorCamera3" prot="public">eu::core::EditorCamera3</innerclass>
+    <innernamespace refid="namespaceeu">eu</innernamespace>
+    <innernamespace refid="namespaceeu_1_1core">eu::core</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/core/src/eu/core/camera3.editor.h"/>
+  </compounddef>
+</doxygen>

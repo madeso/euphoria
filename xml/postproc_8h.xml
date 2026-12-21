@@ -73,6 +73,7 @@
     <innerclass refid="structeu_1_1render_1_1FactorEffect" prot="public">eu::render::FactorEffect</innerclass>
     <innerclass refid="structeu_1_1render_1_1EffectStack" prot="public">eu::render::EffectStack</innerclass>
     <innernamespace refid="namespaceeu">eu</innernamespace>
+    <innernamespace refid="namespaceeu_1_1core">eu::core</innernamespace>
     <innernamespace refid="namespaceeu_1_1imgui">eu::imgui</innernamespace>
     <innernamespace refid="namespaceeu_1_1render">eu::render</innernamespace>
     <briefdescription>

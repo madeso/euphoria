@@ -2,17 +2,17 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="structeu_1_1render_1_1RenderLayer3" kind="struct" language="C++" prot="public">
     <compoundname>eu::render::RenderLayer3</compoundname>
-    <basecompoundref refid="structeu_1_1render_1_1Layer" prot="public" virt="non-virtual">eu::render::Layer</basecompoundref>
+    <basecompoundref refid="structeu_1_1core_1_1Layer" prot="public" virt="non-virtual">eu::core::Layer</basecompoundref>
     <includes refid="canvas_8h" local="no">canvas.h</includes>
     <sectiondef kind="public-func">
-      <memberdef kind="function" id="structeu_1_1render_1_1RenderLayer3_1a9fd528a4e8e93daab05c38ad73a0d958" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="structeu_1_1render_1_1RenderLayer3_1a1be4613b3215dfaf9b888baeaf8cb012" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>eu::render::RenderLayer3::RenderLayer3</definition>
-        <argsstring>(const Layer &amp;l)</argsstring>
+        <argsstring>(const core::Layer &amp;l)</argsstring>
         <name>RenderLayer3</name>
         <qualifiedname>eu::render::RenderLayer3::RenderLayer3</qualifiedname>
         <param>
-          <type>const <ref refid="structeu_1_1render_1_1Layer" kindref="compound">Layer</ref> &amp;</type>
+          <type>const <ref refid="structeu_1_1core_1_1Layer" kindref="compound">core::Layer</ref> &amp;</type>
           <declname>l</declname>
         </param>
         <briefdescription>
@@ -21,7 +21,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/render/src/eu/render/canvas.h" line="117" column="5"/>
+        <location file="libs/render/src/eu/render/canvas.h" line="107" column="5"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -30,8 +30,8 @@
     </detaileddescription>
     <inheritancegraph>
       <node id="2">
-        <label>eu::render::Layer</label>
-        <link refid="structeu_1_1render_1_1Layer"/>
+        <label>eu::core::Layer</label>
+        <link refid="structeu_1_1core_1_1Layer"/>
       </node>
       <node id="1">
         <label>eu::render::RenderLayer3</label>
@@ -46,8 +46,8 @@
         <link refid="structeu_1_1Rect"/>
       </node>
       <node id="2">
-        <label>eu::render::Layer</label>
-        <link refid="structeu_1_1render_1_1Layer"/>
+        <label>eu::core::Layer</label>
+        <link refid="structeu_1_1core_1_1Layer"/>
         <childnode refid="3" relation="usage">
           <edgelabel>screen</edgelabel>
           <edgelabel>viewport_aabb_in_worldspace</edgelabel>
@@ -60,12 +60,12 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="libs/render/src/eu/render/canvas.h" line="115" column="1" bodyfile="libs/render/src/eu/render/canvas.h" bodystart="116" bodyend="118"/>
+    <location file="libs/render/src/eu/render/canvas.h" line="105" column="1" bodyfile="libs/render/src/eu/render/canvas.h" bodystart="106" bodyend="108"/>
     <listofallmembers>
-      <member refid="structeu_1_1render_1_1Layer_1aeb8b243abd94f3b72e4fbc8169bf52b2" prot="public" virt="non-virtual"><scope>eu::render::RenderLayer3</scope><name>mouse_to_world</name></member>
-      <member refid="structeu_1_1render_1_1RenderLayer3_1a9fd528a4e8e93daab05c38ad73a0d958" prot="public" virt="non-virtual"><scope>eu::render::RenderLayer3</scope><name>RenderLayer3</name></member>
-      <member refid="structeu_1_1render_1_1Layer_1a43998af14c83059bc86fda1d01b0b7f5" prot="public" virt="non-virtual"><scope>eu::render::RenderLayer3</scope><name>screen</name></member>
-      <member refid="structeu_1_1render_1_1Layer_1a7c89993da5c98c4c33005592aa910ecf" prot="public" virt="non-virtual"><scope>eu::render::RenderLayer3</scope><name>viewport_aabb_in_worldspace</name></member>
+      <member refid="structeu_1_1core_1_1Layer_1ac750829d9d70dccbc7207352681ab560" prot="public" virt="non-virtual"><scope>eu::render::RenderLayer3</scope><name>mouse_to_world</name></member>
+      <member refid="structeu_1_1render_1_1RenderLayer3_1a1be4613b3215dfaf9b888baeaf8cb012" prot="public" virt="non-virtual"><scope>eu::render::RenderLayer3</scope><name>RenderLayer3</name></member>
+      <member refid="structeu_1_1core_1_1Layer_1ab896755d7d1b71c16728d9d907d3ea49" prot="public" virt="non-virtual"><scope>eu::render::RenderLayer3</scope><name>screen</name></member>
+      <member refid="structeu_1_1core_1_1Layer_1ac03c43c338681627f7aa4dade757031d" prot="public" virt="non-virtual"><scope>eu::render::RenderLayer3</scope><name>viewport_aabb_in_worldspace</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

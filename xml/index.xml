@@ -151,23 +151,28 @@
     <member refid="structeu_1_1render_1_1BurHorizontalProvider_1ad02f52cde2ab2603ae07b80399364031" kind="function"><name>BurHorizontalProvider</name></member>
     <member refid="structeu_1_1render_1_1BurHorizontalProvider_1a2ff2339a133c9ac84cb261c90f6fb45c" kind="function"><name>use_shader</name></member>
   </compound>
-  <compound refid="structeu_1_1render_1_1Camera" kind="struct"><name>eu::render::Camera</name>
-    <member refid="structeu_1_1render_1_1Camera_1acd91179ecb52f18d97170474d14dfad2" kind="variable"><name>fov</name></member>
-    <member refid="structeu_1_1render_1_1Camera_1a35cbe89b5a82e7c74a81747fefa57777" kind="variable"><name>near</name></member>
-    <member refid="structeu_1_1render_1_1Camera_1a8c48a5851ffe121998374838518ce4eb" kind="variable"><name>far</name></member>
-    <member refid="structeu_1_1render_1_1Camera_1a7584dbfc385ff40c55bbc8361ef14ffe" kind="variable"><name>world_from_view</name></member>
+  <compound refid="structeu_1_1core_1_1Camera" kind="struct"><name>eu::core::Camera</name>
+    <member refid="structeu_1_1core_1_1Camera_1a9901e4aa8badc2c79cc8abba449d8e49" kind="variable"><name>fov</name></member>
+    <member refid="structeu_1_1core_1_1Camera_1a371e2add817bc7e67556b9ee750bf3dc" kind="variable"><name>near</name></member>
+    <member refid="structeu_1_1core_1_1Camera_1a46cb9c536a84f6aedaadc720e57329ac" kind="variable"><name>far</name></member>
+    <member refid="structeu_1_1core_1_1Camera_1a6b047d4d48342118b9bd48475586892f" kind="variable"><name>world_from_view</name></member>
+  </compound>
+  <compound refid="structeu_1_1core_1_1CameraFrame" kind="struct"><name>eu::core::CameraFrame</name>
+    <member refid="structeu_1_1core_1_1CameraFrame_1a73357cc40c48fd9d4fcd0b645131233b" kind="variable"><name>rotation_angle</name></member>
+    <member refid="structeu_1_1core_1_1CameraFrame_1a1999f9e1e8306dfe2179c147b3b6caf7" kind="variable"><name>look_angle</name></member>
+    <member refid="structeu_1_1core_1_1CameraFrame_1af86a5b4012998744f2a5da5045704ccf" kind="variable"><name>position</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1CameraUniformBuffer" kind="struct"><name>eu::render::CameraUniformBuffer</name>
     <member refid="structeu_1_1render_1_1CameraUniformBuffer_1a15c8ef6c8c0d5fa84ff510878da48438" kind="variable"><name>setup</name></member>
     <member refid="structeu_1_1render_1_1CameraUniformBuffer_1aae7410a80cc610d8cec45e5cfd937b62" kind="variable"><name>clip_from_view_uni</name></member>
     <member refid="structeu_1_1render_1_1CameraUniformBuffer_1aade14b2755d9c86bec08e7bb73186d8b" kind="variable"><name>view_from_world_uni</name></member>
     <member refid="structeu_1_1render_1_1CameraUniformBuffer_1a4b72239dfa619d2c1c81aee3d88cf2aa" kind="variable"><name>buffer</name></member>
-    <member refid="structeu_1_1render_1_1CameraUniformBuffer_1ae99f0cd6ddffb36a958e7a1ce1ac960a" kind="function"><name>set_props</name></member>
+    <member refid="structeu_1_1render_1_1CameraUniformBuffer_1a8247736d0a46d41ae9b04072fec3e59f" kind="function"><name>set_props</name></member>
   </compound>
-  <compound refid="structeu_1_1render_1_1CameraVectors" kind="struct"><name>eu::render::CameraVectors</name>
-    <member refid="structeu_1_1render_1_1CameraVectors_1a3c9e9e9d6a3b38e2b60667224b693e31" kind="variable"><name>front</name></member>
-    <member refid="structeu_1_1render_1_1CameraVectors_1aec5ac0cba06676ef06fad8085fd925a4" kind="variable"><name>right</name></member>
-    <member refid="structeu_1_1render_1_1CameraVectors_1a7c2632b445792e9b0778e9e95e5cd5a5" kind="variable"><name>up</name></member>
+  <compound refid="structeu_1_1core_1_1CameraVectors" kind="struct"><name>eu::core::CameraVectors</name>
+    <member refid="structeu_1_1core_1_1CameraVectors_1a65f224d865e70195c79d99d0256e5833" kind="variable"><name>front</name></member>
+    <member refid="structeu_1_1core_1_1CameraVectors_1a835f9a211779ac7c5b0ccfbb1b07519e" kind="variable"><name>right</name></member>
+    <member refid="structeu_1_1core_1_1CameraVectors_1a3c7113eb709f703c380f751e7007fde9" kind="variable"><name>up</name></member>
   </compound>
   <compound refid="structeu_1_1core_1_1CollisionFace" kind="struct"><name>eu::core::CollisionFace</name>
     <member refid="structeu_1_1core_1_1CollisionFace_1a68612f2cbea1913daa4306665a52a416" kind="variable"><name>x</name></member>
@@ -185,11 +190,13 @@
     <member refid="structeu_1_1Color_1a663b595718889e0cc1a263c4f99520c6" kind="variable"><name>alpha</name></member>
     <member refid="structeu_1_1Color_1a7be0a5394af231dca098d154232ef430" kind="function"><name>Color</name></member>
   </compound>
-  <compound refid="structeu_1_1render_1_1CompiledCamera" kind="struct"><name>eu::render::CompiledCamera</name>
-    <member refid="structeu_1_1render_1_1CompiledCamera_1a8c1cd7ed96b49790112ab7ccce705aed" kind="variable"><name>clip_from_view</name></member>
-    <member refid="structeu_1_1render_1_1CompiledCamera_1ad9db74f17eb4fc7d59ab4f7f079bc76e" kind="variable"><name>view_from_world</name></member>
-    <member refid="structeu_1_1render_1_1CompiledCamera_1a677e20bd80a1015e7a41c8be6808d2cf" kind="variable"><name>position</name></member>
-    <member refid="structeu_1_1render_1_1CompiledCamera_1aa48b5f22991d392533dc06eb72ea2ee2" kind="variable"><name>in</name></member>
+  <compound refid="structeu_1_1core_1_1CompiledCamera" kind="struct"><name>eu::core::CompiledCamera</name>
+    <member refid="structeu_1_1core_1_1CompiledCamera_1a0b54fbc8dbe22f6ce39c541d01f93c49" kind="variable"><name>clip_from_view</name></member>
+    <member refid="structeu_1_1core_1_1CompiledCamera_1aaf375086da4ea79343ae7e54f1cc294e" kind="variable"><name>view_from_world</name></member>
+    <member refid="structeu_1_1core_1_1CompiledCamera_1a1c3b868304942f7cbc3497f7b9daf8f0" kind="variable"><name>clip_from_world</name></member>
+    <member refid="structeu_1_1core_1_1CompiledCamera_1aad29a7512d10c47317a6b14258acab3e" kind="variable"><name>world_from_clip</name></member>
+    <member refid="structeu_1_1core_1_1CompiledCamera_1ae2362c0a1e4b8ec9ea99511334a26831" kind="variable"><name>position</name></member>
+    <member refid="structeu_1_1core_1_1CompiledCamera_1a690a8a87d9b003b9f01e6c39c399e3ff" kind="variable"><name>in</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1CompiledGeom" kind="struct"><name>eu::render::CompiledGeom</name>
     <member refid="structeu_1_1render_1_1CompiledGeom_1af3ea6b0bba6865b848192d263584855c" kind="variable"><name>vbo</name></member>
@@ -231,7 +238,7 @@
     <member refid="structeu_1_1render_1_1CompiledMaterial_1a411b9b43d0f30d70df3ff49670dbbfa0" kind="function"><name>operator=</name></member>
     <member refid="structeu_1_1render_1_1CompiledMaterial_1aabf944921d1f990e4e952399d2a892ef" kind="function"><name>operator=</name></member>
     <member refid="structeu_1_1render_1_1CompiledMaterial_1afec178df7d23558c8837eeec3d638961" kind="function"><name>use_shader</name></member>
-    <member refid="structeu_1_1render_1_1CompiledMaterial_1ab4d3edb9b4e6c867c1e6d7a4079b8be0" kind="function"><name>set_uniforms</name></member>
+    <member refid="structeu_1_1render_1_1CompiledMaterial_1aeba32aa5e29120b558d1a30c53ea7274" kind="function"><name>set_uniforms</name></member>
     <member refid="structeu_1_1render_1_1CompiledMaterial_1a8db10f7666b0f1aa6c0d9b355b25bbd5" kind="function"><name>bind_textures</name></member>
     <member refid="structeu_1_1render_1_1CompiledMaterial_1affa65bd79daa45a5000a30ef2368f013" kind="function"><name>apply_lights</name></member>
     <member refid="structeu_1_1render_1_1CompiledMaterial_1aed3b15497f1e6bd6a1eca1e1ca838290" kind="function"><name>is_transparent</name></member>
@@ -298,7 +305,7 @@
     <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a68dd8e307d6913da8aac9100b8e56468" kind="variable"><name>emissive</name></member>
     <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1ae717fd430ba9199f83c384d4ffffe5fc" kind="function"><name>DefaultCompiledMaterial</name></member>
     <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a3c8265f5b5643612c2a5ab6d74a8a576" kind="function"><name>use_shader</name></member>
-    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a8d4fa58f841ff2fddd1bcc012f012194" kind="function"><name>set_uniforms</name></member>
+    <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1ab29e82fdc304fc7292b72ccc7dc39ec0" kind="function"><name>set_uniforms</name></member>
     <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a4aea745f5689086db78555e5287fb67c" kind="function"><name>bind_textures</name></member>
     <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a4a39062fe38189650ad945eda47dcc20" kind="function"><name>apply_lights</name></member>
     <member refid="structeu_1_1render_1_1DefaultCompiledMaterial_1a2843768ae21a9440f0e4c4291ab89b3c" kind="function"><name>is_transparent</name></member>
@@ -383,6 +390,55 @@
     <member refid="structeu_1_1render_1_1DrawableText_1a282f3140f1bb8f119df4d1abe6ca3288" kind="function"><name>get_extents</name></member>
     <member refid="structeu_1_1render_1_1DrawableText_1af79f4bad6a049db2e0acb5f23df1ddb0" kind="function"><name>compile</name></member>
   </compound>
+  <compound refid="structeu_1_1core_1_1EditorCamera3" kind="struct"><name>eu::core::EditorCamera3</name>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1aeff2d504f95471fdb1a890cd3fcc8f01" kind="variable"><name>max_stored_index</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a58e470f5b1da967cd1229afb4c3050bb" kind="variable"><name>style</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1abe9c124eca97f39f9f6e94ba3b11d7db" kind="variable"><name>fps</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a3cc2a7ef96247922d89c2e0fe0000c31" kind="variable"><name>zoom_percent</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1ad91478fb0ac5782b28e068cab104d556" kind="variable"><name>max_zoom_change</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1ac6c07b90f4cb23ffb84dc5c0ae512f96" kind="variable"><name>animate_camera</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1af1ab4ff2220a053438c25dbbd34b5a82" kind="variable"><name>camera_lerp_time</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a1e826e0aa43f89b1370f27f128414c93" kind="variable"><name>scroll_in_orbit</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a32b298ae617aafd52b578eca472d6886" kind="variable"><name>lerp_function</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1ae9e48b6eecb504381dff5b9d1a4ddb9a" kind="variable"><name>state</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1afb888782b89afdc8ab735fcc0612b302" kind="variable"><name>next_state</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1ac4f63c8f46e145ed652a551563d369de" kind="variable"><name>stored_cameras</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a14d44855905e2a105e17f5da62bfdf6b" kind="function"><name>EditorCamera3</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a38ea8558d72462d1b642bfebb4f3aa4e" kind="function"><name>~EditorCamera3</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1afa4528052e13829be0bd04e0b032f6c0" kind="function"><name>EditorCamera3</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a0aa7d66afe399d07caf312b8cbb21873" kind="function"><name>operator=</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a023b05371d64f4e3df22d67552e403f9" kind="function"><name>EditorCamera3</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1aa981e3026148377779bd0bbf226486bc" kind="function"><name>operator=</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a00d39ac1e666942e53aefe22764098ad" kind="function"><name>update</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1aaff409c4d14716ee01a9fa13d98848cf" kind="function"><name>on_mouse_move</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a1dbc31a49890bd4b0d156024d885268b" kind="function"><name>on_scroll</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a511c426a4ee2cbff3564218abeb905d7" kind="function"><name>on_key</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1af759d12dadaad085247be702f34bef46" kind="function"><name>on_camera_start</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a8a38364f3ab185d112d85653d83c65cd" kind="function"><name>on_camera_stop</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a92b75bb9ac576c79fd4e74dc24b4ec2b" kind="function"><name>toggle_camera_orbit</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1ad0e9831b46066fa9c6bb6b72a66e3c0e" kind="function"><name>save_camera</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a98ba629bedcafaf8a5ff483c0e1e829c" kind="function"><name>load_camera</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1ac31cab267acd81a85ce85f2b0703698e" kind="function"><name>focus</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a8adc8af84af2269aac0daf98a80a4023" kind="function"><name>apply_frame</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a7e933b230f2f0dcb85129d8d3cd27d37" kind="function"><name>get_mouse</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a8d7fc508eaa52a780287a5deeee97d1d" kind="function"><name>is_camera_orbit</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1a1cd551f1a81d49f8c84f468883def994" kind="function"><name>raycast</name></member>
+  </compound>
+  <compound refid="structeu_1_1core_1_1EditorCameraState3" kind="struct"><name>eu::core::EditorCameraState3</name>
+    <member refid="structeu_1_1core_1_1EditorCameraState3_1a1fcb7cc4d50008706068b908e1432ba3" kind="function"><name>EditorCameraState3</name></member>
+    <member refid="structeu_1_1core_1_1EditorCameraState3_1a74ff3d788ff4620c64029e9557e35cde" kind="function"><name>~EditorCameraState3</name></member>
+    <member refid="structeu_1_1core_1_1EditorCameraState3_1a9ce4c4a214574138bf1d11ddd66505ff" kind="function"><name>EditorCameraState3</name></member>
+    <member refid="structeu_1_1core_1_1EditorCameraState3_1a8932044b916b45384a697dbcab64a930" kind="function"><name>EditorCameraState3</name></member>
+    <member refid="structeu_1_1core_1_1EditorCameraState3_1a660c2d06dc303add4699d83a9182f4be" kind="function"><name>operator=</name></member>
+    <member refid="structeu_1_1core_1_1EditorCameraState3_1ab754a2026811a11860fcd2041c93e58e" kind="function"><name>operator=</name></member>
+    <member refid="structeu_1_1core_1_1EditorCameraState3_1a17bb1f2ee38eb59366795bf092ebdd21" kind="function"><name>on_mouse_move</name></member>
+    <member refid="structeu_1_1core_1_1EditorCameraState3_1a9fd7c3aef11c71610cec739a4b901d2f" kind="function"><name>on_key</name></member>
+    <member refid="structeu_1_1core_1_1EditorCameraState3_1a0ce3f0a6f6831c57da6a0976d4bbac5c" kind="function"><name>update</name></member>
+    <member refid="structeu_1_1core_1_1EditorCameraState3_1a713c02a6d6c27cfc0b723b48c9cb180b" kind="function"><name>on_scroll</name></member>
+    <member refid="structeu_1_1core_1_1EditorCameraState3_1a0767d8129dcafed9eda77652c806f681" kind="function"><name>on_camera_start</name></member>
+    <member refid="structeu_1_1core_1_1EditorCameraState3_1a35994c32b0ec187d735480223ab81e1e" kind="function"><name>on_camera_stop</name></member>
+    <member refid="structeu_1_1core_1_1EditorCameraState3_1a660e3db62cd9cf78e21f664d8906448c" kind="function"><name>get_mouse</name></member>
+  </compound>
   <compound refid="structeu_1_1render_1_1Effect" kind="struct"><name>eu::render::Effect</name>
     <member refid="structeu_1_1render_1_1Effect_1a9baaf22c08590fd87da53ccb29ff2dcd" kind="friend"><name>EffectStack</name></member>
     <member refid="structeu_1_1render_1_1Effect_1a3a08e2bfa589c5df80c6709a6a07c630" kind="variable"><name>is_enabled</name></member>
@@ -460,6 +516,32 @@
     <member refid="structeu_1_1render_1_1FloatSliderShaderProp_1ae634396b9a9ae29d05c97f8bc351b3bb" kind="function"><name>FloatSliderShaderProp</name></member>
     <member refid="structeu_1_1render_1_1FloatSliderShaderProp_1a917136553a660a39021001b3c39fb9dc" kind="function"><name>use</name></member>
     <member refid="structeu_1_1render_1_1FloatSliderShaderProp_1a0e697acb7bec28e65ba608bcc482ab1f" kind="function"><name>gui</name></member>
+  </compound>
+  <compound refid="structeu_1_1core_1_1FpsController" kind="struct"><name>eu::core::FpsController</name>
+    <member refid="structeu_1_1core_1_1FpsController_1a02e601cb2be3f028110c50ac20aaac75" kind="variable"><name>rotation_angle</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a1a7673084ccd0b279bad391c76845d38" kind="variable"><name>look_angle</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1ad8f25beeada19b29d1a8226570303699" kind="variable"><name>is_left_down</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1af992281e57622f8c1aaf5d269a209978" kind="variable"><name>is_right_down</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1ac45338cd70b19f066b2664ebf94112a9" kind="variable"><name>is_forward_down</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a15552310a4eae8ba02b8e7e3be4a15fe" kind="variable"><name>is_backward_down</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a0d34577d507749873a88de5488e7c056" kind="variable"><name>is_up_down</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a6abf0ecd99467df419cc5e92ffb9b720" kind="variable"><name>is_down_down</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a10d125d50ee5fac8eb23499362e01947" kind="variable"><name>position</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a125672f35ef5b967af52d676e5bf818e" kind="variable"><name>move_speed</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a38a18dec70d87f0ef68b5d0ba6f19ce3" kind="variable"><name>look_sensitivity</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a3b05c2f4b4470a864cce019f11d3f1af" kind="function"><name>FpsController</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a0a1fe2e4efc87113d98d0019551f40c9" kind="function"><name>look</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a9a0d4aa59ef6924564c2957caf6047b4" kind="function"><name>move_left</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a8bcf023c90ccb0eb3a0beb98c4403ad1" kind="function"><name>move_right</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a4f816e2ba726ffefd12d0d3e55241699" kind="function"><name>move_forward</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a8cc2f920d075d7b8cc8a619c2ee8e98b" kind="function"><name>move_backward</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1ae020d3369e63b124e068eb7d19683b80" kind="function"><name>move_up</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a281df754baaedb9781a7fea46370696c" kind="function"><name>move_down</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a98680ead6f3aff3d0e31559e41dc2adf" kind="function"><name>on_key</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1aa27e3e2b52e4d59906aaad5e627c9a4c" kind="function"><name>update</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a9c8f65ffe846c8e4e44934facfb2a51f" kind="function"><name>look_in_direction</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a2e3c79b30a6e716956674d67ed155b78" kind="function"><name>get_rotation</name></member>
+    <member refid="structeu_1_1core_1_1FpsController_1a5cde3d7c0aedf4834959223e163e5ab7" kind="function"><name>calc_rotation</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1FrameBuffer" kind="struct"><name>eu::render::FrameBuffer</name>
     <member refid="structeu_1_1render_1_1FrameBuffer_1a8dcaf7e7c4de65a365610d6aacccd320" kind="variable"><name>size</name></member>
@@ -611,8 +693,8 @@
     <member refid="structeu_1_1imgui_1_1ImTweak_1a44f08bbca41db9faab51f736c0755702" kind="function"><name>get_bool</name></member>
     <member refid="structeu_1_1imgui_1_1ImTweak_1a3263178a0cdaa4d28bb876e81946a583" kind="function"><name>draw</name></member>
   </compound>
-  <compound refid="structeu_1_1render_1_1InputCommand" kind="struct"><name>eu::render::InputCommand</name>
-    <member refid="structeu_1_1render_1_1InputCommand_1af5e83da22fe90615b2915486a5b95769" kind="variable"><name>size</name></member>
+  <compound refid="structeu_1_1core_1_1InputCommand" kind="struct"><name>eu::core::InputCommand</name>
+    <member refid="structeu_1_1core_1_1InputCommand_1a60295d9c020e880fd6a134f7b7a6b886" kind="variable"><name>size</name></member>
   </compound>
   <compound refid="structeu_1_1core_1_1InstanceProp" kind="struct"><name>eu::core::InstanceProp</name>
     <member refid="structeu_1_1core_1_1InstanceProp_1a029d2ebc77a302561d6eea0685f1c1ad" kind="variable"><name>type</name></member>
@@ -622,20 +704,20 @@
     <member refid="structeu_1_1mrgui_1_1KeyboardInput_1aae48a76f9df19c3c875ae4908c92d9b8" kind="variable"><name>key</name></member>
     <member refid="structeu_1_1mrgui_1_1KeyboardInput_1a304698b3cf827fa074c3a70e90ec82d8" kind="variable"><name>mod</name></member>
   </compound>
-  <compound refid="structeu_1_1render_1_1Layer" kind="struct"><name>eu::render::Layer</name>
-    <member refid="structeu_1_1render_1_1Layer_1a7c89993da5c98c4c33005592aa910ecf" kind="variable"><name>viewport_aabb_in_worldspace</name></member>
-    <member refid="structeu_1_1render_1_1Layer_1a43998af14c83059bc86fda1d01b0b7f5" kind="variable"><name>screen</name></member>
-    <member refid="structeu_1_1render_1_1Layer_1aeb8b243abd94f3b72e4fbc8169bf52b2" kind="function"><name>mouse_to_world</name></member>
+  <compound refid="structeu_1_1core_1_1Layer" kind="struct"><name>eu::core::Layer</name>
+    <member refid="structeu_1_1core_1_1Layer_1ac03c43c338681627f7aa4dade757031d" kind="variable"><name>viewport_aabb_in_worldspace</name></member>
+    <member refid="structeu_1_1core_1_1Layer_1ab896755d7d1b71c16728d9d907d3ea49" kind="variable"><name>screen</name></member>
+    <member refid="structeu_1_1core_1_1Layer_1ac750829d9d70dccbc7207352681ab560" kind="function"><name>mouse_to_world</name></member>
   </compound>
-  <compound refid="structeu_1_1render_1_1LayoutData" kind="struct"><name>eu::render::LayoutData</name>
-    <member refid="structeu_1_1render_1_1LayoutData_1ad0b52c3b517546100f82ff37eb54e3f7" kind="variable"><name>style</name></member>
-    <member refid="structeu_1_1render_1_1LayoutData_1ab6fe7c5e6f3f4e52ac7ed071030b670c" kind="variable"><name>requested_width</name></member>
-    <member refid="structeu_1_1render_1_1LayoutData_1a13dfc13f9f0d79c02738c5a17f201632" kind="variable"><name>requested_height</name></member>
+  <compound refid="structeu_1_1core_1_1LayoutData" kind="struct"><name>eu::core::LayoutData</name>
+    <member refid="structeu_1_1core_1_1LayoutData_1a44a40f8cbc4dd0dca947036054f330fb" kind="variable"><name>style</name></member>
+    <member refid="structeu_1_1core_1_1LayoutData_1a4481011401c2af4fd2677a618467d952" kind="variable"><name>requested_width</name></member>
+    <member refid="structeu_1_1core_1_1LayoutData_1a8bc18dd315a329771912021efb15c5d9" kind="variable"><name>requested_height</name></member>
   </compound>
-  <compound refid="structeu_1_1render_1_1LerpData" kind="struct"><name>eu::render::LerpData</name>
-    <member refid="structeu_1_1render_1_1LerpData_1a7af6514c73c7f834210fce43be3e67d6" kind="variable"><name>lhs</name></member>
-    <member refid="structeu_1_1render_1_1LerpData_1a5b399e3ab7c9e814cf4d5f880bca4f02" kind="variable"><name>rhs</name></member>
-    <member refid="structeu_1_1render_1_1LerpData_1aa98e17a636894185b4f4adc5d4f7c431" kind="variable"><name>t</name></member>
+  <compound refid="structeu_1_1core_1_1LerpData" kind="struct"><name>eu::core::LerpData</name>
+    <member refid="structeu_1_1core_1_1LerpData_1adca69137ec1ae5f47be9344fa1dad83b" kind="variable"><name>lhs</name></member>
+    <member refid="structeu_1_1core_1_1LerpData_1aa5321a815ec5e90fa30db9857bd6ca80" kind="variable"><name>rhs</name></member>
+    <member refid="structeu_1_1core_1_1LerpData_1aec1e13e5df32e0981f1c469f3e8e0e85" kind="variable"><name>t</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1Lights" kind="struct"><name>eu::render::Lights</name>
     <member refid="structeu_1_1render_1_1Lights_1ae63e1b1cd7265bdc31b08c195b54d5a5" kind="variable"><name>ambient_color</name></member>
@@ -674,7 +756,7 @@
     <member refid="structeu_1_1render_1_1LineDrawer_1a6fab85f82a70203fe6c95a2e013f1913" kind="function"><name>operator=</name></member>
     <member refid="structeu_1_1render_1_1LineDrawer_1a211e4b92efc8c9141e5a000f7b643648" kind="function"><name>LineDrawer</name></member>
     <member refid="structeu_1_1render_1_1LineDrawer_1a5c284d44f856d72038b690fbfacb7634" kind="function"><name>operator=</name></member>
-    <member refid="structeu_1_1render_1_1LineDrawer_1a274def93023e3d7070483a43c4e37e10" kind="function"><name>set_camera</name></member>
+    <member refid="structeu_1_1render_1_1LineDrawer_1ac8ab0ee7111eb114b84a7936da5e4af0" kind="function"><name>set_camera</name></member>
     <member refid="structeu_1_1render_1_1LineDrawer_1acd51d1f4aae0a5aafcf3813d9c9d000d" kind="function"><name>set_line_to_dash</name></member>
     <member refid="structeu_1_1render_1_1LineDrawer_1afe9ce6548fb4575b34e4aec95401c22e" kind="function"><name>set_line_to_solid</name></member>
     <member refid="structeu_1_1render_1_1LineDrawer_1ae4471dffba379f5eb8fcec3718a3532b" kind="function"><name>line</name></member>
@@ -959,12 +1041,12 @@
     <member refid="structeu_1_1OkLch_1af984be5ef77455cb59a8682f12e363a8" kind="variable"><name>c</name></member>
     <member refid="structeu_1_1OkLch_1a6c4d87185ea1b1569bedda0e22f6f339" kind="variable"><name>h</name></member>
   </compound>
-  <compound refid="structeu_1_1render_1_1OrthoCamera" kind="struct"><name>eu::render::OrthoCamera</name>
-    <member refid="structeu_1_1render_1_1OrthoCamera_1a449855d55b053e7af2d877e8a36dbc90" kind="variable"><name>size</name></member>
-    <member refid="structeu_1_1render_1_1OrthoCamera_1a339751b8a7ad82f6e2b1382525ba38ac" kind="variable"><name>near</name></member>
-    <member refid="structeu_1_1render_1_1OrthoCamera_1a1d8b5f9c4ca71ffd13793e40e5e55406" kind="variable"><name>far</name></member>
-    <member refid="structeu_1_1render_1_1OrthoCamera_1a5768e451c806dad8d524304248cd311b" kind="variable"><name>position</name></member>
-    <member refid="structeu_1_1render_1_1OrthoCamera_1aa5441d5633574bf246a916a1308bb0de" kind="variable"><name>rotation</name></member>
+  <compound refid="structeu_1_1core_1_1OrthoCamera" kind="struct"><name>eu::core::OrthoCamera</name>
+    <member refid="structeu_1_1core_1_1OrthoCamera_1a38c95c930ea94f36e1b4305743edac0c" kind="variable"><name>size</name></member>
+    <member refid="structeu_1_1core_1_1OrthoCamera_1a4c0fa1da8cd84c13ba50658c40b9e2af" kind="variable"><name>near</name></member>
+    <member refid="structeu_1_1core_1_1OrthoCamera_1a1e0571d4d163fa0b36061124e38bab57" kind="variable"><name>far</name></member>
+    <member refid="structeu_1_1core_1_1OrthoCamera_1a451058e9ee0935c54b527658dae62ba4" kind="variable"><name>position</name></member>
+    <member refid="structeu_1_1core_1_1OrthoCamera_1ab0cd5012dde190ec4953c4470b659ad6" kind="variable"><name>rotation</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1PingPongBlurShader" kind="struct"><name>eu::render::PingPongBlurShader</name>
     <member refid="structeu_1_1render_1_1PingPongBlurShader_1a947750373b3f545626520fbdc89f7e76" kind="variable"><name>shader</name></member>
@@ -997,7 +1079,7 @@
     <member refid="structeu_1_1render_1_1PostProcArg_1a996b104e553d746ea3b2c3620ec90fb7" kind="variable"><name>world</name></member>
     <member refid="structeu_1_1render_1_1PostProcArg_1a7bb5a8b752af2a98b01af7f38302d00e" kind="variable"><name>window_size</name></member>
     <member refid="structeu_1_1render_1_1PostProcArg_1a35e1e140d3fbb42e82e9760904ef019d" kind="variable"><name>final_rect</name></member>
-    <member refid="structeu_1_1render_1_1PostProcArg_1ad657592510232f09cc22537c48306793" kind="variable"><name>camera</name></member>
+    <member refid="structeu_1_1render_1_1PostProcArg_1a5df89f4e2a22e591a0ba5ba940336538" kind="variable"><name>camera</name></member>
     <member refid="structeu_1_1render_1_1PostProcArg_1afa2f789336e85a43f64cc496adfd0db5" kind="variable"><name>renderer</name></member>
   </compound>
   <compound refid="structeu_1_1imgui_1_1PropTable" kind="struct"><name>eu::imgui::PropTable</name>
@@ -1054,6 +1136,7 @@
     <member refid="structeu_1_1Q_1ace0d24d75aba71d2ac882167e13ec69a" kind="function"><name>get_local_left</name></member>
     <member refid="structeu_1_1Q_1a0f45561d12959099fd8f1835de33b01c" kind="function"><name>get_local_up</name></member>
     <member refid="structeu_1_1Q_1abac216f44639cd93359eb94cf9df7133" kind="function"><name>get_local_down</name></member>
+    <member refid="structeu_1_1Q_1a9e60757587de59da3187cefe903a5b31" kind="function"><name>get_local_rui</name></member>
     <member refid="structeu_1_1Q_1a0d598e8d983468dd130394a0fcab90fa" kind="function"><name>operator*=</name></member>
     <member refid="structeu_1_1Q_1a5157e607b25efe618c69117897b19daa" kind="function"><name>operator*=</name></member>
     <member refid="structeu_1_1Q_1a86df0f893641b6f730433fa5e0c2ab5d" kind="function"><name>From</name></member>
@@ -1164,8 +1247,8 @@
     <member refid="structeu_1_1render_1_1RenderCommand_1a371d1fe249ee2625f2f97e947223fec6" kind="variable"><name>states</name></member>
     <member refid="structeu_1_1render_1_1RenderCommand_1afc7c30f52b0d269e5de6735b67ca3aaf" kind="variable"><name>render</name></member>
     <member refid="structeu_1_1render_1_1RenderCommand_1a3554b76148440b46a88fafd070e27528" kind="variable"><name>size</name></member>
-    <member refid="structeu_1_1render_1_1RenderCommand_1a33bb6a36d510497c116f4c675c25c15c" kind="function"><name>clear</name></member>
-    <member refid="structeu_1_1render_1_1RenderCommand_1a6c7aa5e683b18ac22b23ba8979e6053e" kind="function"><name>clear</name></member>
+    <member refid="structeu_1_1render_1_1RenderCommand_1a79cf3db81715c1f90a709d55e630ab3b" kind="function"><name>clear</name></member>
+    <member refid="structeu_1_1render_1_1RenderCommand_1a8810c8f4d1272c82720c8f9dda7f37e6" kind="function"><name>clear</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1RenderContext" kind="struct"><name>eu::render::RenderContext</name>
     <member refid="structeu_1_1render_1_1RenderContext_1a00abe1edfd67af33f656ee6d0c335c1c" kind="variable"><name>model_source</name></member>
@@ -1191,8 +1274,8 @@
     <member refid="structeu_1_1render_1_1Renderer_1a4a832ca6cb425e046826cdaf1bdbc2da" kind="function"><name>default_geom_layout</name></member>
     <member refid="structeu_1_1render_1_1Renderer_1a5a8a427e91e67011a7651c7af5530c22" kind="function"><name>make_skybox</name></member>
     <member refid="structeu_1_1render_1_1Renderer_1a4bc0ed77c627dcf7d3b6aecce53baaea" kind="function"><name>is_loaded</name></member>
-    <member refid="structeu_1_1render_1_1Renderer_1a1237cad9b3f85985a7a5216206171f1a" kind="function"><name>render_world</name></member>
-    <member refid="structeu_1_1render_1_1Renderer_1af32c692c18d3e01135ea16e3a660e862" kind="function"><name>render_shadows</name></member>
+    <member refid="structeu_1_1render_1_1Renderer_1a6397f22426750920a84e7f068e63c9b4" kind="function"><name>render_world</name></member>
+    <member refid="structeu_1_1render_1_1Renderer_1a0c63d589b591411357360bf55840267e" kind="function"><name>render_shadows</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1RendererPimpl" kind="struct"><name>eu::render::RendererPimpl</name>
     <member refid="structeu_1_1render_1_1RendererPimpl_1afde3fef0c83b25c722a4d20405caeca3" kind="variable"><name>states</name></member>
@@ -1204,7 +1287,7 @@
   </compound>
   <compound refid="structeu_1_1render_1_1RenderLayer2" kind="struct"><name>eu::render::RenderLayer2</name>
     <member refid="structeu_1_1render_1_1RenderLayer2_1a24e23416081e947b84ce62063c85879d" kind="variable"><name>batch</name></member>
-    <member refid="structeu_1_1render_1_1RenderLayer2_1adca13917faf54524ccfb850b94d6f76f" kind="function"><name>RenderLayer2</name></member>
+    <member refid="structeu_1_1render_1_1RenderLayer2_1ac3b48b2c892fbb04af71da5d3c53a0ab" kind="function"><name>RenderLayer2</name></member>
     <member refid="structeu_1_1render_1_1RenderLayer2_1aed677563090903c6dce3e7590eba3aee" kind="function"><name>~RenderLayer2</name></member>
     <member refid="structeu_1_1render_1_1RenderLayer2_1a3127abe8e227185ff5248b3b542b4a3f" kind="function"><name>RenderLayer2</name></member>
     <member refid="structeu_1_1render_1_1RenderLayer2_1a27d336421c05eb8ad651e88f991d2fd9" kind="function"><name>RenderLayer2</name></member>
@@ -1212,7 +1295,7 @@
     <member refid="structeu_1_1render_1_1RenderLayer2_1ac896c2c5c425a9727092c7eecd31e44c" kind="function"><name>operator=</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1RenderLayer3" kind="struct"><name>eu::render::RenderLayer3</name>
-    <member refid="structeu_1_1render_1_1RenderLayer3_1a9fd528a4e8e93daab05c38ad73a0d958" kind="function"><name>RenderLayer3</name></member>
+    <member refid="structeu_1_1render_1_1RenderLayer3_1a1be4613b3215dfaf9b888baeaf8cb012" kind="function"><name>RenderLayer3</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1RenderSettings" kind="struct"><name>eu::render::RenderSettings</name>
     <member refid="structeu_1_1render_1_1RenderSettings_1adb289b56f8441cb85496026a8e4a427d" kind="variable"><name>number_of_directional_lights</name></member>
@@ -1295,6 +1378,13 @@
     <member refid="structeu_1_1imgui_1_1SCurveGuiState_1a609b28abd3b0693e08181cebc6d2eb76" kind="variable"><name>num_points</name></member>
     <member refid="structeu_1_1imgui_1_1SCurveGuiState_1a88bf48306c50ba46c1bf1f506a6d6117" kind="function"><name>SCurveGuiState</name></member>
     <member refid="structeu_1_1imgui_1_1SCurveGuiState_1a9bb3c428a5a17311e115b1730aa83c6d" kind="function"><name>SCurveGuiState</name></member>
+  </compound>
+  <compound refid="structeu_1_1core_1_1Sensitivity" kind="struct"><name>eu::core::Sensitivity</name>
+    <member refid="structeu_1_1core_1_1Sensitivity_1a8f5f1f8fc259aa6f1161edf9d6ceb37f" kind="variable"><name>multiplier</name></member>
+    <member refid="structeu_1_1core_1_1Sensitivity_1a94631acd632eeedddad320eadb0f567c" kind="variable"><name>inverted</name></member>
+    <member refid="structeu_1_1core_1_1Sensitivity_1a5d93aea426d7f5ce87009995abcda87a" kind="function"><name>Sensitivity</name></member>
+    <member refid="structeu_1_1core_1_1Sensitivity_1a50e6f6a9a6bbdd4161b7ba90b08d8696" kind="function"><name>is_valid</name></member>
+    <member refid="structeu_1_1core_1_1Sensitivity_1a4b8a9e1699114f46d1e53ae7c19726e7" kind="function"><name>get_multiplier_with_sign</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1ShaderOptions" kind="struct"><name>eu::render::ShaderOptions</name>
     <member refid="structeu_1_1render_1_1ShaderOptions_1ab2b6b9a0caade44c1a3370f98882482b" kind="variable"><name>only_depth</name></member>
@@ -1569,7 +1659,7 @@
     <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a76dbb0f234048f30ba18aaacd08f4b1f" kind="variable"><name>texture</name></member>
     <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a345966250ae3dde06d897d1163819180" kind="function"><name>UnlitCompiledMaterial</name></member>
     <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a9dd9cd1da7f3fde9e748c2f15918ed0b" kind="function"><name>use_shader</name></member>
-    <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1af0dfdaafca15e0fce204168ce15657ea" kind="function"><name>set_uniforms</name></member>
+    <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a7140a4ef6eb6d4848b77256542d762a6" kind="function"><name>set_uniforms</name></member>
     <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a5b84b6c3ab47054c75271bcd48266dbb" kind="function"><name>bind_textures</name></member>
     <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1ae6fb995df57738d4aea91f12ea95e14f" kind="function"><name>apply_lights</name></member>
     <member refid="structeu_1_1render_1_1UnlitCompiledMaterial_1a1158024b4b677758ba25b572730b146f" kind="function"><name>is_transparent</name></member>
@@ -1604,6 +1694,7 @@
     <member refid="structeu_1_1v3_1a69034ef3ef255a3e08a6dab3d3cd3744" kind="variable"><name>z</name></member>
     <member refid="structeu_1_1v3_1a6aa1f8e37882224729ac9e1a76a61cc9" kind="function"><name>v3</name></member>
     <member refid="structeu_1_1v3_1a98f60e5879b3eaa2e47eff51675cefe1" kind="function"><name>v3</name></member>
+    <member refid="structeu_1_1v3_1a559c6a79eb42a028679f7900d411f16f" kind="function"><name>v3</name></member>
     <member refid="structeu_1_1v3_1a2572cb44aaee0a0f7d84be279e8b86b5" kind="function"><name>v3</name></member>
     <member refid="structeu_1_1v3_1af3a6dbb4a7860b85249708b7e32e697c" kind="function"><name>v3</name></member>
     <member refid="structeu_1_1v3_1a764fc0768cb46634ca097e4beedc783f" kind="function"><name>dot</name></member>
@@ -1695,6 +1786,11 @@
   <compound refid="structeu_1_1core_1_1VertexElementDescription" kind="struct"><name>eu::core::VertexElementDescription</name>
     <member refid="structeu_1_1core_1_1VertexElementDescription_1a764d3323c280fdf18e901b38be654cfd" kind="variable"><name>type</name></member>
     <member refid="structeu_1_1core_1_1VertexElementDescription_1ac207e02005eb5ab17bd83fcc3ad76e2d" kind="variable"><name>name</name></member>
+  </compound>
+  <compound refid="structeu_1_1core_1_1ViewportDef" kind="struct"><name>eu::core::ViewportDef</name>
+    <member refid="structeu_1_1core_1_1ViewportDef_1a37f4bae7f515872d2e0509614692c5de" kind="variable"><name>screen_rect</name></member>
+    <member refid="structeu_1_1core_1_1ViewportDef_1a1b1cbe86ce3056df816c870b6cd9ae9f" kind="variable"><name>virtual_width</name></member>
+    <member refid="structeu_1_1core_1_1ViewportDef_1ad121d5bbb3ff59250835571d4701c42a" kind="variable"><name>virtual_height</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1World" kind="struct"><name>eu::render::World</name>
     <member refid="structeu_1_1render_1_1World_1a4a46cf1c04ce5f98f4fee5def12b9750" kind="variable"><name>meshes</name></member>
@@ -1843,6 +1939,7 @@
     <member refid="group__math_1ga4a188c23078bb9c5b45f442d2b2d8e37" kind="function"><name>string_from</name></member>
     <member refid="namespaceeu_1a2e806bf8442b9cd4368f47d90e43fa96" kind="function"><name>transform_from_matrix</name></member>
     <member refid="namespaceeu_1a937c851d1aab936df71defd0d0dc0384" kind="function"><name>matrix_from_transform</name></member>
+    <member refid="group__math_1gaa83ddb8ce068f890fa6444d174bb5fcb" kind="function"><name>is_equal</name></member>
     <member refid="group__math_1ga4800a7b85e537456b232d20a822b9cf6" kind="function"><name>operator+</name></member>
     <member refid="group__math_1ga8b04e3baf0731fe2189eedcc198802ed" kind="function"><name>operator-</name></member>
     <member refid="group__math_1gacb026ebe78d1da4dc0644d1910db7637" kind="function"><name>operator*</name></member>
@@ -1855,6 +1952,7 @@
     <member refid="group__math_1gacabbf07d3508dd327a89b476b39f8eac" kind="function"><name>lerp_vec2f</name></member>
     <member refid="group__math_1gad48308b54abb481dece4ab464048202d" kind="function"><name>string_from</name></member>
     <member refid="group__math_1ga92a0e2f8c9ecc8ceaee41a90680eba8c" kind="function"><name>string_from</name></member>
+    <member refid="group__math_1ga7d77baa4925fca391466a91582a3bbe7" kind="function"><name>is_equal</name></member>
     <member refid="group__math_1ga810d947671583fc421a8b6561708583e" kind="function"><name>operator+</name></member>
     <member refid="group__math_1ga806e92c1f7113df43c3b6bb128684ce1" kind="function"><name>operator-</name></member>
     <member refid="group__math_1ga1d1620b0b7a6b4dc28c476ca51eeed6a" kind="function"><name>operator*</name></member>
@@ -1888,6 +1986,9 @@
     <member refid="namespaceeu_1_1colors_1af60a655e76c03881937d741243dc7d66" kind="function"><name>hsl</name></member>
   </compound>
   <compound refid="namespaceeu_1_1core" kind="namespace"><name>eu::core</name>
+    <member refid="namespaceeu_1_1core_1a290650fd03f15bb093d8d0584be6c047" kind="enum"><name>EditorCameraStyle3</name></member>
+    <member refid="namespaceeu_1_1core_1a290650fd03f15bb093d8d0584be6c047aaaa13d20a3eef0dc1975270df400bcd8" kind="enumvalue"><name>orbital</name></member>
+    <member refid="namespaceeu_1_1core_1a290650fd03f15bb093d8d0584be6c047a05934928102b17827b8f03ed60c3e6e0" kind="enumvalue"><name>fps</name></member>
     <member refid="namespaceeu_1_1core_1a5297201f8de20ca7645efa968ae59df6" kind="enum"><name>SingleColor</name></member>
     <member refid="group__geom-builder_1ga5e464d0d67d6ed4c57fed1a834e23741" kind="enum"><name>ExtractedAttributeType</name></member>
     <member refid="namespaceeu_1_1core_1aed290471159c1c537be8afc19208a8ae" kind="enum"><name>MouseButton</name></member>
@@ -2136,11 +2237,24 @@
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3b19f18e73c0a51ece64b7e67877a858" kind="enumvalue"><name>keyboard_illum_up</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa562c32c37bf0b775ddae04b93e2b6c3" kind="enumvalue"><name>eject</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac9fab33e9458412c527c3fe8a13ee37d" kind="enumvalue"><name>sleep</name></member>
+    <member refid="namespaceeu_1_1core_1ac6ba3b45c0b06a3cb796609fb6090aee" kind="enum"><name>ViewportStyle</name></member>
+    <member refid="namespaceeu_1_1core_1ac6ba3b45c0b06a3cb796609fb6090aeea7173167764af0807c3780c7db0a4ecd0" kind="enumvalue"><name>black_bars</name></member>
+    <member refid="namespaceeu_1_1core_1ac6ba3b45c0b06a3cb796609fb6090aeead3e78e3d3b68cb0fbd9f66dcaef93cea" kind="enumvalue"><name>extended</name></member>
+    <member refid="namespaceeu_1_1core_1af4fa494e006059dce5d3f4187bbb80f6" kind="enum"><name>MouseBehaviour</name></member>
+    <member refid="namespaceeu_1_1core_1af4fa494e006059dce5d3f4187bbb80f6afea087517c26fadd409bd4b9dc642555" kind="enumvalue"><name>normal</name></member>
+    <member refid="namespaceeu_1_1core_1af4fa494e006059dce5d3f4187bbb80f6a197a55dab3fecbc7d994f2ba66a92222" kind="enumvalue"><name>wrap_within_window</name></member>
+    <member refid="namespaceeu_1_1core_1af4fa494e006059dce5d3f4187bbb80f6ab94e97963431fdc1086c18b725454d99" kind="enumvalue"><name>relative_only</name></member>
     <member refid="group__render_1ga6ebb0c1fbb5227cfb8bbd4fea1a9cb86" kind="enum"><name>UniformType</name></member>
     <member refid="group__vertex-layout_1ga5f0685f8f017fd2ba9d143646266b46e" kind="enum"><name>VertexType</name></member>
     <member refid="namespaceeu_1_1core_1a3cf39335b672a096d106a459999efb40" kind="typedef"><name>KerningMap</name></member>
     <member refid="group__vertex-layout_1gadbc01228bcff314cbd83ef3014a44a8b" kind="typedef"><name>ShaderVertexAttributes</name></member>
     <member refid="group__vertex-layout_1ga510273e803bc110171edbb624cd2e937" kind="typedef"><name>VertexTypes</name></member>
+    <member refid="group__render_1gaa8a92d69f9c06e336ae26cc1aaedcb7b" kind="function"><name>create_vectors</name></member>
+    <member refid="group__render_1gaa8ee1ba48f4c4af22e60847820f7f4e3" kind="function"><name>create_view_from_world_mat</name></member>
+    <member refid="group__render_1gaef4a76687cdbd5ce5b35e0856499e801" kind="function"><name>compile</name></member>
+    <member refid="group__render_1gaf4df8ea3c3d15d907f4cf9f014cab61a" kind="function"><name>compile</name></member>
+    <member refid="group__render_1ga27194f2a64ec77e4e108aae63bf6da8c" kind="function"><name>screen_from_world</name></member>
+    <member refid="namespaceeu_1_1core_1a00f62e2104ee55008b72c4975a9b44e7" kind="function"><name>to_string</name></member>
     <member refid="namespaceeu_1_1core_1af94c14f2ea5d459dc72b5e5f51eb66b6" kind="function"><name>get_intersection</name></member>
     <member refid="namespaceeu_1_1core_1ac74e5963b1d950c629b6d8600e7b1ed4" kind="function"><name>get_intersection</name></member>
     <member refid="namespaceeu_1_1core_1a4f9d9d19b866d718c4f83c0d467064a9" kind="function"><name>color_from_rgba</name></member>
@@ -2151,11 +2265,18 @@
     <member refid="namespaceeu_1_1core_1a9ed03ed4248b54c877d7503cdde900aa" kind="function"><name>to_mouse_button</name></member>
     <member refid="namespaceeu_1_1core_1a56836d93baabf9afcf430511ca88f815" kind="function"><name>to_string</name></member>
     <member refid="namespaceeu_1_1core_1a1998846e88bbf973d50e93fa06f3cdc5" kind="function"><name>to_key</name></member>
+    <member refid="namespaceeu_1_1core_1a3ece4ce466a919405b9b0596e00628ac" kind="function"><name>with_layer</name></member>
+    <member refid="namespaceeu_1_1core_1a39e3db688b664f415426dc83111e6fa8" kind="function"><name>with_layer</name></member>
+    <member refid="namespaceeu_1_1core_1ab26da9a02b157fe3f2cdaa79f2842fb5" kind="function"><name>create_layer</name></member>
+    <member refid="namespaceeu_1_1core_1abd9dd762aa0fe266b5159cc13f3b07ae" kind="function"><name>create_viewport</name></member>
+    <member refid="namespaceeu_1_1core_1ab9b4199b2e8794c514bad3414a9b0709" kind="function"><name>create_viewport</name></member>
+    <member refid="namespaceeu_1_1core_1a4876a2026be30b47180aa52b67ce6a74" kind="function"><name>is_fullscreen</name></member>
     <member refid="namespaceeu_1_1core_1aa3fd6f79a15211ba7648e232eefd0e7a" kind="function"><name>get_characters_from_single_image</name></member>
     <member refid="namespaceeu_1_1core_1a231fd032185cf76f955c5941bcfe0414" kind="function"><name>get_characters_from_single_image</name></member>
     <member refid="namespaceeu_1_1core_1a6a4858ea9e96cceecad32326f583a8b5" kind="function"><name>calc_aabb</name></member>
     <member refid="group__scurcve_1ga0cdb84f66f339894b8af5d17cb395f65" kind="function"><name>s_curve_from_input</name></member>
     <member refid="group__scurcve_1ga7b67c48a7749ea27a30bcf466601f027" kind="function"><name>calculate_s_curve</name></member>
+    <member refid="namespaceeu_1_1core_1a6a006fd37881ab03f6d65f7a2598b626" kind="function"><name>create_vectors</name></member>
     <member refid="namespaceeu_1_1core_1ad3f36d909999b06a802cccad7d08e004" kind="function"><name>build_bounding_sphere</name></member>
     <member refid="namespaceeu_1_1core_1a6e9e71c020e91ad3cf38ab945c7a1122" kind="function"><name>to_lower</name></member>
     <member refid="namespaceeu_1_1core_1a2c5a8d8e2753204968e487f1de59e8a6" kind="function"><name>perform_table_layout</name></member>
@@ -2167,6 +2288,21 @@
     <member refid="group__vertex-layout_1ga28c0b3611483fde81d624a4e28ad9236" kind="function"><name>get_geom_layout</name></member>
     <member refid="group__vertex-layout_1ga3e7cf0e49fc8c90bc561aaf118ca520a" kind="function"><name>compile_attribute_layouts</name></member>
     <member refid="group__vertex-layout_1gaf95b1439b3e174adb1aa11e9820e8780" kind="function"><name>compile_attribute_layouts</name></member>
+  </compound>
+  <compound refid="namespaceeu_1_1core_1_1easing" kind="namespace"><name>eu::core::easing</name>
+    <member refid="namespaceeu_1_1core_1_1easing_1a999cd23e606018b1ab295e172ef2ddd1" kind="enum"><name>Function</name></member>
+    <member refid="namespaceeu_1_1core_1_1easing_1a999cd23e606018b1ab295e172ef2ddd1a9a932b3cb396238423eb2f33ec17d6aa" kind="enumvalue"><name>linear</name></member>
+    <member refid="namespaceeu_1_1core_1_1easing_1a999cd23e606018b1ab295e172ef2ddd1afa895a26331f387347b5ad505ec83bb8" kind="enumvalue"><name>smooth_start2</name></member>
+    <member refid="namespaceeu_1_1core_1_1easing_1a999cd23e606018b1ab295e172ef2ddd1a9e3b4124b585e9fb8d2b1f598010b0ae" kind="enumvalue"><name>smooth_start3</name></member>
+    <member refid="namespaceeu_1_1core_1_1easing_1a999cd23e606018b1ab295e172ef2ddd1a8ed3a1e147d6e9abbbe97b3bb07edeb7" kind="enumvalue"><name>smooth_start4</name></member>
+    <member refid="namespaceeu_1_1core_1_1easing_1a999cd23e606018b1ab295e172ef2ddd1a131d22c112595c7a958f2f77638dfb18" kind="enumvalue"><name>smooth_stop2</name></member>
+    <member refid="namespaceeu_1_1core_1_1easing_1a999cd23e606018b1ab295e172ef2ddd1a4f96aff0d5ee8c8140da2971ea9a6eef" kind="enumvalue"><name>smooth_stop3</name></member>
+    <member refid="namespaceeu_1_1core_1_1easing_1a999cd23e606018b1ab295e172ef2ddd1aa66d7e7356e156553d0b3e99688fb707" kind="enumvalue"><name>smooth_stop4</name></member>
+    <member refid="namespaceeu_1_1core_1_1easing_1a999cd23e606018b1ab295e172ef2ddd1acdad0d86bb4ae1d67976350e38439f95" kind="enumvalue"><name>smooth_step2</name></member>
+    <member refid="namespaceeu_1_1core_1_1easing_1a999cd23e606018b1ab295e172ef2ddd1af51029e10a78023657a20f6749b160f7" kind="enumvalue"><name>smooth_step3</name></member>
+    <member refid="namespaceeu_1_1core_1_1easing_1a999cd23e606018b1ab295e172ef2ddd1a269a0f89ecdda0788a1acde512c01ff4" kind="enumvalue"><name>smooth_step4</name></member>
+    <member refid="namespaceeu_1_1core_1_1easing_1a97b8c8a8fa469b948f0575cbec799719" kind="function"><name>apply</name></member>
+    <member refid="namespaceeu_1_1core_1_1easing_1a94ebaba90cd77e790fe44b0e7b9faaf1" kind="function"><name>get_all_values</name></member>
   </compound>
   <compound refid="namespaceeu_1_1core_1_1geom" kind="namespace"><name>eu::core::geom</name>
     <member refid="group__geom-builder_1gac555f9aea27c201510827fa4c4485e17" kind="enum"><name>SideCount</name></member>
@@ -2271,9 +2407,6 @@
     <member refid="namespaceeu_1_1mrgui_1a9d9496aae41ba14060f9110dbe9d55e0" kind="function"><name>textfield</name></member>
   </compound>
   <compound refid="namespaceeu_1_1render" kind="namespace"><name>eu::render</name>
-    <member refid="namespaceeu_1_1render_1a710e23a3fd65289cad2cbea3aafb2a97" kind="enum"><name>ViewportStyle</name></member>
-    <member refid="namespaceeu_1_1render_1a710e23a3fd65289cad2cbea3aafb2a97a7173167764af0807c3780c7db0a4ecd0" kind="enumvalue"><name>black_bars</name></member>
-    <member refid="namespaceeu_1_1render_1a710e23a3fd65289cad2cbea3aafb2a97ad3e78e3d3b68cb0fbd9f66dcaef93cea" kind="enumvalue"><name>extended</name></member>
     <member refid="namespaceeu_1_1render_1aaf6adcd14a4e060d8a9b6433438be51c" kind="enum"><name>Align</name></member>
     <member refid="namespaceeu_1_1render_1aaf6adcd14a4e060d8a9b6433438be51ca46d3836487c2110c695e52750c5d76e4" kind="enumvalue"><name>top_left</name></member>
     <member refid="namespaceeu_1_1render_1aaf6adcd14a4e060d8a9b6433438be51ca153dda402a237b8b093c3c418b66df5d" kind="enumvalue"><name>top_center</name></member>
@@ -2311,18 +2444,11 @@
     <member refid="group__render_1gac2414627ce6884064c21ae9b773b3b72" kind="typedef"><name>StencilOp</name></member>
     <member refid="group__texture_1gac79b1d9294cd27d6bd858386a5d3b0b9" kind="variable"><name>cubemap_size</name></member>
     <member refid="group__render_1ga09d681306d395fb2cf599d47d8921788" kind="variable"><name>default_light_curve</name></member>
-    <member refid="group__render_1gadbbc30dc5b709d2c5378943ea468c5a4" kind="function"><name>create_vectors</name></member>
-    <member refid="group__render_1ga294fc5bce51cf7db33bfcfbed0d0afc1" kind="function"><name>create_view_from_world_mat</name></member>
-    <member refid="group__render_1ga49f20d8d8f4cf168bca0b9802eebbbee" kind="function"><name>compile</name></member>
-    <member refid="group__render_1ga883d2f846df7773f611674c3eb6427be" kind="function"><name>compile</name></member>
-    <member refid="group__render_1ga4251ff9323bf6a869c634d6559de3f42" kind="function"><name>screen_from_world</name></member>
-    <member refid="namespaceeu_1_1render_1a6e910204afc6a0b69ecb82c32c9ffad6" kind="function"><name>with_layer2</name></member>
-    <member refid="namespaceeu_1_1render_1ae247cae0f80ca3530679bc0e2d1029e0" kind="function"><name>with_layer3</name></member>
-    <member refid="namespaceeu_1_1render_1ab1e912efe3db44511600992ea7927c54" kind="function"><name>with_layer</name></member>
-    <member refid="namespaceeu_1_1render_1a316fe11add3c979a7c29ddda7dc1496f" kind="function"><name>with_layer2</name></member>
-    <member refid="namespaceeu_1_1render_1a806f6ea26afb7507dba8baad30622628" kind="function"><name>with_layer3</name></member>
-    <member refid="namespaceeu_1_1render_1ac5ad467a0e1aca4c0c59105d5c11eea3" kind="function"><name>with_layer</name></member>
-    <member refid="group__render_1ga6a8ef58e235dd04c1bb6c5848bff8ce9" kind="function"><name>draw_frustum</name></member>
+    <member refid="namespaceeu_1_1render_1a37f296b43b890138bdb6893872b97b49" kind="function"><name>with_layer2</name></member>
+    <member refid="namespaceeu_1_1render_1a6bd87853818ff24290c76ceae98fc5e4" kind="function"><name>with_layer3</name></member>
+    <member refid="namespaceeu_1_1render_1ad516e6e95c4272a504061e8010cafdb5" kind="function"><name>with_layer2</name></member>
+    <member refid="namespaceeu_1_1render_1a843d0d1143d0bb3f5080514f81809dcd" kind="function"><name>with_layer3</name></member>
+    <member refid="group__render_1gace91e1fc1410ed34729843441b95da78" kind="function"><name>draw_frustum</name></member>
     <member refid="namespaceeu_1_1render_1aec05576eae29c7c8df43073e7ebed70d" kind="function"><name>load_shader</name></member>
     <member refid="namespaceeu_1_1render_1aeba1134d347eca35fb75ba9cc109431e" kind="function"><name>size_from_v2</name></member>
     <member refid="namespaceeu_1_1render_1ad53503544631bdfeba6198d11af5a336" kind="function"><name>create_texture</name></member>
@@ -2350,8 +2476,7 @@
     <member refid="group__render_1ga521fe9e6ecd5ce09d12e17b5e3f31e8a" kind="function"><name>shader_from_container</name></member>
     <member refid="group__render_1gab8c7bb982af9cfe2845bb5f5b2d2c5a4" kind="function"><name>shader_from_container</name></member>
     <member refid="group__render_1ga2da81eb08802c13ab472d867c954a7de" kind="function"><name>load_shaders</name></member>
-    <member refid="namespaceeu_1_1render_1ade07dc9b159239ab503200621463d497" kind="function"><name>compile_the_shadow_camera</name></member>
-    <member refid="namespaceeu_1_1render_1a2c29259dd0683d1af5d84b8f4327353e" kind="function"><name>create_vectors</name></member>
+    <member refid="namespaceeu_1_1render_1a75306f017a9e593bb24b482c6006ace7" kind="function"><name>compile_the_shadow_camera</name></member>
     <member refid="group__render_1ga5bb1733b57b1d0b9e47e84e2d36e02c3" kind="function"><name>bind_texture_2d</name></member>
     <member refid="group__render_1gaade6a54d64cd6ed1b5f737e428e37d11" kind="function"><name>bind_texture_2d</name></member>
     <member refid="group__render_1ga8411acfcbf16761ef09f43f358b7c1f1" kind="function"><name>bind_texture_cubemap</name></member>
@@ -2371,12 +2496,12 @@
     <member refid="group__render_1ga437d50f111ca191f8c673b8ddf281663" kind="function"><name>make_compiled_mesh</name></member>
     <member refid="group__render_1gaeefeefe3e495d401bdaccac9f1972797" kind="function"><name>compile_mesh</name></member>
     <member refid="group__render_1gab8f162bec384e0fd82b4237a2bfd32d6" kind="function"><name>transform_from_rotation</name></member>
-    <member refid="group__render_1gaf72cbecec8e96155ad5b06f8cfe8ff2e" kind="function"><name>transform_from_billboard</name></member>
+    <member refid="group__render_1gad39d2997b8b6d8d11bea7237ab2c6b58" kind="function"><name>transform_from_billboard</name></member>
     <member refid="group__render_1gaa4fb3b669881d84f170135b651be80f4" kind="function"><name>make_mesh_instance</name></member>
     <member refid="group__render_1gada3c334d24e594d8ec52ed9cd39de0dd" kind="function"><name>make_mesh_instance</name></member>
     <member refid="group__render_1ga661feb90f9290f9f983f297d559b7956" kind="function"><name>render_geom</name></member>
     <member refid="group__render_1ga420c8a229e7b1a8eb166df6e7c47abb4" kind="function"><name>render_geom_instanced</name></member>
-    <member refid="group__render_1gadd9fe4779c1c20e9cb4a7d044ba7f3f9" kind="function"><name>create_vectors</name></member>
+    <member refid="group__render_1ga117d46cd27773c2283a821e2304bc393" kind="function"><name>create_vectors</name></member>
   </compound>
   <compound refid="namespaceeu_1_1window" kind="namespace"><name>eu::window</name>
   </compound>
@@ -2457,9 +2582,17 @@
   </compound>
   <compound refid="vec4_8h" kind="file"><name>vec4.h</name>
   </compound>
+  <compound refid="camera_8h" kind="file"><name>camera.h</name>
+  </compound>
+  <compound refid="camera3_8editor_8h" kind="file"><name>camera3.editor.h</name>
+  </compound>
   <compound refid="collisionmesh_8h" kind="file"><name>collisionmesh.h</name>
   </compound>
   <compound refid="color_8h" kind="file"><name>color.h</name>
+  </compound>
+  <compound refid="easing_8h" kind="file"><name>easing.h</name>
+  </compound>
+  <compound refid="fpscontroller_8h" kind="file"><name>fpscontroller.h</name>
   </compound>
   <compound refid="geom_8builder_8h" kind="file"><name>geom.builder.h</name>
   </compound>
@@ -2479,9 +2612,17 @@
   </compound>
   <compound refid="key_8h" kind="file"><name>key.h</name>
   </compound>
+  <compound refid="layer_8h" kind="file"><name>layer.h</name>
+  </compound>
   <compound refid="loadedfont_8h" kind="file"><name>loadedfont.h</name>
   </compound>
+  <compound refid="mousebehaviour_8h" kind="file"><name>mousebehaviour.h</name>
+  </compound>
   <compound refid="scurve_8h" kind="file"><name>scurve.h</name>
+  </compound>
+  <compound refid="sensitivity_8h" kind="file"><name>sensitivity.h</name>
+  </compound>
+  <compound refid="space_8h" kind="file"><name>space.h</name>
   </compound>
   <compound refid="sphere_8position_8h" kind="file"><name>sphere.position.h</name>
   </compound>
@@ -2554,8 +2695,6 @@
   </compound>
   <compound refid="assets_8h" kind="file"><name>assets.h</name>
   </compound>
-  <compound refid="camera_8h" kind="file"><name>camera.h</name>
-  </compound>
   <compound refid="canvas_8h" kind="file"><name>canvas.h</name>
   </compound>
   <compound refid="constants_8h" kind="file"><name>constants.h</name>
@@ -2609,8 +2748,6 @@
   <compound refid="shader__resource_8h" kind="file"><name>shader_resource.h</name>
   </compound>
   <compound refid="shadow_8h" kind="file"><name>shadow.h</name>
-  </compound>
-  <compound refid="space_8h" kind="file"><name>space.h</name>
   </compound>
   <compound refid="state_8h" kind="file"><name>state.h</name>
   </compound>
@@ -2720,6 +2857,7 @@
     <member refid="group__math_1ga9624527e97e0cec9990cf1500a14d57e" kind="function"><name>wrap</name></member>
     <member refid="group__math_1gabe7b085e3c3eb168ed9243e478c37b3e" kind="function"><name>operator==</name></member>
     <member refid="group__math_1ga4a188c23078bb9c5b45f442d2b2d8e37" kind="function"><name>string_from</name></member>
+    <member refid="group__math_1gaa83ddb8ce068f890fa6444d174bb5fcb" kind="function"><name>is_equal</name></member>
     <member refid="group__math_1ga4800a7b85e537456b232d20a822b9cf6" kind="function"><name>operator+</name></member>
     <member refid="group__math_1ga8b04e3baf0731fe2189eedcc198802ed" kind="function"><name>operator-</name></member>
     <member refid="group__math_1gacb026ebe78d1da4dc0644d1910db7637" kind="function"><name>operator*</name></member>
@@ -2732,6 +2870,7 @@
     <member refid="group__math_1gacabbf07d3508dd327a89b476b39f8eac" kind="function"><name>lerp_vec2f</name></member>
     <member refid="group__math_1gad48308b54abb481dece4ab464048202d" kind="function"><name>string_from</name></member>
     <member refid="group__math_1ga92a0e2f8c9ecc8ceaee41a90680eba8c" kind="function"><name>string_from</name></member>
+    <member refid="group__math_1ga7d77baa4925fca391466a91582a3bbe7" kind="function"><name>is_equal</name></member>
     <member refid="group__math_1ga810d947671583fc421a8b6561708583e" kind="function"><name>operator+</name></member>
     <member refid="group__math_1ga806e92c1f7113df43c3b6bb128684ce1" kind="function"><name>operator-</name></member>
     <member refid="group__math_1ga1d1620b0b7a6b4dc28c476ca51eeed6a" kind="function"><name>operator*</name></member>
@@ -2744,35 +2883,6 @@
     <member refid="group__math_1ga20517b7416d5479476f6372742c5f9b9" kind="function"><name>min</name></member>
     <member refid="group__math_1ga6acd10ee86510432805a6f2e2cefa8e5" kind="function"><name>max</name></member>
     <member refid="group__math_1ga865e0eb4a624211381ce34daf5aad69d" kind="function"><name>string_from</name></member>
-  </compound>
-  <compound refid="group__geom-builder" kind="group"><name>geom-builder</name>
-    <member refid="group__geom-builder_1gac555f9aea27c201510827fa4c4485e17" kind="enum"><name>SideCount</name></member>
-    <member refid="group__geom-builder_1ggac555f9aea27c201510827fa4c4485e17af79c1cf5bdb2893fa5975241da0de3cb" kind="enumvalue"><name>one_sided</name></member>
-    <member refid="group__geom-builder_1ggac555f9aea27c201510827fa4c4485e17ad508e7494fb2417728b99ecbf116c08a" kind="enumvalue"><name>two_sided</name></member>
-    <member refid="group__geom-builder_1gac6f831c259b84253f395b1ef239dcf33" kind="enum"><name>NormalsFacing</name></member>
-    <member refid="group__geom-builder_1ggac6f831c259b84253f395b1ef239dcf33a13b5bfe96f3e2fe411c9f66f4a582adf" kind="enumvalue"><name>in</name></member>
-    <member refid="group__geom-builder_1ggac6f831c259b84253f395b1ef239dcf33ac68271a63ddbc431c307beb7d2918275" kind="enumvalue"><name>out</name></member>
-    <member refid="group__geom-builder_1ga5e464d0d67d6ed4c57fed1a834e23741" kind="enum"><name>ExtractedAttributeType</name></member>
-    <member refid="group__geom-builder_1gga5e464d0d67d6ed4c57fed1a834e23741afd7170216efb2a7d32648e80919fb0ff" kind="enumvalue"><name>float_type</name></member>
-    <member refid="group__geom-builder_1gab3d342a617cc37061b9466839a40e222" kind="typedef"><name>Index</name></member>
-    <member refid="group__geom-builder_1gaa1f4652aea2012fd2f3720108d8b548a" kind="typedef"><name>Influence4</name></member>
-    <member refid="group__geom-builder_1ga6b5f4d952543bb7c1e0b232ffd78e633" kind="function"><name>create_box</name></member>
-    <member refid="group__geom-builder_1gaf2119794c0b903ac0d553a4a28fe1986" kind="function"><name>create_xz_plane</name></member>
-    <member refid="group__geom-builder_1gaa11b04169236d2e3af5dc10af13a0be4" kind="function"><name>create_xy_plane</name></member>
-    <member refid="group__geom-builder_1gae2ee408f9791d380ea169629dcc3c77a" kind="function"><name>create_uv_sphere</name></member>
-    <member refid="group__geom-builder_1gace7a5ef0ddf784784e402eca80626dd8" kind="function"><name>extract_geom</name></member>
-  </compound>
-  <compound refid="group__geom" kind="group"><name>geom</name>
-  </compound>
-  <compound refid="group__hash" kind="group"><name>hash</name>
-    <member refid="group__hash_1ga92e8365d0f2606cfecb18f05262a345d" kind="define"><name>HASH_DEF_DECLARE</name></member>
-    <member refid="group__hash_1ga9038dc1dac99b31ae58ae04bee68d416" kind="define"><name>HASH_DEF_BEGIN</name></member>
-    <member refid="group__hash_1ga102a60c28b17bc852589bbb26135173b" kind="define"><name>HASH_DEF</name></member>
-    <member refid="group__hash_1gadea525dabdf353ba96abce59e6a5dadd" kind="define"><name>HASH_DEF_END</name></member>
-  </compound>
-  <compound refid="group__scurcve" kind="group"><name>scurcve</name>
-    <member refid="group__scurcve_1ga0cdb84f66f339894b8af5d17cb395f65" kind="function"><name>s_curve_from_input</name></member>
-    <member refid="group__scurcve_1ga7b67c48a7749ea27a30bcf466601f027" kind="function"><name>calculate_s_curve</name></member>
   </compound>
   <compound refid="group__render" kind="group"><name>render</name>
     <member refid="group__render_1ga6ebb0c1fbb5227cfb8bbd4fea1a9cb86" kind="enum"><name>UniformType</name></member>
@@ -2851,12 +2961,12 @@
     <member refid="group__render_1ga43fb2392c6b77e1684dc495d4b77c461" kind="typedef"><name>StencilFunc</name></member>
     <member refid="group__render_1gac2414627ce6884064c21ae9b773b3b72" kind="typedef"><name>StencilOp</name></member>
     <member refid="group__render_1ga09d681306d395fb2cf599d47d8921788" kind="variable"><name>default_light_curve</name></member>
-    <member refid="group__render_1gadbbc30dc5b709d2c5378943ea468c5a4" kind="function"><name>create_vectors</name></member>
-    <member refid="group__render_1ga294fc5bce51cf7db33bfcfbed0d0afc1" kind="function"><name>create_view_from_world_mat</name></member>
-    <member refid="group__render_1ga49f20d8d8f4cf168bca0b9802eebbbee" kind="function"><name>compile</name></member>
-    <member refid="group__render_1ga883d2f846df7773f611674c3eb6427be" kind="function"><name>compile</name></member>
-    <member refid="group__render_1ga4251ff9323bf6a869c634d6559de3f42" kind="function"><name>screen_from_world</name></member>
-    <member refid="group__render_1ga6a8ef58e235dd04c1bb6c5848bff8ce9" kind="function"><name>draw_frustum</name></member>
+    <member refid="group__render_1gaa8a92d69f9c06e336ae26cc1aaedcb7b" kind="function"><name>create_vectors</name></member>
+    <member refid="group__render_1gaa8ee1ba48f4c4af22e60847820f7f4e3" kind="function"><name>create_view_from_world_mat</name></member>
+    <member refid="group__render_1gaef4a76687cdbd5ce5b35e0856499e801" kind="function"><name>compile</name></member>
+    <member refid="group__render_1gaf4df8ea3c3d15d907f4cf9f014cab61a" kind="function"><name>compile</name></member>
+    <member refid="group__render_1ga27194f2a64ec77e4e108aae63bf6da8c" kind="function"><name>screen_from_world</name></member>
+    <member refid="group__render_1gace91e1fc1410ed34729843441b95da78" kind="function"><name>draw_frustum</name></member>
     <member refid="group__render_1ga750fd17d78e17bcaf8571acac0fc519b" kind="function"><name>vec_from_lin</name></member>
     <member refid="group__render_1ga1070a5874bccc86531c3ad5f1fc1207b" kind="function"><name>operator|</name></member>
     <member refid="group__render_1ga521fe9e6ecd5ce09d12e17b5e3f31e8a" kind="function"><name>shader_from_container</name></member>
@@ -2870,12 +2980,41 @@
     <member refid="group__render_1ga437d50f111ca191f8c673b8ddf281663" kind="function"><name>make_compiled_mesh</name></member>
     <member refid="group__render_1gaeefeefe3e495d401bdaccac9f1972797" kind="function"><name>compile_mesh</name></member>
     <member refid="group__render_1gab8f162bec384e0fd82b4237a2bfd32d6" kind="function"><name>transform_from_rotation</name></member>
-    <member refid="group__render_1gaf72cbecec8e96155ad5b06f8cfe8ff2e" kind="function"><name>transform_from_billboard</name></member>
+    <member refid="group__render_1gad39d2997b8b6d8d11bea7237ab2c6b58" kind="function"><name>transform_from_billboard</name></member>
     <member refid="group__render_1gaa4fb3b669881d84f170135b651be80f4" kind="function"><name>make_mesh_instance</name></member>
     <member refid="group__render_1gada3c334d24e594d8ec52ed9cd39de0dd" kind="function"><name>make_mesh_instance</name></member>
     <member refid="group__render_1ga661feb90f9290f9f983f297d559b7956" kind="function"><name>render_geom</name></member>
     <member refid="group__render_1ga420c8a229e7b1a8eb166df6e7c47abb4" kind="function"><name>render_geom_instanced</name></member>
-    <member refid="group__render_1gadd9fe4779c1c20e9cb4a7d044ba7f3f9" kind="function"><name>create_vectors</name></member>
+    <member refid="group__render_1ga117d46cd27773c2283a821e2304bc393" kind="function"><name>create_vectors</name></member>
+  </compound>
+  <compound refid="group__geom-builder" kind="group"><name>geom-builder</name>
+    <member refid="group__geom-builder_1gac555f9aea27c201510827fa4c4485e17" kind="enum"><name>SideCount</name></member>
+    <member refid="group__geom-builder_1ggac555f9aea27c201510827fa4c4485e17af79c1cf5bdb2893fa5975241da0de3cb" kind="enumvalue"><name>one_sided</name></member>
+    <member refid="group__geom-builder_1ggac555f9aea27c201510827fa4c4485e17ad508e7494fb2417728b99ecbf116c08a" kind="enumvalue"><name>two_sided</name></member>
+    <member refid="group__geom-builder_1gac6f831c259b84253f395b1ef239dcf33" kind="enum"><name>NormalsFacing</name></member>
+    <member refid="group__geom-builder_1ggac6f831c259b84253f395b1ef239dcf33a13b5bfe96f3e2fe411c9f66f4a582adf" kind="enumvalue"><name>in</name></member>
+    <member refid="group__geom-builder_1ggac6f831c259b84253f395b1ef239dcf33ac68271a63ddbc431c307beb7d2918275" kind="enumvalue"><name>out</name></member>
+    <member refid="group__geom-builder_1ga5e464d0d67d6ed4c57fed1a834e23741" kind="enum"><name>ExtractedAttributeType</name></member>
+    <member refid="group__geom-builder_1gga5e464d0d67d6ed4c57fed1a834e23741afd7170216efb2a7d32648e80919fb0ff" kind="enumvalue"><name>float_type</name></member>
+    <member refid="group__geom-builder_1gab3d342a617cc37061b9466839a40e222" kind="typedef"><name>Index</name></member>
+    <member refid="group__geom-builder_1gaa1f4652aea2012fd2f3720108d8b548a" kind="typedef"><name>Influence4</name></member>
+    <member refid="group__geom-builder_1ga6b5f4d952543bb7c1e0b232ffd78e633" kind="function"><name>create_box</name></member>
+    <member refid="group__geom-builder_1gaf2119794c0b903ac0d553a4a28fe1986" kind="function"><name>create_xz_plane</name></member>
+    <member refid="group__geom-builder_1gaa11b04169236d2e3af5dc10af13a0be4" kind="function"><name>create_xy_plane</name></member>
+    <member refid="group__geom-builder_1gae2ee408f9791d380ea169629dcc3c77a" kind="function"><name>create_uv_sphere</name></member>
+    <member refid="group__geom-builder_1gace7a5ef0ddf784784e402eca80626dd8" kind="function"><name>extract_geom</name></member>
+  </compound>
+  <compound refid="group__geom" kind="group"><name>geom</name>
+  </compound>
+  <compound refid="group__hash" kind="group"><name>hash</name>
+    <member refid="group__hash_1ga92e8365d0f2606cfecb18f05262a345d" kind="define"><name>HASH_DEF_DECLARE</name></member>
+    <member refid="group__hash_1ga9038dc1dac99b31ae58ae04bee68d416" kind="define"><name>HASH_DEF_BEGIN</name></member>
+    <member refid="group__hash_1ga102a60c28b17bc852589bbb26135173b" kind="define"><name>HASH_DEF</name></member>
+    <member refid="group__hash_1gadea525dabdf353ba96abce59e6a5dadd" kind="define"><name>HASH_DEF_END</name></member>
+  </compound>
+  <compound refid="group__scurcve" kind="group"><name>scurcve</name>
+    <member refid="group__scurcve_1ga0cdb84f66f339894b8af5d17cb395f65" kind="function"><name>s_curve_from_input</name></member>
+    <member refid="group__scurcve_1ga7b67c48a7749ea27a30bcf466601f027" kind="function"><name>calculate_s_curve</name></member>
   </compound>
   <compound refid="group__debug" kind="group"><name>debug</name>
     <member refid="group__debug_1gabd34c805e47ae972bc6f5b1e406e921d" kind="define"><name>DEBUG_LABEL_ARG_MANY</name></member>

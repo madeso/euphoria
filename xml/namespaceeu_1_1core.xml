@@ -2,9 +2,16 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="namespaceeu_1_1core" kind="namespace" language="C++">
     <compoundname>eu::core</compoundname>
+    <innerclass refid="structeu_1_1core_1_1Camera" prot="public">eu::core::Camera</innerclass>
+    <innerclass refid="structeu_1_1core_1_1OrthoCamera" prot="public">eu::core::OrthoCamera</innerclass>
+    <innerclass refid="structeu_1_1core_1_1CompiledCamera" prot="public">eu::core::CompiledCamera</innerclass>
+    <innerclass refid="structeu_1_1core_1_1CameraFrame" prot="public">eu::core::CameraFrame</innerclass>
+    <innerclass refid="structeu_1_1core_1_1EditorCameraState3" prot="public">eu::core::EditorCameraState3</innerclass>
+    <innerclass refid="structeu_1_1core_1_1EditorCamera3" prot="public">eu::core::EditorCamera3</innerclass>
     <innerclass refid="structeu_1_1core_1_1CollisionFace" prot="public">eu::core::CollisionFace</innerclass>
     <innerclass refid="structeu_1_1core_1_1CollisionMesh" prot="public">eu::core::CollisionMesh</innerclass>
     <innerclass refid="structeu_1_1core_1_1StartEndIntersection" prot="public">eu::core::StartEndIntersection</innerclass>
+    <innerclass refid="structeu_1_1core_1_1FpsController" prot="public">eu::core::FpsController</innerclass>
     <innerclass refid="structeu_1_1core_1_1ExtractedAttribute" prot="public">eu::core::ExtractedAttribute</innerclass>
     <innerclass refid="structeu_1_1core_1_1ExtractedGeom" prot="public">eu::core::ExtractedGeom</innerclass>
     <innerclass refid="structeu_1_1core_1_1Vertex" prot="public">eu::core::Vertex</innerclass>
@@ -13,6 +20,11 @@
     <innerclass refid="structeu_1_1core_1_1HashCombiner" prot="public">eu::core::HashCombiner</innerclass>
     <innerclass refid="structeu_1_1core_1_1PixelColor" prot="public">eu::core::PixelColor</innerclass>
     <innerclass refid="structeu_1_1core_1_1Image" prot="public">eu::core::Image</innerclass>
+    <innerclass refid="structeu_1_1core_1_1Layer" prot="public">eu::core::Layer</innerclass>
+    <innerclass refid="structeu_1_1core_1_1LayoutData" prot="public">eu::core::LayoutData</innerclass>
+    <innerclass refid="structeu_1_1core_1_1LerpData" prot="public">eu::core::LerpData</innerclass>
+    <innerclass refid="structeu_1_1core_1_1InputCommand" prot="public">eu::core::InputCommand</innerclass>
+    <innerclass refid="structeu_1_1core_1_1ViewportDef" prot="public">eu::core::ViewportDef</innerclass>
     <innerclass refid="structeu_1_1core_1_1LoadedGlyph" prot="public">eu::core::LoadedGlyph</innerclass>
     <innerclass refid="structeu_1_1core_1_1LoadedFont" prot="public">eu::core::LoadedFont</innerclass>
     <innerclass refid="structeu_1_1core_1_1MeshGeom" prot="public">eu::core::MeshGeom</innerclass>
@@ -20,6 +32,8 @@
     <innerclass refid="structeu_1_1core_1_1Material" prot="public">eu::core::Material</innerclass>
     <innerclass refid="structeu_1_1core_1_1Mesh" prot="public">eu::core::Mesh</innerclass>
     <innerclass refid="structeu_1_1core_1_1SCurve" prot="public">eu::core::SCurve</innerclass>
+    <innerclass refid="structeu_1_1core_1_1Sensitivity" prot="public">eu::core::Sensitivity</innerclass>
+    <innerclass refid="structeu_1_1core_1_1CameraVectors" prot="public">eu::core::CameraVectors</innerclass>
     <innerclass refid="structeu_1_1core_1_1Sphere" prot="public">eu::core::Sphere</innerclass>
     <innerclass refid="structeu_1_1core_1_1SphereAndPosition" prot="public">eu::core::SphereAndPosition</innerclass>
     <innerclass refid="structeu_1_1core_1_1UniformBufferSetup" prot="public">eu::core::UniformBufferSetup</innerclass>
@@ -33,8 +47,35 @@
     <innerclass refid="structeu_1_1core_1_1CompiledGeomVertexAttributes" prot="public">eu::core::CompiledGeomVertexAttributes</innerclass>
     <innerclass refid="structeu_1_1core_1_1CompiledVertexTypeList" prot="public">eu::core::CompiledVertexTypeList</innerclass>
     <innerclass refid="structeu_1_1core_1_1InstanceProp" prot="public">eu::core::InstanceProp</innerclass>
+    <innernamespace refid="namespaceeu_1_1core_1_1easing">eu::core::easing</innernamespace>
     <innernamespace refid="namespaceeu_1_1core_1_1geom">eu::core::geom</innernamespace>
     <sectiondef kind="enum">
+      <memberdef kind="enum" id="namespaceeu_1_1core_1a290650fd03f15bb093d8d0584be6c047" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>EditorCameraStyle3</name>
+        <qualifiedname>eu::core::EditorCameraStyle3</qualifiedname>
+        <enumvalue id="namespaceeu_1_1core_1a290650fd03f15bb093d8d0584be6c047aaaa13d20a3eef0dc1975270df400bcd8" prot="public">
+          <name>orbital</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a290650fd03f15bb093d8d0584be6c047a05934928102b17827b8f03ed60c3e6e0" prot="public">
+          <name>fps</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="67" column="5" bodyfile="libs/core/src/eu/core/camera3.editor.h" bodystart="68" bodyend="70"/>
+      </memberdef>
       <memberdef kind="enum" id="namespaceeu_1_1core_1a5297201f8de20ca7645efa968ae59df6" prot="public" static="no" strong="yes">
         <type>std::uint32_t</type>
         <name>SingleColor</name>
@@ -1784,6 +1825,65 @@
         </inbodydescription>
         <location file="libs/core/src/eu/core/key.h" line="25" column="5" bodyfile="libs/core/src/eu/core/key.h" bodystart="26" bodyend="264"/>
       </memberdef>
+      <memberdef kind="enum" id="namespaceeu_1_1core_1ac6ba3b45c0b06a3cb796609fb6090aee" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>ViewportStyle</name>
+        <qualifiedname>eu::core::ViewportStyle</qualifiedname>
+        <enumvalue id="namespaceeu_1_1core_1ac6ba3b45c0b06a3cb796609fb6090aeea7173167764af0807c3780c7db0a4ecd0" prot="public">
+          <name>black_bars</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1ac6ba3b45c0b06a3cb796609fb6090aeead3e78e3d3b68cb0fbd9f66dcaef93cea" prot="public">
+          <name>extended</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="5" column="5" bodyfile="libs/core/src/eu/core/layer.h" bodystart="5" bodyend="5"/>
+      </memberdef>
+      <memberdef kind="enum" id="namespaceeu_1_1core_1af4fa494e006059dce5d3f4187bbb80f6" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>MouseBehaviour</name>
+        <qualifiedname>eu::core::MouseBehaviour</qualifiedname>
+        <enumvalue id="namespaceeu_1_1core_1af4fa494e006059dce5d3f4187bbb80f6afea087517c26fadd409bd4b9dc642555" prot="public">
+          <name>normal</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1af4fa494e006059dce5d3f4187bbb80f6a197a55dab3fecbc7d994f2ba66a92222" prot="public">
+          <name>wrap_within_window</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1af4fa494e006059dce5d3f4187bbb80f6ab94e97963431fdc1086c18b725454d99" prot="public">
+          <name>relative_only</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/mousebehaviour.h" line="6" column="5" bodyfile="libs/core/src/eu/core/mousebehaviour.h" bodystart="7" bodyend="9"/>
+      </memberdef>
       <member refid="group__render_1ga6ebb0c1fbb5227cfb8bbd4fea1a9cb86" kind="enum"><name>UniformType</name></member>
       <member refid="group__vertex-layout_1ga5f0685f8f017fd2ba9d143646266b46e" kind="enum"><name>VertexType</name></member>
     </sectiondef>
@@ -1806,6 +1906,29 @@
       <member refid="group__vertex-layout_1ga510273e803bc110171edbb624cd2e937" kind="typedef"><name>VertexTypes</name></member>
     </sectiondef>
     <sectiondef kind="func">
+      <member refid="group__render_1gaa8a92d69f9c06e336ae26cc1aaedcb7b" kind="function"><name>create_vectors</name></member>
+      <member refid="group__render_1gaa8ee1ba48f4c4af22e60847820f7f4e3" kind="function"><name>create_view_from_world_mat</name></member>
+      <member refid="group__render_1gaef4a76687cdbd5ce5b35e0856499e801" kind="function"><name>compile</name></member>
+      <member refid="group__render_1gaf4df8ea3c3d15d907f4cf9f014cab61a" kind="function"><name>compile</name></member>
+      <member refid="group__render_1ga27194f2a64ec77e4e108aae63bf6da8c" kind="function"><name>screen_from_world</name></member>
+      <memberdef kind="function" id="namespaceeu_1_1core_1a00f62e2104ee55008b72c4975a9b44e7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::string</type>
+        <definition>std::string eu::core::to_string</definition>
+        <argsstring>(const CameraFrame &amp;cf)</argsstring>
+        <name>to_string</name>
+        <qualifiedname>eu::core::to_string</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1CameraFrame" kindref="compound">CameraFrame</ref> &amp;</type>
+          <declname>cf</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="34" column="17" declfile="libs/core/src/eu/core/camera3.editor.h" declline="34" declcolumn="17"/>
+      </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1core_1af94c14f2ea5d459dc72b5e5f51eb66b6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::optional&lt; <ref refid="structeu_1_1core_1_1StartEndIntersection" kindref="compound">StartEndIntersection</ref> &gt;</type>
         <definition>std::optional&lt; StartEndIntersection &gt; eu::core::get_intersection</definition>
@@ -2085,6 +2208,130 @@
         </inbodydescription>
         <location file="libs/core/src/eu/core/key.h" line="270" column="5" declfile="libs/core/src/eu/core/key.h" declline="270" declcolumn="5"/>
       </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1core_1a3ece4ce466a919405b9b0596e00628ac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structeu_1_1core_1_1Layer" kindref="compound">Layer</ref></type>
+        <definition>Layer eu::core::with_layer</definition>
+        <argsstring>(const InputCommand &amp;rc, const LayoutData &amp;ld)</argsstring>
+        <name>with_layer</name>
+        <qualifiedname>eu::core::with_layer</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1InputCommand" kindref="compound">InputCommand</ref> &amp;</type>
+          <declname>rc</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1LayoutData" kindref="compound">LayoutData</ref> &amp;</type>
+          <declname>ld</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="35" column="11" declfile="libs/core/src/eu/core/layer.h" declline="35" declcolumn="11"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1core_1a39e3db688b664f415426dc83111e6fa8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structeu_1_1core_1_1Layer" kindref="compound">Layer</ref></type>
+        <definition>Layer eu::core::with_layer</definition>
+        <argsstring>(const InputCommand &amp;rc, const LerpData &amp;ld)</argsstring>
+        <name>with_layer</name>
+        <qualifiedname>eu::core::with_layer</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1InputCommand" kindref="compound">InputCommand</ref> &amp;</type>
+          <declname>rc</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1LerpData" kindref="compound">LerpData</ref> &amp;</type>
+          <declname>ld</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="36" column="11" declfile="libs/core/src/eu/core/layer.h" declline="36" declcolumn="11"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1core_1ab26da9a02b157fe3f2cdaa79f2842fb5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structeu_1_1core_1_1Layer" kindref="compound">Layer</ref></type>
+        <definition>Layer eu::core::create_layer</definition>
+        <argsstring>(const ViewportDef &amp;vp)</argsstring>
+        <name>create_layer</name>
+        <qualifiedname>eu::core::create_layer</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1ViewportDef" kindref="compound">ViewportDef</ref> &amp;</type>
+          <declname>vp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="50" column="11" declfile="libs/core/src/eu/core/layer.h" declline="50" declcolumn="11"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1core_1abd9dd762aa0fe266b5159cc13f3b07ae" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structeu_1_1core_1_1ViewportDef" kindref="compound">ViewportDef</ref></type>
+        <definition>ViewportDef eu::core::create_viewport</definition>
+        <argsstring>(const LayoutData &amp;ld, const Size &amp;size)</argsstring>
+        <name>create_viewport</name>
+        <qualifiedname>eu::core::create_viewport</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1LayoutData" kindref="compound">LayoutData</ref> &amp;</type>
+          <declname>ld</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1Size" kindref="compound">Size</ref> &amp;</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="51" column="17" declfile="libs/core/src/eu/core/layer.h" declline="51" declcolumn="17"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1core_1ab9b4199b2e8794c514bad3414a9b0709" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structeu_1_1core_1_1ViewportDef" kindref="compound">ViewportDef</ref></type>
+        <definition>ViewportDef eu::core::create_viewport</definition>
+        <argsstring>(const LerpData &amp;ld, const Size &amp;size)</argsstring>
+        <name>create_viewport</name>
+        <qualifiedname>eu::core::create_viewport</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1LerpData" kindref="compound">LerpData</ref> &amp;</type>
+          <declname>ld</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1Size" kindref="compound">Size</ref> &amp;</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="52" column="17" declfile="libs/core/src/eu/core/layer.h" declline="52" declcolumn="17"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1core_1a4876a2026be30b47180aa52b67ce6a74" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool eu::core::is_fullscreen</definition>
+        <argsstring>(const LerpData &amp;ld)</argsstring>
+        <name>is_fullscreen</name>
+        <qualifiedname>eu::core::is_fullscreen</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1LerpData" kindref="compound">LerpData</ref> &amp;</type>
+          <declname>ld</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="53" column="10" declfile="libs/core/src/eu/core/layer.h" declline="53" declcolumn="10"/>
+      </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1core_1aa3fd6f79a15211ba7648e232eefd0e7a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1core_1_1LoadedFont" kindref="compound">LoadedFont</ref></type>
         <definition>LoadedFont eu::core::get_characters_from_single_image</definition>
@@ -2181,6 +2428,25 @@
       </memberdef>
       <member refid="group__scurcve_1ga0cdb84f66f339894b8af5d17cb395f65" kind="function"><name>s_curve_from_input</name></member>
       <member refid="group__scurcve_1ga7b67c48a7749ea27a30bcf466601f027" kind="function"><name>calculate_s_curve</name></member>
+      <memberdef kind="function" id="namespaceeu_1_1core_1a6a006fd37881ab03f6d65f7a2598b626" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structeu_1_1core_1_1CameraVectors" kindref="compound">CameraVectors</ref></type>
+        <definition>CameraVectors eu::core::create_vectors</definition>
+        <argsstring>(const Ypr &amp;rotation)</argsstring>
+        <name>create_vectors</name>
+        <qualifiedname>eu::core::create_vectors</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1Ypr" kindref="compound">Ypr</ref> &amp;</type>
+          <declname>rotation</declname>
+        </param>
+        <briefdescription>
+<para>Capture the local space of a &quot;camera&quot; us ing only the rotation. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/space.h" line="16" column="15" declfile="libs/core/src/eu/core/space.h" declline="16" declcolumn="15"/>
+      </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1core_1ad3f36d909999b06a802cccad7d08e004" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1core_1_1SphereAndPosition" kindref="compound">SphereAndPosition</ref></type>
         <definition>SphereAndPosition eu::core::build_bounding_sphere</definition>
@@ -2328,6 +2594,6 @@
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libs/core/src/eu/core/collisionmesh.h" line="7" column="1"/>
+    <location file="libs/core/src/eu/core/camera.h" line="5" column="1"/>
   </compounddef>
 </doxygen>

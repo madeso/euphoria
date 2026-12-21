@@ -68,6 +68,7 @@
     </invincdepgraph>
     <innerclass refid="structeu_1_1render_1_1LineDrawer" prot="public">eu::render::LineDrawer</innerclass>
     <innernamespace refid="namespaceeu">eu</innernamespace>
+    <innernamespace refid="namespaceeu_1_1core">eu::core</innernamespace>
     <innernamespace refid="namespaceeu_1_1render">eu::render</innernamespace>
     <briefdescription>
     </briefdescription>

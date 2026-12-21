@@ -7,7 +7,7 @@
     <includes refid="scurve_8h" local="yes">eu/core/scurve.h</includes>
     <includes refid="material_8h" local="yes">eu/render/material.h</includes>
     <includes refid="vertex__layout_8h" local="yes">eu/core/vertex_layout.h</includes>
-    <includes refid="space_8h" local="yes">eu/render/space.h</includes>
+    <includes refid="space_8h" local="yes">eu/core/space.h</includes>
     <includedby refid="fullscreen_8h" local="yes">libs/render/src/eu/render/fullscreen.h</includedby>
     <includedby refid="renderer_8h" local="yes">libs/render/src/eu/render/renderer.h</includedby>
     <includedby refid="renderer_8pimpl_8h" local="yes">libs/render/src/eu/render/renderer.pimpl.h</includedby>
@@ -23,6 +23,10 @@
       <node id="4">
         <label>eu/core/scurve.h</label>
         <link refid="scurve_8h"/>
+      </node>
+      <node id="16">
+        <label>eu/core/space.h</label>
+        <link refid="space_8h"/>
       </node>
       <node id="12">
         <label>eu/core/vertex_layout.h</label>
@@ -65,10 +69,6 @@
         <link refid="shader_8source_8h"/>
         <childnode refid="12" relation="include">
         </childnode>
-      </node>
-      <node id="16">
-        <label>eu/render/space.h</label>
-        <link refid="space_8h"/>
       </node>
       <node id="6">
         <label>eu/render/texture.h</label>

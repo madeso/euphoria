@@ -2,6 +2,25 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="key_8h" kind="file" language="C++">
     <compoundname>key.h</compoundname>
+    <includedby refid="fpscontroller_8h" local="yes">libs/core/src/eu/core/fpscontroller.h</includedby>
+    <invincdepgraph>
+      <node id="3">
+        <label>libs/core/src/eu/core/camera3.editor.h</label>
+        <link refid="camera3_8editor_8h"/>
+      </node>
+      <node id="2">
+        <label>libs/core/src/eu/core/fpscontroller.h</label>
+        <link refid="fpscontroller_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>libs/core/src/eu/core/key.h</label>
+        <link refid="key_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
     <innernamespace refid="namespaceeu">eu</innernamespace>
     <innernamespace refid="namespaceeu_1_1core">eu::core</innernamespace>
     <briefdescription>

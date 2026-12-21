@@ -24,6 +24,7 @@
     <innerclass refid="structeu_1_1render_1_1DebugLine" prot="public">eu::render::DebugLine</innerclass>
     <innerclass refid="structeu_1_1render_1_1DebugRender" prot="public">eu::render::DebugRender</innerclass>
     <innernamespace refid="namespaceeu">eu</innernamespace>
+    <innernamespace refid="namespaceeu_1_1core">eu::core</innernamespace>
     <innernamespace refid="namespaceeu_1_1render">eu::render</innernamespace>
     <briefdescription>
     </briefdescription>

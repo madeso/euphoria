@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1core_1_1Layer" kind="struct" language="C++" prot="public">
+    <compoundname>eu::core::Layer</compoundname>
+    <derivedcompoundref refid="structeu_1_1render_1_1RenderLayer2" prot="public" virt="non-virtual">eu::render::RenderLayer2</derivedcompoundref>
+    <derivedcompoundref refid="structeu_1_1render_1_1RenderLayer3" prot="public" virt="non-virtual">eu::render::RenderLayer3</derivedcompoundref>
+    <includes refid="layer_8h" local="no">layer.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1core_1_1Layer_1ac03c43c338681627f7aa4dade757031d" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1Rect" kindref="compound">Rect</ref></type>
+        <definition>Rect eu::core::Layer::viewport_aabb_in_worldspace</definition>
+        <argsstring></argsstring>
+        <name>viewport_aabb_in_worldspace</name>
+        <qualifiedname>eu::core::Layer::viewport_aabb_in_worldspace</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="9" column="14" bodyfile="libs/core/src/eu/core/layer.h" bodystart="9" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1Layer_1ab896755d7d1b71c16728d9d907d3ea49" prot="public" static="no" mutable="no">
+        <type><ref refid="structeu_1_1Rect" kindref="compound">Rect</ref></type>
+        <definition>Rect eu::core::Layer::screen</definition>
+        <argsstring></argsstring>
+        <name>screen</name>
+        <qualifiedname>eu::core::Layer::screen</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="10" column="14" bodyfile="libs/core/src/eu/core/layer.h" bodystart="10" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structeu_1_1core_1_1Layer_1ac750829d9d70dccbc7207352681ab560" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structeu_1_1v2" kindref="compound">v2</ref></type>
+        <definition>v2 eu::core::Layer::mouse_to_world</definition>
+        <argsstring>(const v2 &amp;p) const</argsstring>
+        <name>mouse_to_world</name>
+        <qualifiedname>eu::core::Layer::mouse_to_world</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1v2" kindref="compound">v2</ref> &amp;</type>
+          <declname>p</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="12" column="13"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>eu::core::Layer</label>
+        <link refid="structeu_1_1core_1_1Layer"/>
+      </node>
+      <node id="2">
+        <label>eu::render::RenderLayer2</label>
+        <link refid="structeu_1_1render_1_1RenderLayer2"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>eu::render::RenderLayer3</label>
+        <link refid="structeu_1_1render_1_1RenderLayer3"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>eu::Rect</label>
+        <link refid="structeu_1_1Rect"/>
+      </node>
+      <node id="1">
+        <label>eu::core::Layer</label>
+        <link refid="structeu_1_1core_1_1Layer"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>screen</edgelabel>
+          <edgelabel>viewport_aabb_in_worldspace</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="libs/core/src/eu/core/layer.h" line="7" column="5" bodyfile="libs/core/src/eu/core/layer.h" bodystart="8" bodyend="13"/>
+    <listofallmembers>
+      <member refid="structeu_1_1core_1_1Layer_1ac750829d9d70dccbc7207352681ab560" prot="public" virt="non-virtual"><scope>eu::core::Layer</scope><name>mouse_to_world</name></member>
+      <member refid="structeu_1_1core_1_1Layer_1ab896755d7d1b71c16728d9d907d3ea49" prot="public" virt="non-virtual"><scope>eu::core::Layer</scope><name>screen</name></member>
+      <member refid="structeu_1_1core_1_1Layer_1ac03c43c338681627f7aa4dade757031d" prot="public" virt="non-virtual"><scope>eu::core::Layer</scope><name>viewport_aabb_in_worldspace</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

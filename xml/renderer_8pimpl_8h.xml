@@ -19,6 +19,10 @@
         <label>eu/core/scurve.h</label>
         <link refid="scurve_8h"/>
       </node>
+      <node id="25">
+        <label>eu/core/space.h</label>
+        <link refid="space_8h"/>
+      </node>
       <node id="16">
         <label>eu/core/uniform_buffer.h</label>
         <link refid="core_2src_2eu_2core_2uniform__buffer_8h"/>
@@ -110,10 +114,6 @@
         </childnode>
         <childnode refid="7" relation="include">
         </childnode>
-      </node>
-      <node id="25">
-        <label>eu/render/space.h</label>
-        <link refid="space_8h"/>
       </node>
       <node id="11">
         <label>eu/render/state.h</label>

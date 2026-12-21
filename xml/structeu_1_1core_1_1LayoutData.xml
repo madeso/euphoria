@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structeu_1_1core_1_1LayoutData" kind="struct" language="C++" prot="public">
+    <compoundname>eu::core::LayoutData</compoundname>
+    <includes refid="layer_8h" local="no">layer.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structeu_1_1core_1_1LayoutData_1a44a40f8cbc4dd0dca947036054f330fb" prot="public" static="no" mutable="no">
+        <type><ref refid="namespaceeu_1_1core_1ac6ba3b45c0b06a3cb796609fb6090aee" kindref="member">ViewportStyle</ref></type>
+        <definition>ViewportStyle eu::core::LayoutData::style</definition>
+        <argsstring></argsstring>
+        <name>style</name>
+        <qualifiedname>eu::core::LayoutData::style</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="18" column="23" bodyfile="libs/core/src/eu/core/layer.h" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1LayoutData_1a4481011401c2af4fd2677a618467d952" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float eu::core::LayoutData::requested_width</definition>
+        <argsstring></argsstring>
+        <name>requested_width</name>
+        <qualifiedname>eu::core::LayoutData::requested_width</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="19" column="15" bodyfile="libs/core/src/eu/core/layer.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structeu_1_1core_1_1LayoutData_1a8bc18dd315a329771912021efb15c5d9" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float eu::core::LayoutData::requested_height</definition>
+        <argsstring></argsstring>
+        <name>requested_height</name>
+        <qualifiedname>eu::core::LayoutData::requested_height</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/layer.h" line="20" column="15" bodyfile="libs/core/src/eu/core/layer.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="libs/core/src/eu/core/layer.h" line="16" column="5" bodyfile="libs/core/src/eu/core/layer.h" bodystart="17" bodyend="21"/>
+    <listofallmembers>
+      <member refid="structeu_1_1core_1_1LayoutData_1a8bc18dd315a329771912021efb15c5d9" prot="public" virt="non-virtual"><scope>eu::core::LayoutData</scope><name>requested_height</name></member>
+      <member refid="structeu_1_1core_1_1LayoutData_1a4481011401c2af4fd2677a618467d952" prot="public" virt="non-virtual"><scope>eu::core::LayoutData</scope><name>requested_width</name></member>
+      <member refid="structeu_1_1core_1_1LayoutData_1a44a40f8cbc4dd0dca947036054f330fb" prot="public" virt="non-virtual"><scope>eu::core::LayoutData</scope><name>style</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

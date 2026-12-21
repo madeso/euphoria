@@ -2,23 +2,23 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
   <compounddef id="shadow_8h" kind="file" language="C++">
     <compoundname>shadow.h</compoundname>
-    <includes refid="camera_8h" local="yes">eu/render/camera.h</includes>
+    <includes refid="camera_8h" local="yes">eu/core/camera.h</includes>
     <incdepgraph>
       <node id="2">
-        <label>eu/render/camera.h</label>
+        <label>eu/core/camera.h</label>
         <link refid="camera_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
+      </node>
+      <node id="3">
+        <label>eu/core/space.h</label>
+        <link refid="space_8h"/>
       </node>
       <node id="1">
         <label>libs/render/src/eu/render/shadow.h</label>
         <link refid="shadow_8h"/>
         <childnode refid="2" relation="include">
         </childnode>
-      </node>
-      <node id="3">
-        <label>eu/render/space.h</label>
-        <link refid="space_8h"/>
       </node>
     </incdepgraph>
     <innernamespace refid="namespaceeu">eu</innernamespace>

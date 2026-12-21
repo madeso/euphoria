@@ -89,7 +89,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a411b9b43d0f30d70df3ff49670dbbfa0" id="r_a411b9b43d0f30d70df3ff49670dbbfa0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a411b9b43d0f30d70df3ff49670dbbfa0">operator=</a> (const <a class="el" href="#aa872acda7f9ad608ef6965eb81d3e7c2">CompiledMaterial</a> &amp;)=delete</td></tr>
 <tr class="memitem:aabf944921d1f990e4e952399d2a892ef" id="r_aabf944921d1f990e4e952399d2a892ef"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aabf944921d1f990e4e952399d2a892ef">operator=</a> (<a class="el" href="#aa872acda7f9ad608ef6965eb81d3e7c2">CompiledMaterial</a> &amp;&amp;)=delete</td></tr>
 <tr class="memitem:afec178df7d23558c8837eeec3d638961" id="r_afec178df7d23558c8837eeec3d638961"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afec178df7d23558c8837eeec3d638961">use_shader</a> (const <a class="el" href="structeu_1_1render_1_1RenderContext.html">RenderContext</a> &amp;)=0</td></tr>
-<tr class="memitem:ab4d3edb9b4e6c867c1e6d7a4079b8be0" id="r_ab4d3edb9b4e6c867c1e6d7a4079b8be0"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab4d3edb9b4e6c867c1e6d7a4079b8be0">set_uniforms</a> (const <a class="el" href="structeu_1_1render_1_1RenderContext.html">RenderContext</a> &amp;, const <a class="el" href="structeu_1_1render_1_1CompiledCamera.html">CompiledCamera</a> &amp;, const std::optional&lt; <a class="el" href="structeu_1_1m4.html">m4</a> &gt; &amp;)=0</td></tr>
+<tr class="memitem:aeba32aa5e29120b558d1a30c53ea7274" id="r_aeba32aa5e29120b558d1a30c53ea7274"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeba32aa5e29120b558d1a30c53ea7274">set_uniforms</a> (const <a class="el" href="structeu_1_1render_1_1RenderContext.html">RenderContext</a> &amp;, const <a class="el" href="structeu_1_1core_1_1CompiledCamera.html">core::CompiledCamera</a> &amp;, const std::optional&lt; <a class="el" href="structeu_1_1m4.html">m4</a> &gt; &amp;)=0</td></tr>
 <tr class="memitem:a8db10f7666b0f1aa6c0d9b355b25bbd5" id="r_a8db10f7666b0f1aa6c0d9b355b25bbd5"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8db10f7666b0f1aa6c0d9b355b25bbd5">bind_textures</a> (const <a class="el" href="structeu_1_1render_1_1RenderContext.html">RenderContext</a> &amp;, <a class="el" href="structeu_1_1render_1_1State.html">State</a> *states, <a class="el" href="structeu_1_1render_1_1Assets.html">Assets</a> *assets)=0</td></tr>
 <tr class="memitem:affa65bd79daa45a5000a30ef2368f013" id="r_affa65bd79daa45a5000a30ef2368f013"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#affa65bd79daa45a5000a30ef2368f013">apply_lights</a> (const <a class="el" href="structeu_1_1render_1_1RenderContext.html">RenderContext</a> &amp;, const <a class="el" href="structeu_1_1render_1_1Lights.html">Lights</a> &amp;lights, const <a class="el" href="structeu_1_1render_1_1RenderSettings.html">RenderSettings</a> &amp;settings, <a class="el" href="structeu_1_1render_1_1State.html">State</a> *states, <a class="el" href="structeu_1_1render_1_1Assets.html">Assets</a> *assets)=0</td></tr>
 <tr class="memitem:aed3b15497f1e6bd6a1eca1e1ca838290" id="r_aed3b15497f1e6bd6a1eca1e1ca838290"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed3b15497f1e6bd6a1eca1e1ca838290">is_transparent</a> () const =0</td></tr>
@@ -97,7 +97,7 @@ Public Member Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Base class for all materials. </p>
 
-<p class="definition">Definition at line <a class="el" href="material_8h_source.html#l00028">28</a> of file <a class="el" href="material_8h_source.html">material.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="material_8h_source.html#l00032">32</a> of file <a class="el" href="material_8h_source.html">material.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="aa872acda7f9ad608ef6965eb81d3e7c2" name="aa872acda7f9ad608ef6965eb81d3e7c2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa872acda7f9ad608ef6965eb81d3e7c2">&#9670;&#160;</a></span>CompiledMaterial() <span class="overload">[1/3]</span></h2>
@@ -359,8 +359,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ab4d3edb9b4e6c867c1e6d7a4079b8be0" name="ab4d3edb9b4e6c867c1e6d7a4079b8be0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab4d3edb9b4e6c867c1e6d7a4079b8be0">&#9670;&#160;</a></span>set_uniforms()</h2>
+<a id="aeba32aa5e29120b558d1a30c53ea7274" name="aeba32aa5e29120b558d1a30c53ea7274"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeba32aa5e29120b558d1a30c53ea7274">&#9670;&#160;</a></span>set_uniforms()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -376,7 +376,7 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structeu_1_1render_1_1CompiledCamera.html">CompiledCamera</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1core_1_1CompiledCamera.html">core::CompiledCamera</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -391,7 +391,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Implemented in <a class="el" href="structeu_1_1render_1_1DefaultCompiledMaterial.html#a8d4fa58f841ff2fddd1bcc012f012194">eu::render::DefaultCompiledMaterial</a>, and <a class="el" href="structeu_1_1render_1_1UnlitCompiledMaterial.html#af0dfdaafca15e0fce204168ce15657ea">eu::render::UnlitCompiledMaterial</a>.</p>
+<p>Implemented in <a class="el" href="structeu_1_1render_1_1DefaultCompiledMaterial.html#ab29e82fdc304fc7292b72ccc7dc39ec0">eu::render::DefaultCompiledMaterial</a>, and <a class="el" href="structeu_1_1render_1_1UnlitCompiledMaterial.html#a7140a4ef6eb6d4848b77256542d762a6">eu::render::UnlitCompiledMaterial</a>.</p>
 
 </div>
 </div>
