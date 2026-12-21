@@ -25,13 +25,14 @@ namespace
         using namespace eu;
         using namespace eu::core;
 
-        v3 from_world_to_clip(const CompiledCamera& cam, const v3& in_world)
-        {
-            const v4 v = cam.clip_from_world * v4{ in_world, 1 };
-
-            // divide by w to get back to the 1.0f coordinate space
-            return v3{ v.x, v.y, v.z } / v.w;
-        }
+        // unused
+        // v3 from_world_to_clip(const CompiledCamera& cam, const v3& in_world)
+        // {
+        //     const v4 v = cam.clip_from_world * v4{ in_world, 1 };
+        // 
+        //     // divide by w to get back to the 1.0f coordinate space
+        //     return v3{ v.x, v.y, v.z } / v.w;
+        // }
 
         v3 from_clip_to_world(const CompiledCamera& cam, const v3& in_clip)
         {
