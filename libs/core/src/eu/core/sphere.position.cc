@@ -1,6 +1,6 @@
-#include <algorithm>
-
 #include "eu/core/sphere.position.h"
+
+#include <algorithm>
 
 namespace
 {
@@ -42,7 +42,7 @@ namespace eu::core
 
         return
         {
-            .sphere = Sphere{sqrt(radius_squared)},
+            .sphere = Sphere{std::sqrt(radius_squared)},
             .center = center
         };
     }
