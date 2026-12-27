@@ -12,6 +12,7 @@ embed(embedded
 
 set(src
     src/eu/editor/main.cc
+    src/eu/editor/icons.h
 
     src/eu/editor/tool.cc src/eu/editor/tool.h
     src/eu/editor/keyboardstate.cc src/eu/editor/keyboardstate.h
@@ -23,6 +24,12 @@ set(src
     src/eu/editor/filelist.cc src/eu/editor/filelist.h
     src/eu/editor/guizmo.cc src/eu/editor/guizmo.h
     src/eu/editor/app.cc src/eu/editor/app.h
+    src/eu/editor/helptexthover.cc src/eu/editor/helptexthover.h
+    
+    src/eu/editor/tool_notool.cc src/eu/editor/tool_notool.h
+    src/eu/editor/tool_placemeshonplane.cc src/eu/editor/tool_placemeshonplane.h
+
+    
 
     src/eu/editor/pch.private.h
 )

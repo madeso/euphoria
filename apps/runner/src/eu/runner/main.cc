@@ -397,7 +397,7 @@ struct FollowCameraSystem : runner::EntitySystem
         }
         log.add(fmt::format("updated rotation: {}", *look_at));
 
-        const auto mat = m4::From_Translation(pos) * m4::From(*look_at);
+        const auto mat = core::Camera::Create_Camera_Matrix(pos, *look_at);
         camera->set_transform(mat);
     }
 };

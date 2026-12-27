@@ -195,13 +195,13 @@ core::CompiledCamera compile_the_shadow_camera(
 	if (settings.use_tight_fit_shadows)
 	{
 		return internal::calculate_tight_fitting_camera_around_perspective(
-			core::compile(camera, window_size), create_vectors(light).front
+			core::compile_camera(camera, window_size), create_vectors(light).front
 		);
 	}
 	else
 	{
 		const auto cam = internal::shadow_cam_from_light(light, world, camera);
-		return core::compile(cam, settings.shadow_map_resolution);
+		return core::compile_camera(cam, settings.shadow_map_resolution);
 	}
 }
 

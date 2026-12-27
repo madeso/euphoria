@@ -34,6 +34,7 @@ set(core_src
     src/eu/core/camera3.editor.cc src/eu/core/camera3.editor.h
     src/eu/core/sensitivity.cc src/eu/core/sensitivity.h
     src/eu/core/layer.cc src/eu/core/layer.h
+    src/eu/core/plane.cc src/eu/core/plane.h
 
 
     src/eu/core/pch.private.h

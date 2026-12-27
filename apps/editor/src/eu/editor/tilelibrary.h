@@ -4,12 +4,6 @@
 
 #include "eu/render/world.h"
 
-
-namespace eu::io
-{
-    struct FileSystem;
-}
-
 namespace eu::editor
 {
     struct Tile
@@ -33,7 +27,7 @@ namespace eu::editor
 
     struct TileLibrary
     {
-        TileLibrary(io::FileSystem* fs);
+        TileLibrary() = default;
 
 
         std::shared_ptr<Tile>
@@ -52,7 +46,6 @@ namespace eu::editor
         );
 
 
-        io::FileSystem* file_system;
         std::vector<std::shared_ptr<Tile>> tiles;
     };
 

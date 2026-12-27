@@ -4,6 +4,7 @@
 
 #include "eu/core/key.h"
 #include "eu/core/camera.h"
+#include "eu/core/layer.h"
 #include "eu/core/sphere.position.h"
 
 #include "eu/editor/toolstack.h"
@@ -39,7 +40,7 @@ namespace eu::editor
         render::World* world;
         editor::TileLibrary* tile_library;
         core::CompiledCamera camera;
-        Rect viewport;
+        core::Layer viewport;
 
         v2 mouse;
         ToolStack tools;

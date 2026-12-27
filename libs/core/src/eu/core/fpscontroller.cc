@@ -64,7 +64,7 @@ namespace eu::core
         case Key::right: move_right(down); return;
 
         case Key::space: move_up(down); return;
-        case Key::ctrl_left: move_down(down); return;
+        case Key::lctrl: move_down(down); return;
         default: return;
         }
     }

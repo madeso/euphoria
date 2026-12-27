@@ -1517,6 +1517,22 @@ bool button(const char* label, ButtonStyle style, const std::optional<ImVec2>& b
     return clicked;
 }
 
+bool toggle(const char* label, bool down, const std::optional<ImVec2>& button_size)
+{
+    // todo(Gustav): update to use different colors/styles?
+    return button(label, down ? ButtonStyle::primary : ButtonStyle::secondary, button_size);
+}
+
+bool toggle(const char* label, bool* state, const std::optional<ImVec2>& button_size)
+{
+    const auto changed = toggle(label, *state, button_size);
+    if (changed)
+    {
+        *state = !*state;
+    }
+    return changed;
+}
+
 bool centered_button(const char* label, ButtonStyle style, const std::optional<ImVec2>& button_size)
 {
     const auto window_width = ImGui::GetContentRegionAvail().x;
@@ -1853,6 +1869,106 @@ SCurveGuiState::SCurveGuiState(float x, float y)
 
 
 
+
+// stolen from ShowExampleAppFixedOverlay function in imgui_demo
+bool
+begin_fixed_overlay
+(
+    Corner corner,
+    const std::string& title,
+    float a_distance,
+    float a_distance_y
+)
+{
+    const int corner_int = static_cast<int>(corner);
+    // const float distance = 10.0f;
+    const auto distance_x = a_distance;
+    const auto distance_y = a_distance_y > 0 ? a_distance_y : a_distance;
+    const auto size = ImGui::GetIO().DisplaySize;
+    const ImVec2 window_pos = corner == Corner::center
+        ? ImVec2(size.x / 2, size.y / 2)
+        : ImVec2
+        (
+            (corner_int & 1) != 0
+            ? size.x - distance_x
+            : distance_x,
+            (corner_int & 2) != 0
+            ? size.y - distance_y
+            : distance_y
+        );
+    const ImVec2 window_pos_pivot = corner == Corner::center
+        ? ImVec2(0.5f, 0.5f)
+        : ImVec2
+        (
+            (corner_int & 1) != 0 ? 1.0f : 0.0f,
+            (corner_int & 2) != 0 ? 1.0f : 0.0f
+        );
+    ImGui::SetNextWindowPos(window_pos, ImGuiCond_Always, window_pos_pivot);
+
+    return ImGui::Begin(
+        title.c_str(),
+        nullptr,
+        ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_NoResize
+        | ImGuiWindowFlags_AlwaysAutoResize
+        | ImGuiWindowFlags_NoMove
+        | ImGuiWindowFlags_NoSavedSettings);
+}
+
+
+
+bool
+imgui_angle_slider
+(
+    const char* name,
+    An* angle,
+    const An& mindeg,
+    const An& maxdeg
+)
+{
+    ASSERT(angle);
+
+    float degrees = angle->as_degrees();
+    const auto value_was_changed = ImGui::SliderFloat
+    (
+        name,
+        &degrees,
+        mindeg.as_degrees(),
+        maxdeg.as_degrees()
+    );
+
+    if (value_was_changed)
+    {
+        *angle = An::from_degrees(degrees);
+    }
+
+    return value_was_changed;
+}
+
+
+bool
+imgui_angle_slider
+(
+    const char* name,
+    An* angle
+)
+{
+    ASSERT(angle);
+
+    float degrees = angle->as_degrees();
+    const auto value_was_changed = ImGui::DragFloat
+    (
+        name,
+        &degrees
+    );
+
+    if (value_was_changed)
+    {
+        *angle = An::from_degrees(degrees);
+        angle->wrap();
+    }
+
+    return value_was_changed;
+}
 
 
 

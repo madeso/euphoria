@@ -19,12 +19,6 @@ namespace eu::editor
     Tile::~Tile() = default;
 
 
-    TileLibrary::TileLibrary(io::FileSystem* fs)
-        : file_system(fs)
-    {
-    }
-
-
     std::shared_ptr<Tile>
     TileLibrary::get_first_tile()
     {

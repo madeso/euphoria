@@ -22,7 +22,7 @@ namespace internal
             return result;
         }
 
-
+        // todo(Gustav): replace with euphoria key
         std::optional<SDL_Keycode> key_from_name(const std::string& name)
         {
             static const std::unordered_map<std::string, SDL_Keycode> key_map = {

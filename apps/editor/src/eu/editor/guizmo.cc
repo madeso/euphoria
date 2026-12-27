@@ -8,12 +8,12 @@ namespace eu::editor::guizmo
 {
     void setup()
     {
-        ImGuizmo::SetDrawlist(ImGui::GetForegroundDrawList());
     }
 
 
     void begin()
     {
+        ImGuizmo::SetDrawlist(ImGui::GetForegroundDrawList());
         ImGuizmo::BeginFrame();
     }
 

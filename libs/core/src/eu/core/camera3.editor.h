@@ -56,7 +56,7 @@ namespace eu::core
         ) = 0;
 
         virtual void
-        on_scroll(EditorCamera3* owner, int dx, int dy) = 0;
+        on_scroll(EditorCamera3* owner, float dx, float dy) = 0;
 
         virtual void on_camera_start(EditorCamera3* owner) = 0;
         virtual void on_camera_stop(EditorCamera3* owner) = 0;
@@ -107,7 +107,7 @@ namespace eu::core
         );
 
         void on_mouse_move(float dx, float dy);
-        void on_scroll(int dx, int dy);
+        void on_scroll(float dx, float dy);
         void on_key(Key key, bool down);
         void on_camera_start();
         void on_camera_stop();
@@ -123,6 +123,9 @@ namespace eu::core
 
         virtual std::optional<v3> raycast (const nr3& ray) = 0;
     };
+
+    // todo(Gustav): move to a better place
+    std::optional<nr3> from_mouse_to_unit_ray(const CompiledCamera& camera, const Layer& viewport, const v2& mouse);
 }
 
 ADD_DEFAULT_FORMATTER(eu::core::CameraFrame, std::string, eu::core::to_string);

@@ -33,4 +33,9 @@ constexpr int int_from_unsigned_int(unsigned int i)
 	return static_cast<int>(i);
 }
 
+constexpr float float_from_sizet(std::size_t i)
+{
+    return static_cast<float>(i);
+}
+
 }

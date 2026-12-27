@@ -7,9 +7,27 @@ namespace
 {
     namespace internal
     {
-        auto list_files(const std::string& dir)
+        std::vector<std::filesystem::directory_entry> list_files(const std::string& dir)
         {
-            return std::filesystem::recursive_directory_iterator{ dir };
+            try
+            {
+                std::vector<std::filesystem::directory_entry> ret;
+                auto listed_files = std::filesystem::recursive_directory_iterator{ std::filesystem::current_path() / dir };
+                for (const auto& relative_file : listed_files)
+                {
+                    ret.emplace_back(relative_file);
+                }
+                return ret;
+            }
+            catch (std::filesystem::filesystem_error const& ex)
+            {
+                LOG_ERR("Failed to list files: {}. code: {} message: {} category: {}",
+                    ex.what(),
+                    ex.code().value(),
+                    ex.code().message(),
+                    ex.code().category().name());
+                return {};
+            }
         }
     }
 }

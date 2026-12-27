@@ -153,8 +153,8 @@ constexpr Hsl hsl(int deg, float s, float l)
 	return {.hue = An::from_degrees(static_cast<float>(deg)), .saturation = s / 100.0f, .lightness = l / 100.0f};
 }
 
-constexpr auto white = eu::Rgb{1.0f, 1.0f, 1.0f};
-constexpr auto black = eu::Rgb{0.0f, 0.0f, 0.0f};
+constexpr auto white = rgb(255, 255, 255);
+constexpr auto black = rgb(0, 0, 0);
 
 constexpr auto hot_pink = rgb(255, 105, 180);
 
@@ -166,5 +166,37 @@ constexpr eu::Rgb yellow = rgb(240, 228, 66);
 constexpr eu::Rgb blue = rgb(0, 114, 178);
 constexpr eu::Rgb red_vermillion = rgb(213, 94, 0);
 constexpr eu::Rgb purple_redish = rgb(204, 121, 167);
+
+// initially based on http://alumni.media.mit.edu/~wad/color/palette.html
+// pure- colors are values directly from wikipedia
+
+constexpr auto light_gray = rgb(160, 160, 160);
+constexpr auto gray = rgb(127, 127, 127);
+constexpr auto dark_gray = rgb(87, 87, 87);
+// constexpr auto red = rgb(173, 35, 35);
+// constexpr auto pure_red = rgb(255, 0, 0);
+// constexpr auto blue = rgb(42, 75, 215);
+// constexpr auto pure_blue = rgb(0, 0, 255);
+// constexpr auto light_blue = rgb(157, 175, 255);
+// constexpr auto normal_blue = rgb(127, 127, 255);
+// constexpr auto cornflower_blue = rgb(100, 149, 237);
+// constexpr auto green = rgb(29, 105, 20);
+// constexpr auto pure_green = rgb(0, 255, 0);
+// constexpr auto light_green = rgb(129, 197, 122);
+// constexpr auto yellow = rgb(255, 238, 51);
+// constexpr auto pure_yellow = rgb(255, 255, 0);
+// constexpr auto orange = rgb(255, 146, 51);
+// constexpr auto pure_orange = rgb(255, 127, 0);
+// constexpr auto brown = rgb(129, 74, 25);
+// constexpr auto pure_brown = rgb(250, 75, 0);
+// constexpr auto purple = rgb(129, 38, 192);
+// constexpr auto pure_purple = rgb(128, 0, 128);
+// constexpr auto pink = rgb(255, 205, 243);
+// constexpr auto pure_pink = rgb(255, 192, 203);
+// constexpr auto pure_beige = rgb(245, 245, 220);
+// constexpr auto tan = rgb(233, 222, 187);
+// constexpr auto pure_tan = rgb(210, 180, 140);
+// constexpr auto cyan = rgb(41, 208, 208);
+// constexpr auto pure_cyan = rgb(0, 255, 255);
 
 }  //  namespace eu::colors

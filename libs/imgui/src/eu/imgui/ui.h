@@ -72,6 +72,9 @@ enum class ButtonStyle
 bool button(const char* label, ButtonStyle style = ButtonStyle::secondary, const std::optional<ImVec2>& button_size = std::nullopt);
 bool centered_button(const char* label, ButtonStyle style = ButtonStyle::secondary, const std::optional<ImVec2>& button_size = std::nullopt);
 
+bool toggle(const char* label, bool down, const std::optional<ImVec2>& button_size = std::nullopt);
+bool toggle(const char* label, bool* state, const std::optional<ImVec2>& button_size = std::nullopt);
+
 bool header(const char* label, bool* closeable = nullptr);
 
 void begin_disabled(bool enabled);
@@ -125,5 +128,80 @@ private:
     explicit PropTable(bool b);
 };
 
+enum class Corner
+{
+    top_left = 0,
+    top_right = 1,
+    bottom_left = 2,
+    bottom_right = 3,
+    center = 4
+};
+
+
+bool
+begin_fixed_overlay
+(
+    Corner corner,
+    const std::string& title,
+    float distance = 10.0f,
+    float distance_y = -1.0f
+);
+
+
+
+bool
+imgui_angle_slider
+(
+    const char* name,
+    An* angle,
+    const An& mindeg,
+    const An& maxdeg
+);
+
+
+bool
+imgui_angle_slider
+(
+    const char* name,
+    An* angle
+);
+
+template<typename T>
+bool imgui_combo
+(
+    const char* label,
+    T* data,
+    std::vector<std::pair<const char*, T>> values
+)
+{
+    const auto found = std::find_if
+    (
+        values.begin(), values.end(),
+        [data](const std::pair<const char*, T>& p)
+        {
+            return p.
+                second == *data;
+        }
+    );
+
+    const char* preview_value = found != values.end() ? found->first : "";
+
+    bool was_changed = false;
+
+    if (ImGui::BeginCombo(label, preview_value))
+    {
+        for (const auto& v : values)
+        {
+            if (ImGui::Selectable(v.first, v.second == *data))
+            {
+                *data = v.second;
+                was_changed = true;
+            }
+        }
+        ImGui::EndCombo();
+    }
+
+    return was_changed;
+}
 
 }

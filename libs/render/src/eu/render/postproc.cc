@@ -138,7 +138,7 @@ void RenderWorld::update(const PostProcArg& arg)
             .width = msaa_buffer->size.width,
             .height = msaa_buffer->size.height
 		});
-		arg.renderer->render_world(window_size, *arg.world, compile(*arg.camera, window_size), shadow_context);
+		arg.renderer->render_world(window_size, *arg.world, compile_camera(*arg.camera, window_size), shadow_context);
 	}
 
 	// copy msaa buffer to realized

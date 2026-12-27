@@ -26,8 +26,12 @@ namespace internal
 namespace eu::core
 {
 
-// todo(Gustav): this bit is weird, build a matrix directly and extract the in vector from it is probably better
+m4 Camera::Create_Camera_Matrix(const v3& pos, const Q& rot)
+{
+    return m4::From_Translation(pos) * m4::From(rot);
+}
 
+// todo(Gustav): this bit is weird, build a matrix directly and extract the in vector from it is probably better
 m4 create_view_from_world_mat(const v3& pos, const CameraVectors& cv)
 {
     const auto trans = m4::From_Translation(-pos);
@@ -35,7 +39,7 @@ m4 create_view_from_world_mat(const v3& pos, const CameraVectors& cv)
 	return trans * rot;
 }
 
-CompiledCamera compile(const Camera& cam, const Size& window_size)
+CompiledCamera compile_camera(const Camera& cam, const Size& window_size)
 {
 	const float aspect = window_size.height <= 0 ? 1.0f : static_cast<float>(window_size.width) / static_cast<float>(window_size.height);
 	const auto clip_from_view = m4::Create_Perspective(cam.fov, aspect, cam.near, cam.far);
@@ -53,7 +57,7 @@ CompiledCamera compile(const Camera& cam, const Size& window_size)
 	};
 }
 
-CompiledCamera compile(const OrthoCamera& cam, const Size& window_size)
+CompiledCamera compile_camera(const OrthoCamera& cam, const Size& window_size)
 {
 	const float aspect = static_cast<float>(window_size.width) / static_cast<float>(window_size.height);
 

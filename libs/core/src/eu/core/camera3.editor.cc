@@ -153,7 +153,7 @@ namespace
         };
 
         std::optional<float>
-            calc_zoom_move(int dx, int dy, float length, EditorCamera3* owner)
+            calc_zoom_move(float dx, float dy, float length, EditorCamera3* owner)
         {
             const auto change = dx + dy;
             if (change == 0) { return std::nullopt; }
@@ -307,7 +307,7 @@ namespace
                 }
             }
 
-            void on_scroll(EditorCamera3* owner, int dx, int dy) override
+            void on_scroll(EditorCamera3* owner, float dx, float dy) override
             {
                 // only orbit can zoom
                 if (owner->scroll_in_orbit && orbit.has_value() && orbit->valid)
@@ -392,7 +392,7 @@ namespace
             }
 
 
-            void on_scroll(EditorCamera3* owner, int dx, int dy) override
+            void on_scroll(EditorCamera3* owner, float dx, float dy) override
             {
                 // fps camera can't scroll
                 if (owner->style == EditorCameraStyle3::fps) { return; }
@@ -547,7 +547,7 @@ namespace
                 set_frame_for_editor(frame, owner);
             }
 
-            void on_scroll(EditorCamera3*, int, int) override {}
+            void on_scroll(EditorCamera3*, float, float) override {}
             void on_camera_start(EditorCamera3*) override {}
             void on_camera_stop(EditorCamera3*) override {}
 
@@ -639,7 +639,7 @@ namespace eu::core
 
 
     void
-    EditorCamera3::on_scroll(int dx, int dy)
+    EditorCamera3::on_scroll(float dx, float dy)
     {
         if(state == nullptr) { return; }
         state->on_scroll(this, dx, dy);
@@ -749,5 +749,10 @@ namespace eu::core
     {
         if(state == nullptr) { return MouseBehaviour::normal; }
         return state->get_mouse(this);
+    }
+
+    std::optional<nr3> from_mouse_to_unit_ray(const CompiledCamera& camera, const Layer& viewport, const v2& mouse)
+    {
+        return detail::from_mouse_to_ray(camera, viewport, mouse).get_normalized();
     }
 }

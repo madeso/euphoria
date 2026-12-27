@@ -1,7 +1,7 @@
 #include <algorithm>
 
 #include "eu/core/collisionmesh.h"
-
+#include "eu/core/plane.h"
 #include "eu/core/mesh.h"
 #include "eu/core/intersection.h"
 
@@ -86,6 +86,12 @@ get_intersection
     tmax = std::min(tzmax, tmax);
 
     return StartEndIntersection{.start = tmin, .end = tmax };
+}
+
+
+float get_intersection(const nr3& r, const Plane& p)
+{
+    return -(r.from.dot(p.normal) + p.distance) / r.dir.dot(p.normal);
 }
 
 

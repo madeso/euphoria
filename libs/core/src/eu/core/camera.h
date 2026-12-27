@@ -18,6 +18,8 @@ struct Camera
 	float far = 100.0f;
 
     m4 world_from_view = m4_identity;
+
+    static m4 Create_Camera_Matrix(const v3& pos, const Q& rot);
 };
 
 /// A orthographic camera representation.
@@ -65,10 +67,10 @@ CameraVectors create_vectors(const Camera& camera);
 m4 create_view_from_world_mat(const v3& pos, const CameraVectors& cv);
 
 /// "Compile" a camera to a perspective so it can be used in rendering.
-CompiledCamera compile(const Camera&, const Size& window_size);
+CompiledCamera compile_camera(const Camera&, const Size& window_size);
 
 /// "Compile" a camera to an orthographic view so it can be used in rendering.
-CompiledCamera compile(const OrthoCamera&, const Size& window_size);
+CompiledCamera compile_camera(const OrthoCamera&, const Size& window_size);
 
 // todo(Gustav): also include depth, what happens if the position is behind?
 /// Calculate the screen coordinate of a 3d world position.

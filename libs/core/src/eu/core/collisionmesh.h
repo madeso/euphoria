@@ -6,8 +6,7 @@
 
 namespace eu::core
 {
-
-
+struct Plane;
 struct Mesh;
 
 struct CollisionFace
@@ -35,11 +34,11 @@ struct StartEndIntersection
     float end;
 };
 
-std::optional<StartEndIntersection>
-get_intersection(const nr3& r, const Aabb& aabb);
+std::optional<StartEndIntersection> get_intersection(const nr3& r, const Aabb& aabb);
 
-std::optional<float>
-get_intersection(const nr3& ray, const CollisionMesh& mesh);
+std::optional<float> get_intersection(const nr3& ray, const CollisionMesh& mesh);
+
+float get_intersection(const nr3& r, const Plane& p);
 
 
 }
