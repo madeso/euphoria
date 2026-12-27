@@ -336,18 +336,18 @@
         </inbodydescription>
         <location file="libs/core/src/eu/core/camera3.editor.h" line="109" column="14"/>
       </memberdef>
-      <memberdef kind="function" id="structeu_1_1core_1_1EditorCamera3_1a1dbc31a49890bd4b0d156024d885268b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCamera3_1aa9f277cab897db5ea628d107e02deafa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void eu::core::EditorCamera3::on_scroll</definition>
-        <argsstring>(int dx, int dy)</argsstring>
+        <argsstring>(float dx, float dy)</argsstring>
         <name>on_scroll</name>
         <qualifiedname>eu::core::EditorCamera3::on_scroll</qualifiedname>
         <param>
-          <type>int</type>
+          <type>float</type>
           <declname>dx</declname>
         </param>
         <param>
-          <type>int</type>
+          <type>float</type>
           <declname>dy</declname>
         </param>
         <briefdescription>
@@ -605,7 +605,7 @@
       <member refid="structeu_1_1core_1_1EditorCamera3_1a8a38364f3ab185d112d85653d83c65cd" prot="public" virt="non-virtual"><scope>eu::core::EditorCamera3</scope><name>on_camera_stop</name></member>
       <member refid="structeu_1_1core_1_1EditorCamera3_1a511c426a4ee2cbff3564218abeb905d7" prot="public" virt="non-virtual"><scope>eu::core::EditorCamera3</scope><name>on_key</name></member>
       <member refid="structeu_1_1core_1_1EditorCamera3_1aaff409c4d14716ee01a9fa13d98848cf" prot="public" virt="non-virtual"><scope>eu::core::EditorCamera3</scope><name>on_mouse_move</name></member>
-      <member refid="structeu_1_1core_1_1EditorCamera3_1a1dbc31a49890bd4b0d156024d885268b" prot="public" virt="non-virtual"><scope>eu::core::EditorCamera3</scope><name>on_scroll</name></member>
+      <member refid="structeu_1_1core_1_1EditorCamera3_1aa9f277cab897db5ea628d107e02deafa" prot="public" virt="non-virtual"><scope>eu::core::EditorCamera3</scope><name>on_scroll</name></member>
       <member refid="structeu_1_1core_1_1EditorCamera3_1a0aa7d66afe399d07caf312b8cbb21873" prot="public" virt="non-virtual"><scope>eu::core::EditorCamera3</scope><name>operator=</name></member>
       <member refid="structeu_1_1core_1_1EditorCamera3_1aa981e3026148377779bd0bbf226486bc" prot="public" virt="non-virtual"><scope>eu::core::EditorCamera3</scope><name>operator=</name></member>
       <member refid="structeu_1_1core_1_1EditorCamera3_1a1cd551f1a81d49f8c84f468883def994" prot="public" virt="pure-virtual"><scope>eu::core::EditorCamera3</scope><name>raycast</name></member>

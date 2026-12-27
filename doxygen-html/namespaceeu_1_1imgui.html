@@ -96,6 +96,15 @@ Enumerations</h2></td></tr>
 <tr class="memitem:aa7acc5fec08f927270f833aec9030bf3" id="r_aa7acc5fec08f927270f833aec9030bf3"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa7acc5fec08f927270f833aec9030bf3">ProgressSize</a> { <a class="el" href="#aa7acc5fec08f927270f833aec9030bf3afea087517c26fadd409bd4b9dc642555">normal</a>
 , <a class="el" href="#aa7acc5fec08f927270f833aec9030bf3aeb5c1399a871211c7e7ed732d15e3a8b">small</a>
  }</td></tr>
+<tr class="memitem:a38577da17398e4876eb6f4e5a5118356" id="r_a38577da17398e4876eb6f4e5a5118356"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a38577da17398e4876eb6f4e5a5118356">Corner</a> { <br />
+&#160;&#160;<a class="el" href="#a38577da17398e4876eb6f4e5a5118356a46d3836487c2110c695e52750c5d76e4">top_left</a> = 0
+, <a class="el" href="#a38577da17398e4876eb6f4e5a5118356af12ea736b05cb6002f1ebf1b8c052676">top_right</a> = 1
+, <a class="el" href="#a38577da17398e4876eb6f4e5a5118356a369408ec984d94fb270ae125c6de1a5b">bottom_left</a> = 2
+, <a class="el" href="#a38577da17398e4876eb6f4e5a5118356ab88b8c9790136e01b8dfce869959cea3">bottom_right</a> = 3
+, <br />
+&#160;&#160;<a class="el" href="#a38577da17398e4876eb6f4e5a5118356aadb115059e28d960fa8badfac5516667">center</a> = 4
+<br />
+ }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -105,10 +114,17 @@ Functions</h2></td></tr>
 <tr class="memitem:acf8a4e642b869547f693d356fd41dac5" id="r_acf8a4e642b869547f693d356fd41dac5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acf8a4e642b869547f693d356fd41dac5">setup_colors</a> ()</td></tr>
 <tr class="memitem:aed434ce1a8e6ff988c484e07ea268ad9" id="r_aed434ce1a8e6ff988c484e07ea268ad9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed434ce1a8e6ff988c484e07ea268ad9">button</a> (const char *label, <a class="el" href="#ab7edc553ac09fa362d9c9e11b15240e1">ButtonStyle</a> style=<a class="el" href="#ab7edc553ac09fa362d9c9e11b15240e1a1f7ba58706f9d405023da32864d059c8">ButtonStyle::secondary</a>, const std::optional&lt; ImVec2 &gt; &amp;button_size=std::nullopt)</td></tr>
 <tr class="memitem:acf2b74165e5994a44d51640ebaad5b78" id="r_acf2b74165e5994a44d51640ebaad5b78"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acf2b74165e5994a44d51640ebaad5b78">centered_button</a> (const char *label, <a class="el" href="#ab7edc553ac09fa362d9c9e11b15240e1">ButtonStyle</a> style=<a class="el" href="#ab7edc553ac09fa362d9c9e11b15240e1a1f7ba58706f9d405023da32864d059c8">ButtonStyle::secondary</a>, const std::optional&lt; ImVec2 &gt; &amp;button_size=std::nullopt)</td></tr>
+<tr class="memitem:abc329a2589a6859430f5e03cf1f052b4" id="r_abc329a2589a6859430f5e03cf1f052b4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc329a2589a6859430f5e03cf1f052b4">toggle</a> (const char *label, bool down, const std::optional&lt; ImVec2 &gt; &amp;button_size=std::nullopt)</td></tr>
+<tr class="memitem:a80680a25e56fdb563a9f01ad0d75f84e" id="r_a80680a25e56fdb563a9f01ad0d75f84e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80680a25e56fdb563a9f01ad0d75f84e">toggle</a> (const char *label, bool *state, const std::optional&lt; ImVec2 &gt; &amp;button_size=std::nullopt)</td></tr>
 <tr class="memitem:a2055a379b690b5d98ec2e0196f4cf455" id="r_a2055a379b690b5d98ec2e0196f4cf455"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2055a379b690b5d98ec2e0196f4cf455">header</a> (const char *label, bool *closeable=nullptr)</td></tr>
 <tr class="memitem:a110f850b014b891f6c299d59460e3d34" id="r_a110f850b014b891f6c299d59460e3d34"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a110f850b014b891f6c299d59460e3d34">begin_disabled</a> (bool enabled)</td></tr>
 <tr class="memitem:aeb59e0910765c5828147565d66ee3e76" id="r_aeb59e0910765c5828147565d66ee3e76"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeb59e0910765c5828147565d66ee3e76">end_disabled</a> ()</td></tr>
 <tr class="memitem:adcdd3a2a67ade50def4586600cbb2dcc" id="r_adcdd3a2a67ade50def4586600cbb2dcc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adcdd3a2a67ade50def4586600cbb2dcc">progress</a> (const char *title, std::optional&lt; float &gt; percentage, <a class="el" href="#aa7acc5fec08f927270f833aec9030bf3">ProgressSize</a> size=<a class="el" href="#aa7acc5fec08f927270f833aec9030bf3afea087517c26fadd409bd4b9dc642555">ProgressSize::normal</a>)</td></tr>
+<tr class="memitem:ae402dd52f34352b6118bbe38a3f91bff" id="r_ae402dd52f34352b6118bbe38a3f91bff"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae402dd52f34352b6118bbe38a3f91bff">begin_fixed_overlay</a> (<a class="el" href="#a38577da17398e4876eb6f4e5a5118356">Corner</a> corner, const std::string &amp;title, float distance=10.0f, float distance_y=-1.0f)</td></tr>
+<tr class="memitem:ad94593d300c526e2b6b3246acf5d8bc7" id="r_ad94593d300c526e2b6b3246acf5d8bc7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad94593d300c526e2b6b3246acf5d8bc7">imgui_angle_slider</a> (const char *name, <a class="el" href="structeu_1_1An.html">An</a> *angle, const <a class="el" href="structeu_1_1An.html">An</a> &amp;mindeg, const <a class="el" href="structeu_1_1An.html">An</a> &amp;maxdeg)</td></tr>
+<tr class="memitem:a6f6265681f5d801677ea6512d9378a01" id="r_a6f6265681f5d801677ea6512d9378a01"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6f6265681f5d801677ea6512d9378a01">imgui_angle_slider</a> (const char *name, <a class="el" href="structeu_1_1An.html">An</a> *angle)</td></tr>
+<tr class="memitem:a47babe4cce83c4be243947c06d9f4aae" id="r_a47babe4cce83c4be243947c06d9f4aae"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a47babe4cce83c4be243947c06d9f4aae template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a47babe4cce83c4be243947c06d9f4aae">imgui_combo</a> (const char *label, T *data, std::vector&lt; std::pair&lt; const char *, T &gt; &gt; values)</td></tr>
 </table>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="ab7edc553ac09fa362d9c9e11b15240e1" name="ab7edc553ac09fa362d9c9e11b15240e1"></a>
@@ -138,6 +154,37 @@ Functions</h2></td></tr>
 </table>
 
 <p class="definition">Definition at line <a class="el" href="imgui_2src_2eu_2imgui_2ui_8h_source.html#l00067">67</a> of file <a class="el" href="imgui_2src_2eu_2imgui_2ui_8h_source.html">ui.h</a>.</p>
+
+</div>
+</div>
+<a id="a38577da17398e4876eb6f4e5a5118356" name="a38577da17398e4876eb6f4e5a5118356"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38577da17398e4876eb6f4e5a5118356">&#9670;&#160;</a></span>Corner</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a38577da17398e4876eb6f4e5a5118356">eu::imgui::Corner</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a38577da17398e4876eb6f4e5a5118356a46d3836487c2110c695e52750c5d76e4" name="a38577da17398e4876eb6f4e5a5118356a46d3836487c2110c695e52750c5d76e4"></a>top_left&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a38577da17398e4876eb6f4e5a5118356af12ea736b05cb6002f1ebf1b8c052676" name="a38577da17398e4876eb6f4e5a5118356af12ea736b05cb6002f1ebf1b8c052676"></a>top_right&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a38577da17398e4876eb6f4e5a5118356a369408ec984d94fb270ae125c6de1a5b" name="a38577da17398e4876eb6f4e5a5118356a369408ec984d94fb270ae125c6de1a5b"></a>bottom_left&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a38577da17398e4876eb6f4e5a5118356ab88b8c9790136e01b8dfce869959cea3" name="a38577da17398e4876eb6f4e5a5118356ab88b8c9790136e01b8dfce869959cea3"></a>bottom_right&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a38577da17398e4876eb6f4e5a5118356aadb115059e28d960fa8badfac5516667" name="a38577da17398e4876eb6f4e5a5118356aadb115059e28d960fa8badfac5516667"></a>center&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+<p class="definition">Definition at line <a class="el" href="imgui_2src_2eu_2imgui_2ui_8h_source.html#l00131">131</a> of file <a class="el" href="imgui_2src_2eu_2imgui_2ui_8h_source.html">ui.h</a>.</p>
 
 </div>
 </div>
@@ -250,7 +297,7 @@ Functions</h2></td></tr>
 <tr><td class="fieldname"><a id="aa7acc5fec08f927270f833aec9030bf3aeb5c1399a871211c7e7ed732d15e3a8b" name="aa7acc5fec08f927270f833aec9030bf3aeb5c1399a871211c7e7ed732d15e3a8b"></a>small&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="imgui_2src_2eu_2imgui_2ui_8h_source.html#l00080">80</a> of file <a class="el" href="imgui_2src_2eu_2imgui_2ui_8h_source.html">ui.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="imgui_2src_2eu_2imgui_2ui_8h_source.html#l00083">83</a> of file <a class="el" href="imgui_2src_2eu_2imgui_2ui_8h_source.html">ui.h</a>.</p>
 
 </div>
 </div>
@@ -266,6 +313,37 @@ Functions</h2></td></tr>
           <td>(</td>
           <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>enabled</em></span></td><td>)</td>
           <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae402dd52f34352b6118bbe38a3f91bff" name="ae402dd52f34352b6118bbe38a3f91bff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae402dd52f34352b6118bbe38a3f91bff">&#9670;&#160;</a></span>begin_fixed_overlay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool eu::imgui::begin_fixed_overlay </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a38577da17398e4876eb6f4e5a5118356">Corner</a></td>          <td class="paramname"><span class="paramname"><em>corner</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>title</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>distance</em></span><span class="paramdefsep"> = </span><span class="paramdefval">10.0f</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>distance_y</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1.0f</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -379,6 +457,88 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a6f6265681f5d801677ea6512d9378a01" name="a6f6265681f5d801677ea6512d9378a01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f6265681f5d801677ea6512d9378a01">&#9670;&#160;</a></span>imgui_angle_slider() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool eu::imgui::imgui_angle_slider </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structeu_1_1An.html">An</a> *</td>          <td class="paramname"><span class="paramname"><em>angle</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad94593d300c526e2b6b3246acf5d8bc7" name="ad94593d300c526e2b6b3246acf5d8bc7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad94593d300c526e2b6b3246acf5d8bc7">&#9670;&#160;</a></span>imgui_angle_slider() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool eu::imgui::imgui_angle_slider </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structeu_1_1An.html">An</a> *</td>          <td class="paramname"><span class="paramname"><em>angle</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1An.html">An</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mindeg</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structeu_1_1An.html">An</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>maxdeg</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a47babe4cce83c4be243947c06d9f4aae" name="a47babe4cce83c4be243947c06d9f4aae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47babe4cce83c4be243947c06d9f4aae">&#9670;&#160;</a></span>imgui_combo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">bool eu::imgui::imgui_combo </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>label</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; std::pair&lt; const char *, T &gt; &gt;</td>          <td class="paramname"><span class="paramname"><em>values</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="imgui_2src_2eu_2imgui_2ui_8h_source.html#l00170">170</a> of file <a class="el" href="imgui_2src_2eu_2imgui_2ui_8h_source.html">ui.h</a>.</p>
+
+</div>
+</div>
 <a id="adcdd3a2a67ade50def4586600cbb2dcc" name="adcdd3a2a67ade50def4586600cbb2dcc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adcdd3a2a67ade50def4586600cbb2dcc">&#9670;&#160;</a></span>progress()</h2>
 
@@ -459,6 +619,58 @@ Functions</h2></td></tr>
           <td>(</td>
           <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>app_scale</em></span></td><td>)</td>
           <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a80680a25e56fdb563a9f01ad0d75f84e" name="a80680a25e56fdb563a9f01ad0d75f84e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80680a25e56fdb563a9f01ad0d75f84e">&#9670;&#160;</a></span>toggle() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool eu::imgui::toggle </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>label</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool *</td>          <td class="paramname"><span class="paramname"><em>state</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::optional&lt; ImVec2 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>button_size</em></span><span class="paramdefsep"> = </span><span class="paramdefval">std::nullopt</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abc329a2589a6859430f5e03cf1f052b4" name="abc329a2589a6859430f5e03cf1f052b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc329a2589a6859430f5e03cf1f052b4">&#9670;&#160;</a></span>toggle() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool eu::imgui::toggle </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>label</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>down</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::optional&lt; ImVec2 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>button_size</em></span><span class="paramdefsep"> = </span><span class="paramdefval">std::nullopt</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

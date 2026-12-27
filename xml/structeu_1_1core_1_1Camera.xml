@@ -65,6 +65,30 @@
         <location file="libs/core/src/eu/core/camera.h" line="20" column="8" bodyfile="libs/core/src/eu/core/camera.h" bodystart="20" bodyend="-1"/>
       </memberdef>
     </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structeu_1_1core_1_1Camera_1a0e01dbe79f670bd8099713a38e7614ae" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structeu_1_1m4" kindref="compound">m4</ref></type>
+        <definition>static m4 eu::core::Camera::Create_Camera_Matrix</definition>
+        <argsstring>(const v3 &amp;pos, const Q &amp;rot)</argsstring>
+        <name>Create_Camera_Matrix</name>
+        <qualifiedname>eu::core::Camera::Create_Camera_Matrix</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1v3" kindref="compound">v3</ref> &amp;</type>
+          <declname>pos</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1Q" kindref="compound">Q</ref> &amp;</type>
+          <declname>rot</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera.h" line="22" column="15"/>
+      </memberdef>
+    </sectiondef>
     <briefdescription>
 <para>The current perspective camera representation. </para>
     </briefdescription>
@@ -90,8 +114,9 @@
         <link refid="structeu_1_1m4"/>
       </node>
     </collaborationgraph>
-    <location file="libs/core/src/eu/core/camera.h" line="14" column="1" bodyfile="libs/core/src/eu/core/camera.h" bodystart="15" bodyend="21"/>
+    <location file="libs/core/src/eu/core/camera.h" line="14" column="1" bodyfile="libs/core/src/eu/core/camera.h" bodystart="15" bodyend="23"/>
     <listofallmembers>
+      <member refid="structeu_1_1core_1_1Camera_1a0e01dbe79f670bd8099713a38e7614ae" prot="public" virt="non-virtual"><scope>eu::core::Camera</scope><name>Create_Camera_Matrix</name></member>
       <member refid="structeu_1_1core_1_1Camera_1a46cb9c536a84f6aedaadc720e57329ac" prot="public" virt="non-virtual"><scope>eu::core::Camera</scope><name>far</name></member>
       <member refid="structeu_1_1core_1_1Camera_1a9901e4aa8badc2c79cc8abba449d8e49" prot="public" virt="non-virtual"><scope>eu::core::Camera</scope><name>fov</name></member>
       <member refid="structeu_1_1core_1_1Camera_1a371e2add817bc7e67556b9ee750bf3dc" prot="public" virt="non-virtual"><scope>eu::core::Camera</scope><name>near</name></member>

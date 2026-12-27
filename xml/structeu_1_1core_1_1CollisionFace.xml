@@ -16,7 +16,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/collisionmesh.h" line="15" column="9" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="15" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="14" column="9" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="14" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1core_1_1CollisionFace_1a5996e27aae9855400e5bc66c096a4c7b" prot="public" static="no" mutable="no">
         <type><ref refid="namespaceeu_1a9a724f18ad2eb0410f8da5a23b19a2d8" kindref="member">u32</ref></type>
@@ -30,7 +30,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/collisionmesh.h" line="16" column="9" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="16" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="15" column="9" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="15" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1core_1_1CollisionFace_1a2535caae51c97ba52a9efe240b2c6b86" prot="public" static="no" mutable="no">
         <type><ref refid="namespaceeu_1a9a724f18ad2eb0410f8da5a23b19a2d8" kindref="member">u32</ref></type>
@@ -44,7 +44,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/collisionmesh.h" line="17" column="9" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="17" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="16" column="9" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="16" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -72,14 +72,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/collisionmesh.h" line="19" column="15" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="19" bodyend="20"/>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="18" column="15" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="18" bodyend="19"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libs/core/src/eu/core/collisionmesh.h" line="13" column="1" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="14" bodyend="21"/>
+    <location file="libs/core/src/eu/core/collisionmesh.h" line="12" column="1" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="13" bodyend="20"/>
     <listofallmembers>
       <member refid="structeu_1_1core_1_1CollisionFace_1a6933041fa3ef098f0e10a182c18d025d" prot="public" virt="non-virtual"><scope>eu::core::CollisionFace</scope><name>CollisionFace</name></member>
       <member refid="structeu_1_1core_1_1CollisionFace_1a68612f2cbea1913daa4306665a52a416" prot="public" virt="non-virtual"><scope>eu::core::CollisionFace</scope><name>x</name></member>

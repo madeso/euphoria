@@ -31,6 +31,7 @@
     <innerclass refid="structeu_1_1core_1_1TransformedGeom" prot="public">eu::core::TransformedGeom</innerclass>
     <innerclass refid="structeu_1_1core_1_1Material" prot="public">eu::core::Material</innerclass>
     <innerclass refid="structeu_1_1core_1_1Mesh" prot="public">eu::core::Mesh</innerclass>
+    <innerclass refid="structeu_1_1core_1_1Plane" prot="public">eu::core::Plane</innerclass>
     <innerclass refid="structeu_1_1core_1_1SCurve" prot="public">eu::core::SCurve</innerclass>
     <innerclass refid="structeu_1_1core_1_1Sensitivity" prot="public">eu::core::Sensitivity</innerclass>
     <innerclass refid="structeu_1_1core_1_1CameraVectors" prot="public">eu::core::CameraVectors</innerclass>
@@ -104,13 +105,6 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1aed290471159c1c537be8afc19208a8aea88f443429ac4dfe75fdb4f18f2c6df99" prot="public">
-          <name>unbound</name>
-          <briefdescription>
-          </briefdescription>
-          <detaileddescription>
-          </detaileddescription>
-        </enumvalue>
         <enumvalue id="namespaceeu_1_1core_1aed290471159c1c537be8afc19208a8aea811882fecd5c7618d7099ebbd39ea254" prot="public">
           <name>left</name>
           <briefdescription>
@@ -152,7 +146,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/key.h" line="7" column="5" bodyfile="libs/core/src/eu/core/key.h" bodystart="8" bodyend="16"/>
+        <location file="libs/core/src/eu/core/key.h" line="7" column="5" bodyfile="libs/core/src/eu/core/key.h" bodystart="8" bodyend="15"/>
       </memberdef>
       <memberdef kind="enum" id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511" prot="public" static="no" strong="yes">
         <type></type>
@@ -165,8 +159,8 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a88f443429ac4dfe75fdb4f18f2c6df99" prot="public">
-          <name>unbound</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aad921d60486366258809553a3db49a4a" prot="public">
+          <name>unknown</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -228,15 +222,15 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a354f047ba64552895b016bbdd60ab174" prot="public">
-          <name>percent</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a33c381af2d1e41fe40556f1663244b34" prot="public">
+          <name>dollar</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a33c381af2d1e41fe40556f1663244b34" prot="public">
-          <name>dollar</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a354f047ba64552895b016bbdd60ab174" prot="public">
+          <name>percent</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -249,29 +243,29 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7a674c327bfa07f7c1204fb38ca6ef3b" prot="public">
-          <name>quote</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5bb3d7fe3608daf56c6301d00c582897" prot="public">
+          <name>apostrophe</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a991d99fe8556bbb155078fa40c02d9c0" prot="public">
-          <name>left_paren</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5e9d20a4f6710771143245df9c705162" prot="public">
+          <name>leftparen</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab478b8a3957bdf430d16502db501587d" prot="public">
-          <name>right_paren</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511afde3a39162e93ff68e3bad8511b8d505" prot="public">
+          <name>rightparen</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a79cfab624c6f02057146c1cdadff2edf" prot="public">
-          <name>asterix</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a51e63a3da6425a39aecc045ec45f1ae8" prot="public">
+          <name>asterisk</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -431,8 +425,8 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1476759ce86d46d41e079a8584b7a4f9" prot="public">
-          <name>left_bracket</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a89629108496d0dbff2de8cb939ab17a9" prot="public">
+          <name>leftbracket</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -445,8 +439,8 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7ffe0bf6f1b9c2223bda0e8a37dffe78" prot="public">
-          <name>right_bracket</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5351654db28524ade81d320f54943d43" prot="public">
+          <name>rightbracket</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -466,8 +460,8 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4d0c5097c9c68673bd38d87353aa3637" prot="public">
-          <name>backquote</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a386a023bd38fab85cb531824bfe9a879" prot="public">
+          <name>grave</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -655,6 +649,48 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aea6e262a6f87fe7bafd0ae5648c09541" prot="public">
+          <name>leftbrace</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a20826a3cb51d6c7d9c219c7f4bf4e5c9" prot="public">
+          <name>pipe</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a18d49205bd2c40682e4240f10242af9d" prot="public">
+          <name>rightbrace</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8a30532e2e4fbac1d59983c62d910902" prot="public">
+          <name>tilde</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5732df9ee14926851255e2f029258063" prot="public">
+          <name>delete_key</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a36c2f310fbf1721666c750ffc33dc9fa" prot="public">
+          <name>plusminus</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
         <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4b6f5bb8c345f4dbe4a50ee0e9bc15ae" prot="public">
           <name>capslock</name>
           <briefdescription>
@@ -746,15 +782,15 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a58f26ac305986a702312d42b4dd87761" prot="public">
-          <name>print_screen</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7e6f4226c4e851040c45e41c844ce43d" prot="public">
+          <name>printscreen</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a52752d17cb8e9c551c3a736c45e1ddf1" prot="public">
-          <name>scroll_lock</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1896a4186814026019d95513b886a263" prot="public">
+          <name>scrolllock</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -781,15 +817,8 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af8e72578226499b7311f292f1deba130" prot="public">
-          <name>page_up</name>
-          <briefdescription>
-          </briefdescription>
-          <detaileddescription>
-          </detaileddescription>
-        </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5732df9ee14926851255e2f029258063" prot="public">
-          <name>delete_key</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a0f4c47b0f07d476f6741ec5cae65c52e" prot="public">
+          <name>pageup</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -802,8 +831,8 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad8a0a6a1d9f3b78b1af0293cf6ac5dd7" prot="public">
-          <name>page_down</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1cf3a72a0c960aed0332d36bdcb4838c" prot="public">
+          <name>pagedown</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -837,120 +866,120 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af7afbc5b5e5b6bfb0e68b09b6bb925b8" prot="public">
-          <name>numlock_clear</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4380778381485d959c8e6b62cf434694" prot="public">
+          <name>numlockclear</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a84498e102b2629d3e7f0abf81229d8c0" prot="public">
-          <name>keypad_divide</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab4aa4be15f0d6f7d01e5b99457af36a5" prot="public">
+          <name>kp_divide</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a05c9c30bfd5524696356470aa1d982fd" prot="public">
-          <name>keypad_multiply</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a455cab8d18d83a0c65f0c99090c9e219" prot="public">
+          <name>kp_multiply</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a17b2defd80df9a50a7734bdb01de32d1" prot="public">
-          <name>keypad_minus</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a70a27829cd0a2558f66fcbc15602173b" prot="public">
+          <name>kp_minus</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8c1106bd91ab68a34e4f25520e91b80f" prot="public">
-          <name>keypad_plus</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a35de3f7c4441cbf0166c72e774cc1082" prot="public">
+          <name>kp_plus</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af4b43f2b9d5df358690103e431d59e85" prot="public">
-          <name>keypad_enter</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a982eba1eb0587d77a8e4a90bcbe9a47d" prot="public">
+          <name>kp_enter</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a17bc3c0912747ca8a45c80ec4d4ac6ba" prot="public">
-          <name>keypad_1</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa8cddb313644d2651ef4bb2600a71909" prot="public">
+          <name>kp_1</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae4c3b569ae10cff6dba7b05c936e1fa2" prot="public">
-          <name>keypad_2</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae26b856adbbf09ce49352848767659bc" prot="public">
+          <name>kp_2</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a179845d0887a3aca46758bd17c15ca64" prot="public">
-          <name>keypad_3</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac2fa17c5ee2c2b0ad6cfc25388fc1009" prot="public">
+          <name>kp_3</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a9f4cd05501c727e4075f74d3137d666e" prot="public">
-          <name>keypad_4</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae0d47075596fe028964bb384d051ae85" prot="public">
+          <name>kp_4</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a95fd44d33428a56fc923be3cfdce1403" prot="public">
-          <name>keypad_5</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a83587bde886b4e2a02376472328fd171" prot="public">
+          <name>kp_5</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa49dd2274f0196b2bde955621f45457b" prot="public">
-          <name>keypad_6</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511afd321fadd8b5036473217b0c90e7de61" prot="public">
+          <name>kp_6</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3ea17710316bd14054997ebded7c1177" prot="public">
-          <name>keypad_7</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a226b023941b9454c931602be985769db" prot="public">
+          <name>kp_7</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511abc57af92a24bd0ebed4d085051037685" prot="public">
-          <name>keypad_8</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af0a3c1c88ce0c97307aecfd7b4edfff8" prot="public">
+          <name>kp_8</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa765ab8dcd135525d71fd76618138de2" prot="public">
-          <name>keypad_9</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3463594f33d409bd8fa41cc29fd7a9d6" prot="public">
+          <name>kp_9</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511abeb8e3002141008ad395a4179160c59c" prot="public">
-          <name>keypad_0</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a63cc83b4935eba67fbc8e45cd1c3b780" prot="public">
+          <name>kp_0</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4f6431b7d5fd7aeabaa6fbb0d90b0451" prot="public">
-          <name>keypad_period</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac1df79f96fca689bc44cb06e57edb329" prot="public">
+          <name>kp_period</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -970,8 +999,8 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa1690a2472ae0f31ec9b97f32b8e3208" prot="public">
-          <name>keypad_equals</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2368dd8b3b1a4f24d538805a41288d61" prot="public">
+          <name>kp_equals</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -1145,36 +1174,36 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a99d8c19a76f587b7c476c802950bea5d" prot="public">
-          <name>volume_up</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7792d8447b80620d399b18abae3a0b54" prot="public">
+          <name>volumeup</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5484a052412a1490792614e316964a73" prot="public">
-          <name>volume_down</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6c72ae3125b5dc64e83c7fd75a48dd64" prot="public">
+          <name>volumedown</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af75fdd5fa07ad16983db91aeb7b107d3" prot="public">
-          <name>keypad_comma</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae5de42527d129589e94676ea75a4223b" prot="public">
+          <name>kp_comma</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a151361ebcd263377885aae27b3d4a786" prot="public">
-          <name>keypad_equals_as_400</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab1b8f73a15e6befe18d78b33c65d681f" prot="public">
+          <name>kp_equalsas400</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a162cc4be50aabbf411b0a0e2de3a23dc" prot="public">
-          <name>alt_erase</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a265cee3279f1d05b552201d8e1918a06" prot="public">
+          <name>alterase</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -1208,8 +1237,8 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad00428c981df1d3de6841a851f1ee13b" prot="public">
-          <name>second_return</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a734897d43379f5150758666bc29aeafa" prot="public">
+          <name>return2</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -1236,8 +1265,8 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad8f5b82256b8f92d6da9bbfc1d23260f" prot="public">
-          <name>clear_again</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7c8e8f5624970a09cb0f7c2e9c2b93d5" prot="public">
+          <name>clearagain</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -1257,22 +1286,22 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511adc56237d3cda808829afcba72dfc5e41" prot="public">
-          <name>keypad_00</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a0d7df0f43999fdd9f72b7a99f8acc0b6" prot="public">
+          <name>kp_00</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aff9c143e233b8a60697fc09d5ec24e6b" prot="public">
-          <name>keypad_000</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa250088ca0bb4ad205d7bdcfda4644de" prot="public">
+          <name>kp_000</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7a14c237a3b99587fb7662c69750efb4" prot="public">
-          <name>thousandseparator</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511adf15b3b015edf6d6813fac57a5412e40" prot="public">
+          <name>thousandsseparator</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -1285,351 +1314,351 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab80f57dd88ee2ba2fcc43a2ca46724f9" prot="public">
-          <name>currency_unit</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6b031b6f804b8b0cd5abab65a7aa02c3" prot="public">
+          <name>currencyunit</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a63948f156f5644e985b4e5ca35fa83f4" prot="public">
-          <name>currency_subunit</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511acfe49ac8c14289dcced55f82ffde76a9" prot="public">
+          <name>currencysubunit</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5df49ed88d7694d9a806bc1fd0667512" prot="public">
-          <name>keypad_leftparen</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa8496ac1d3e1cf8ab3c3463ca530fd22" prot="public">
+          <name>kp_leftparen</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aae8bd25485e2bdfde20ae3fc748d042c" prot="public">
-          <name>keypad_rightparen</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511afa60c98ab63b8c2067dd7f4f5300aed1" prot="public">
+          <name>kp_rightparen</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a421b1c86b07082263e8f2cc9d6c2690b" prot="public">
-          <name>keypad_leftbrace</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad6e53bf8d5b9e378ec22ceefcdd6cd3b" prot="public">
+          <name>kp_leftbrace</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af5ea50d6e3b1ac0fd2eab877eefd5946" prot="public">
-          <name>keypad_rightbrace</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af8261638fe6208b7b4dcdee6e72bac19" prot="public">
+          <name>kp_rightbrace</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af2be34d16751ee69678144a5468f8285" prot="public">
-          <name>keypad_tab</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa764d6cb5848d1adf6222d0b20033872" prot="public">
+          <name>kp_tab</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af05721879aedbb4bf965544a51d3168d" prot="public">
-          <name>keypad_backspace</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a0948edc48fd1c1cdac6fdcfd408ed720" prot="public">
+          <name>kp_backspace</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3edefbc2243830f186d5e529335bee0a" prot="public">
-          <name>keypad_a</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa98621cd90e160d33d53efa2c9c372cb" prot="public">
+          <name>kp_a</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa90b6f98c68c3100a49b34ceb445889c" prot="public">
-          <name>keypad_b</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab8b652711e52b11f7a043bc2c1dd269c" prot="public">
+          <name>kp_b</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a34517efdd2ab78d75e44a9d8be8ea4b6" prot="public">
-          <name>keypad_c</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac39458a41dda1bf814a87752899edd47" prot="public">
+          <name>kp_c</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2bf1d0f71b7e8e02b3ae51336dbbdad6" prot="public">
-          <name>keypad_d</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af8d9048269db1b8212f952c44f1d285f" prot="public">
+          <name>kp_d</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1816098ac0dbb6c6865bfda3aea92e9c" prot="public">
-          <name>keypad_e</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a06def34d58cf8f1ffb7280ca3b9ca953" prot="public">
+          <name>kp_e</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae9983393a152be074ccf663601c158f7" prot="public">
-          <name>keypad_f</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7db0c1f30bcdb8dbbbd612d4fd06e8e5" prot="public">
+          <name>kp_f</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a582c124792a25d67aa7b45d232d0cf57" prot="public">
-          <name>keypad_xor</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6ac43b2526a88f37ce4d4e2126158598" prot="public">
+          <name>kp_xor</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4ff95c19ed677e867774618beea2a55f" prot="public">
-          <name>keypad_power</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2a12e84813ebef2993ce1c4946451b5c" prot="public">
+          <name>kp_power</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af31112c75dd8a9b7c133a1db47327a97" prot="public">
-          <name>keypad_percent</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a944e477ea98c2326e130b01502db23c5" prot="public">
+          <name>kp_percent</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8fb8e6f90ed5ed4437ea3c454c0ef978" prot="public">
-          <name>keypad_less</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a04ccac9cbfcbb49054a933638b6c5399" prot="public">
+          <name>kp_less</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a63589de3ba1f05a9b17ec0a5b4d3bbb8" prot="public">
-          <name>keypad_greater</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5a3a21af96af1d16394b3c159df2fdfd" prot="public">
+          <name>kp_greater</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ace0a407b98e59f668445e9350334da6a" prot="public">
-          <name>keypad_ampersand</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a077ea33a1f7413c438c4c0df77a8d6b8" prot="public">
+          <name>kp_ampersand</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac7a030eb6a836416d9e33805a6347fed" prot="public">
-          <name>keypad_double_ampersand</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a51ff3027f0b104597855f62dc79648e3" prot="public">
+          <name>kp_dblampersand</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a471b6daf13bdb4fcf33f0369ad860dc1" prot="public">
-          <name>keypad_vertical_bar</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3f540dcd9bb09341aac903954f22d02d" prot="public">
+          <name>kp_verticalbar</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511acf0fb9df03dad2f933ee1c4ccbec513e" prot="public">
-          <name>keypad_double_verticle_bar</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6801656f41276a37e808859da56b7ddc" prot="public">
+          <name>kp_dblverticalbar</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a915ef00f67ffcb4782b715f2543762e2" prot="public">
-          <name>keypad_colon</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4c6d2ab7f2ea910a32a4402c63dcd708" prot="public">
+          <name>kp_colon</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a693389c72fc0b3e9b148a15c5e5bbdd3" prot="public">
-          <name>keypad_hash</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3ee4fad9790c78768cf9948d972fc1ba" prot="public">
+          <name>kp_hash</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a919965bec64181f371f6df76a7d2ee0c" prot="public">
-          <name>keypad_space</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a37721c5804a42fdb43e78d3001358607" prot="public">
+          <name>kp_space</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8f3782a5894062f46b934a4dfbb34228" prot="public">
-          <name>keypad_at</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8d6b14dbbdc70720e4c7c04246fae617" prot="public">
+          <name>kp_at</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a536b1b191a70c5e0dbe8aa61ff52bac5" prot="public">
-          <name>keypad_exclam</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1a3b1dc34a147cd6631762a70fd4b973" prot="public">
+          <name>kp_exclam</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3433b42e02acf6687743ad49bb401672" prot="public">
-          <name>keypad_mem_store</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a63ae25a53b2364f497737accdd464a44" prot="public">
+          <name>kp_memstore</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a091e955d23525c2749d664c07e8a6af1" prot="public">
-          <name>keypad_mem_recall</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1e7eef06ce20f45faa97825beaf8c4e1" prot="public">
+          <name>kp_memrecall</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6f29fd773a9e9416863272ca00016626" prot="public">
-          <name>keypad_mem_clear</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6c2f5ffab25348785c1e388574c958c1" prot="public">
+          <name>kp_memclear</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7a207be070761f371517fa05d447b38c" prot="public">
-          <name>keypad_mem_add</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ada9efa68dd848b3b66fe987442b10fa4" prot="public">
+          <name>kp_memadd</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a80dfe89b5bcd51c9456d0d21e1f48fc7" prot="public">
-          <name>keypad_mem_subtract</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ace6dc1a35a21b6fd37cb985586678893" prot="public">
+          <name>kp_memsubtract</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511afab582440764875a490035d006a1358b" prot="public">
-          <name>keypad_mem_multiply</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab9e1a973b61020b12bf137df76ea65c3" prot="public">
+          <name>kp_memmultiply</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa84b1a542e74800397146a17b01aa027" prot="public">
-          <name>keypad_mem_divide</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a86625ed7933e10ec3af2202b3cdade19" prot="public">
+          <name>kp_memdivide</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ade945dc2af4edc81f2efdaa6f98399ff" prot="public">
-          <name>keypad_plus_minus</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa5eff5200cb25c04db738e11a9810a76" prot="public">
+          <name>kp_plusminus</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a818ac9572bf30fad6b58e46c184d871d" prot="public">
-          <name>keypad_clear</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5adbd7dfba677e9734e5513590e180c9" prot="public">
+          <name>kp_clear</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a0888dfc87d5cc2a0a22ff2a8c466f452" prot="public">
-          <name>keypad_clear_entry</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a84164403111521abdb61b210935aac6f" prot="public">
+          <name>kp_clearentry</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aaa4a0574613e428781786692279bd818" prot="public">
-          <name>keypad_binary</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a024754f950b6ca0337eab366920d9fe8" prot="public">
+          <name>kp_binary</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2cf82bc3e568d0f77b324cde84aad3ed" prot="public">
-          <name>keypad_octal</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad1f9fb04d46ba0ad787831caebea018b" prot="public">
+          <name>kp_octal</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae1377c55dc3f1ff135b677e16751f564" prot="public">
-          <name>keypad_decimal</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a07b70623c3f36626917d080ac89e331c" prot="public">
+          <name>kp_decimal</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a53625c0b0d5d544ea5742154e2d1332e" prot="public">
-          <name>keypad_hexadecimal</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a37d3eaa2c8b56d33470c4aabf9c005e4" prot="public">
+          <name>kp_hexadecimal</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a75707dc8c6dff5c32682116e66641243" prot="public">
-          <name>ctrl_left</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a50b7273b7cecf50d1b1ae5dbd7306026" prot="public">
+          <name>lctrl</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511abc9e94a9606c06cd9d0dcff07b6148ec" prot="public">
-          <name>shift_left</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3774c4131e6d971a4609a9051f9cd6bd" prot="public">
+          <name>lshift</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a87ef7ffb504eaa5c7307a8a739974767" prot="public">
-          <name>alt_left</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a022b5c9af5ee9d387c424f64472d78d3" prot="public">
+          <name>lalt</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a856e640242b281ea893d1da181732fe1" prot="public">
-          <name>gui_left</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a0abe4e36454aea8dd3f09d5a62c22d12" prot="public">
+          <name>lgui</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a033f0c6889986548aba3cebcbd15ce12" prot="public">
-          <name>ctrl_right</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6eee64fdecf4b9d2c047bfb43190af1a" prot="public">
+          <name>rctrl</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a066380d27185d48e0c5e3c5a521a8e1d" prot="public">
-          <name>shift_right</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8afa234dd0ca71bc10dd8b274f18b022" prot="public">
+          <name>rshift</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a66c27042ffabee2b8d1c35e64fd0dc16" prot="public">
-          <name>alt_right</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab7524c79b1d7dc68395fd2a9f44af2f6" prot="public">
+          <name>ralt</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab4b7dc402cbae5f31481a402bd363f58" prot="public">
-          <name>gui_right</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aea0cdcbf6451a12ea47f6f526d34f8b8" prot="public">
+          <name>rgui</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -1642,36 +1671,99 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511afa16e068dac7219686fab7d06d1d695c" prot="public">
-          <name>audio_next</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac9fab33e9458412c527c3fe8a13ee37d" prot="public">
+          <name>sleep</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7aa2ae95892023509aadd893b8ff568f" prot="public">
-          <name>audio_prev</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a37b90b7e32ba137d26fd61f2ebaa8cae" prot="public">
+          <name>wake</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a68f7f43267bac4f6940a98b19c2009bc" prot="public">
-          <name>audio_stop</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5b528c4ed5bd33fbcebce6ea1e839281" prot="public">
+          <name>channel_increment</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aaac7e24d1d578085cb395c81c1351ea7" prot="public">
-          <name>audio_play</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3cb20845ca37cbfe363337adc7295f7e" prot="public">
+          <name>channel_decrement</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6df64b47a5cce4035b8028129b15ed4d" prot="public">
-          <name>audio_mute</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac5649629c52b5e31b4111ac228bcc725" prot="public">
+          <name>media_play</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a88fdd77227712bea270ea88a2150997c" prot="public">
+          <name>media_pause</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5c4df8ecbf01d2e158fb6e3913e09a44" prot="public">
+          <name>media_record</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad0979b2a57613385ecf4648db2ecfadf" prot="public">
+          <name>media_fast_forward</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aadd2f9a71b63ff7c043e01f11aee8625" prot="public">
+          <name>media_rewind</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa2e141c792af9404548967096875cc5a" prot="public">
+          <name>media_next_track</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a25233cc59594efbdb75dc6fa2ded760e" prot="public">
+          <name>media_previous_track</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8b6626fc61f096e2adbab51b18991ab4" prot="public">
+          <name>media_stop</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2a5b4a4c1e326669457ea2756a5cd057" prot="public">
+          <name>media_eject</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac7a24d661d230a2022acc287b7b6ec53" prot="public">
+          <name>media_play_pause</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -1684,29 +1776,50 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4eae35f1b35977a00ebd8086c259d4c9" prot="public">
-          <name>www</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a09c15e8b3264a90741d2763a8aae32e7" prot="public">
+          <name>ac_new</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab83a886a5c437ccd9ac15473fd6f1788" prot="public">
-          <name>mail</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7aae566aca66df885b181a01d0478cc0" prot="public">
+          <name>ac_open</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4880766485de7821db13940395a913c8" prot="public">
-          <name>calculator</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a421541d87199630351f275698b05856c" prot="public">
+          <name>ac_close</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511adf53ca268240ca76670c8566ee54568a" prot="public">
-          <name>computer</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a91da7c1ea6699a10dd9c8ee1a1a8ad5c" prot="public">
+          <name>ac_exit</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2bf13b9ea0997756b541876f01773afc" prot="public">
+          <name>ac_save</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae70bf0918a5d5b34dd6a93db04aae93d" prot="public">
+          <name>ac_print</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5175935896534828a370834a1dfde13c" prot="public">
+          <name>ac_properties</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -1761,57 +1874,78 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae344c7097a6e4dc3ba6176425a8d2467" prot="public">
-          <name>brightness_down</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa2fdcdff2b934cfd35590b8700dbc413" prot="public">
+          <name>softleft</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7579840986300d170f41b29ad170e972" prot="public">
-          <name>brightness_up</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2fbc3433eb8373fa804a9d0c8d81447d" prot="public">
+          <name>softright</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a33cff0baff7e4c539ca0c51396ca9c23" prot="public">
-          <name>displayswitch</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a53b9e9679a8ea25880376080b76f98ad" prot="public">
+          <name>call</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a87a81538dce4723615b226d225c9bebb" prot="public">
-          <name>keyboard_illum_toggle</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a01eaad892d7c128c8905fbf9a6bd4036" prot="public">
+          <name>endcall</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a47014c5792f44cd089cadfc42d54bc44" prot="public">
-          <name>keyboard_illum_down</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a24582bb824d38b247407781c25ab4fbe" prot="public">
+          <name>left_tab</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3b19f18e73c0a51ece64b7e67877a858" prot="public">
-          <name>keyboard_illum_up</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3eb153d485171a3c8f3dd9e476d23cda" prot="public">
+          <name>level5_shift</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa562c32c37bf0b775ddae04b93e2b6c3" prot="public">
-          <name>eject</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1d3410fb883e4928732e700fd8aefb92" prot="public">
+          <name>multi_key_compose</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
-        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac9fab33e9458412c527c3fe8a13ee37d" prot="public">
-          <name>sleep</name>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa0db935173dbedc613d482f5be5f8b37" prot="public">
+          <name>lmeta</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511abc6345f9704e8e8c0120fa4490f98045" prot="public">
+          <name>rmeta</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aef3a5e2a3755e4f692f4581507ea5a5d" prot="public">
+          <name>lhyper</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a33a360e7c19d3ed2103430897644bf56" prot="public">
+          <name>rhyper</name>
           <briefdescription>
           </briefdescription>
           <detaileddescription>
@@ -1823,7 +1957,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/key.h" line="25" column="5" bodyfile="libs/core/src/eu/core/key.h" bodystart="26" bodyend="264"/>
+        <location file="libs/core/src/eu/core/key.h" line="24" column="5" bodyfile="libs/core/src/eu/core/key.h" bodystart="25" bodyend="283"/>
       </memberdef>
       <memberdef kind="enum" id="namespaceeu_1_1core_1ac6ba3b45c0b06a3cb796609fb6090aee" prot="public" static="no" strong="yes">
         <type></type>
@@ -1908,8 +2042,8 @@
     <sectiondef kind="func">
       <member refid="group__render_1gaa8a92d69f9c06e336ae26cc1aaedcb7b" kind="function"><name>create_vectors</name></member>
       <member refid="group__render_1gaa8ee1ba48f4c4af22e60847820f7f4e3" kind="function"><name>create_view_from_world_mat</name></member>
-      <member refid="group__render_1gaef4a76687cdbd5ce5b35e0856499e801" kind="function"><name>compile</name></member>
-      <member refid="group__render_1gaf4df8ea3c3d15d907f4cf9f014cab61a" kind="function"><name>compile</name></member>
+      <member refid="group__render_1ga43392049dd7b99f60429d63497ff6fae" kind="function"><name>compile_camera</name></member>
+      <member refid="group__render_1ga7cc39aaf7f6bd4334c25bedc02e85ea6" kind="function"><name>compile_camera</name></member>
       <member refid="group__render_1ga27194f2a64ec77e4e108aae63bf6da8c" kind="function"><name>screen_from_world</name></member>
       <memberdef kind="function" id="namespaceeu_1_1core_1a00f62e2104ee55008b72c4975a9b44e7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
@@ -1928,6 +2062,32 @@
         <inbodydescription>
         </inbodydescription>
         <location file="libs/core/src/eu/core/camera3.editor.h" line="34" column="17" declfile="libs/core/src/eu/core/camera3.editor.h" declline="34" declcolumn="17"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1core_1a9059a3a36aa685e2a142996e52bf71b8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::optional&lt; <ref refid="structeu_1_1nr3" kindref="compound">nr3</ref> &gt;</type>
+        <definition>std::optional&lt; nr3 &gt; eu::core::from_mouse_to_unit_ray</definition>
+        <argsstring>(const CompiledCamera &amp;camera, const Layer &amp;viewport, const v2 &amp;mouse)</argsstring>
+        <name>from_mouse_to_unit_ray</name>
+        <qualifiedname>eu::core::from_mouse_to_unit_ray</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1CompiledCamera" kindref="compound">CompiledCamera</ref> &amp;</type>
+          <declname>camera</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1Layer" kindref="compound">Layer</ref> &amp;</type>
+          <declname>viewport</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1v2" kindref="compound">v2</ref> &amp;</type>
+          <declname>mouse</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/camera3.editor.h" line="128" column="19" declfile="libs/core/src/eu/core/camera3.editor.h" declline="128" declcolumn="19"/>
       </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1core_1af94c14f2ea5d459dc72b5e5f51eb66b6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::optional&lt; <ref refid="structeu_1_1core_1_1StartEndIntersection" kindref="compound">StartEndIntersection</ref> &gt;</type>
@@ -1949,7 +2109,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/collisionmesh.h" line="39" column="1" declfile="libs/core/src/eu/core/collisionmesh.h" declline="39" declcolumn="1"/>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="37" column="15" declfile="libs/core/src/eu/core/collisionmesh.h" declline="37" declcolumn="15"/>
       </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1core_1ac74e5963b1d950c629b6d8600e7b1ed4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::optional&lt; float &gt;</type>
@@ -1971,7 +2131,29 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/collisionmesh.h" line="42" column="1" declfile="libs/core/src/eu/core/collisionmesh.h" declline="42" declcolumn="1"/>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="39" column="15" declfile="libs/core/src/eu/core/collisionmesh.h" declline="39" declcolumn="15"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1core_1afaa7e12e703618bce026e101bbb959b5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float eu::core::get_intersection</definition>
+        <argsstring>(const nr3 &amp;r, const Plane &amp;p)</argsstring>
+        <name>get_intersection</name>
+        <qualifiedname>eu::core::get_intersection</qualifiedname>
+        <param>
+          <type>const <ref refid="structeu_1_1nr3" kindref="compound">nr3</ref> &amp;</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1core_1_1Plane" kindref="compound">Plane</ref> &amp;</type>
+          <declname>p</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="41" column="7" declfile="libs/core/src/eu/core/collisionmesh.h" declline="41" declcolumn="7"/>
       </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1core_1a4f9d9d19b866d718c4f83c0d467064a9" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespaceeu_1_1core_1a5297201f8de20ca7645efa968ae59df6" kindref="member">SingleColor</ref></type>
@@ -2152,7 +2334,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/key.h" line="19" column="5" declfile="libs/core/src/eu/core/key.h" declline="19" declcolumn="5"/>
+        <location file="libs/core/src/eu/core/key.h" line="18" column="5" declfile="libs/core/src/eu/core/key.h" declline="18" declcolumn="5"/>
       </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1core_1a9ed03ed4248b54c877d7503cdde900aa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespaceeu_1_1core_1aed290471159c1c537be8afc19208a8ae" kindref="member">MouseButton</ref></type>
@@ -2170,7 +2352,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/key.h" line="22" column="5" declfile="libs/core/src/eu/core/key.h" declline="22" declcolumn="5"/>
+        <location file="libs/core/src/eu/core/key.h" line="21" column="5" declfile="libs/core/src/eu/core/key.h" declline="21" declcolumn="5"/>
       </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1core_1a56836d93baabf9afcf430511ca88f815" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>std::string</type>
@@ -2188,7 +2370,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/key.h" line="267" column="5" declfile="libs/core/src/eu/core/key.h" declline="267" declcolumn="5"/>
+        <location file="libs/core/src/eu/core/key.h" line="286" column="5" declfile="libs/core/src/eu/core/key.h" declline="286" declcolumn="5"/>
       </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1core_1a1998846e88bbf973d50e93fa06f3cdc5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511" kindref="member">Key</ref></type>
@@ -2206,7 +2388,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/key.h" line="270" column="5" declfile="libs/core/src/eu/core/key.h" declline="270" declcolumn="5"/>
+        <location file="libs/core/src/eu/core/key.h" line="289" column="5" declfile="libs/core/src/eu/core/key.h" declline="289" declcolumn="5"/>
       </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1core_1a3ece4ce466a919405b9b0596e00628ac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structeu_1_1core_1_1Layer" kindref="compound">Layer</ref></type>

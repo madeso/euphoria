@@ -16,7 +16,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/collisionmesh.h" line="25" column="17" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="25" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="24" column="17" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="24" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1core_1_1CollisionMesh_1a83eb5d33bb283b114f2f994a6c76f1a4" prot="public" static="no" mutable="no">
         <type>std::vector&lt; <ref refid="structeu_1_1core_1_1CollisionFace" kindref="compound">CollisionFace</ref> &gt;</type>
@@ -30,7 +30,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/collisionmesh.h" line="26" column="17" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="26" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="25" column="17" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="25" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -50,14 +50,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/collisionmesh.h" line="28" column="10"/>
+        <location file="libs/core/src/eu/core/collisionmesh.h" line="27" column="10"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="libs/core/src/eu/core/collisionmesh.h" line="23" column="1" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="24" bodyend="29"/>
+    <location file="libs/core/src/eu/core/collisionmesh.h" line="22" column="1" bodyfile="libs/core/src/eu/core/collisionmesh.h" bodystart="23" bodyend="28"/>
     <listofallmembers>
       <member refid="structeu_1_1core_1_1CollisionMesh_1a75e4cb33da55ebc01039b4d05f7c9718" prot="public" virt="non-virtual"><scope>eu::core::CollisionMesh</scope><name>add</name></member>
       <member refid="structeu_1_1core_1_1CollisionMesh_1a83eb5d33bb283b114f2f994a6c76f1a4" prot="public" virt="non-virtual"><scope>eu::core::CollisionMesh</scope><name>faces</name></member>

@@ -713,7 +713,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="62" column="15" declfile="libs/core/src/eu/core/camera.h" declline="62" declcolumn="15"/>
+        <location file="libs/core/src/eu/core/camera.h" line="64" column="15" declfile="libs/core/src/eu/core/camera.h" declline="64" declcolumn="15"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1gaa8ee1ba48f4c4af22e60847820f7f4e3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>m4</type>
@@ -735,14 +735,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="65" column="4" declfile="libs/core/src/eu/core/camera.h" declline="65" declcolumn="4"/>
+        <location file="libs/core/src/eu/core/camera.h" line="67" column="4" declfile="libs/core/src/eu/core/camera.h" declline="67" declcolumn="4"/>
       </memberdef>
-      <memberdef kind="function" id="group__render_1gaef4a76687cdbd5ce5b35e0856499e801" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="group__render_1ga43392049dd7b99f60429d63497ff6fae" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>CompiledCamera</type>
-        <definition>CompiledCamera eu::core::compile</definition>
+        <definition>CompiledCamera eu::core::compile_camera</definition>
         <argsstring>(const Camera &amp;, const Size &amp;window_size)</argsstring>
-        <name>compile</name>
-        <qualifiedname>eu::core::compile</qualifiedname>
+        <name>compile_camera</name>
+        <qualifiedname>eu::core::compile_camera</qualifiedname>
         <param>
           <type>const Camera &amp;</type>
         </param>
@@ -757,14 +757,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="68" column="16" declfile="libs/core/src/eu/core/camera.h" declline="68" declcolumn="16"/>
+        <location file="libs/core/src/eu/core/camera.h" line="70" column="16" declfile="libs/core/src/eu/core/camera.h" declline="70" declcolumn="16"/>
       </memberdef>
-      <memberdef kind="function" id="group__render_1gaf4df8ea3c3d15d907f4cf9f014cab61a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="group__render_1ga7cc39aaf7f6bd4334c25bedc02e85ea6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>CompiledCamera</type>
-        <definition>CompiledCamera eu::core::compile</definition>
+        <definition>CompiledCamera eu::core::compile_camera</definition>
         <argsstring>(const OrthoCamera &amp;, const Size &amp;window_size)</argsstring>
-        <name>compile</name>
-        <qualifiedname>eu::core::compile</qualifiedname>
+        <name>compile_camera</name>
+        <qualifiedname>eu::core::compile_camera</qualifiedname>
         <param>
           <type>const OrthoCamera &amp;</type>
         </param>
@@ -779,7 +779,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="71" column="16" declfile="libs/core/src/eu/core/camera.h" declline="71" declcolumn="16"/>
+        <location file="libs/core/src/eu/core/camera.h" line="73" column="16" declfile="libs/core/src/eu/core/camera.h" declline="73" declcolumn="16"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1ga27194f2a64ec77e4e108aae63bf6da8c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>v2</type>
@@ -806,7 +806,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="75" column="4" declfile="libs/core/src/eu/core/camera.h" declline="75" declcolumn="4"/>
+        <location file="libs/core/src/eu/core/camera.h" line="77" column="4" declfile="libs/core/src/eu/core/camera.h" declline="77" declcolumn="4"/>
       </memberdef>
       <memberdef kind="function" id="group__render_1gace91e1fc1410ed34729843441b95da78" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>

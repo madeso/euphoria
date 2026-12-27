@@ -17,7 +17,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="26" column="7" bodyfile="libs/core/src/eu/core/camera.h" bodystart="26" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/camera.h" line="28" column="7" bodyfile="libs/core/src/eu/core/camera.h" bodystart="28" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1core_1_1OrthoCamera_1a4c0fa1da8cd84c13ba50658c40b9e2af" prot="public" static="no" mutable="no">
         <type>float</type>
@@ -32,7 +32,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="28" column="7" bodyfile="libs/core/src/eu/core/camera.h" bodystart="28" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/camera.h" line="30" column="7" bodyfile="libs/core/src/eu/core/camera.h" bodystart="30" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1core_1_1OrthoCamera_1a1e0571d4d163fa0b36061124e38bab57" prot="public" static="no" mutable="no">
         <type>float</type>
@@ -47,7 +47,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="29" column="7" bodyfile="libs/core/src/eu/core/camera.h" bodystart="29" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/camera.h" line="31" column="7" bodyfile="libs/core/src/eu/core/camera.h" bodystart="31" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1core_1_1OrthoCamera_1a451058e9ee0935c54b527658dae62ba4" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1v3" kindref="compound">v3</ref></type>
@@ -62,7 +62,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="31" column="4" bodyfile="libs/core/src/eu/core/camera.h" bodystart="31" bodyend="31"/>
+        <location file="libs/core/src/eu/core/camera.h" line="33" column="4" bodyfile="libs/core/src/eu/core/camera.h" bodystart="33" bodyend="33"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1core_1_1OrthoCamera_1ab0cd5012dde190ec4953c4470b659ad6" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1Ypr" kindref="compound">Ypr</ref></type>
@@ -82,7 +82,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="33" column="9" bodyfile="libs/core/src/eu/core/camera.h" bodystart="33" bodyend="38"/>
+        <location file="libs/core/src/eu/core/camera.h" line="35" column="9" bodyfile="libs/core/src/eu/core/camera.h" bodystart="35" bodyend="40"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -119,7 +119,7 @@
         <link refid="structeu_1_1v3"/>
       </node>
     </collaborationgraph>
-    <location file="libs/core/src/eu/core/camera.h" line="24" column="1" bodyfile="libs/core/src/eu/core/camera.h" bodystart="25" bodyend="39"/>
+    <location file="libs/core/src/eu/core/camera.h" line="26" column="1" bodyfile="libs/core/src/eu/core/camera.h" bodystart="27" bodyend="41"/>
     <listofallmembers>
       <member refid="structeu_1_1core_1_1OrthoCamera_1a1e0571d4d163fa0b36061124e38bab57" prot="public" virt="non-virtual"><scope>eu::core::OrthoCamera</scope><name>far</name></member>
       <member refid="structeu_1_1core_1_1OrthoCamera_1a4c0fa1da8cd84c13ba50658c40b9e2af" prot="public" virt="non-virtual"><scope>eu::core::OrthoCamera</scope><name>near</name></member>

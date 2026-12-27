@@ -190,10 +190,10 @@
         </inbodydescription>
         <location file="libs/core/src/eu/core/camera3.editor.h" line="48" column="22"/>
       </memberdef>
-      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1a713c02a6d6c27cfc0b723b48c9cb180b" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+      <memberdef kind="function" id="structeu_1_1core_1_1EditorCameraState3_1a90af59bb4c855423eb4df8b5713cc247" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type>void</type>
         <definition>virtual void eu::core::EditorCameraState3::on_scroll</definition>
-        <argsstring>(EditorCamera3 *owner, int dx, int dy)=0</argsstring>
+        <argsstring>(EditorCamera3 *owner, float dx, float dy)=0</argsstring>
         <name>on_scroll</name>
         <qualifiedname>eu::core::EditorCameraState3::on_scroll</qualifiedname>
         <param>
@@ -201,11 +201,11 @@
           <declname>owner</declname>
         </param>
         <param>
-          <type>int</type>
+          <type>float</type>
           <declname>dx</declname>
         </param>
         <param>
-          <type>int</type>
+          <type>float</type>
           <declname>dy</declname>
         </param>
         <briefdescription>
@@ -285,7 +285,7 @@
       <member refid="structeu_1_1core_1_1EditorCameraState3_1a35994c32b0ec187d735480223ab81e1e" prot="public" virt="pure-virtual"><scope>eu::core::EditorCameraState3</scope><name>on_camera_stop</name></member>
       <member refid="structeu_1_1core_1_1EditorCameraState3_1a9fd7c3aef11c71610cec739a4b901d2f" prot="public" virt="pure-virtual"><scope>eu::core::EditorCameraState3</scope><name>on_key</name></member>
       <member refid="structeu_1_1core_1_1EditorCameraState3_1a17bb1f2ee38eb59366795bf092ebdd21" prot="public" virt="pure-virtual"><scope>eu::core::EditorCameraState3</scope><name>on_mouse_move</name></member>
-      <member refid="structeu_1_1core_1_1EditorCameraState3_1a713c02a6d6c27cfc0b723b48c9cb180b" prot="public" virt="pure-virtual"><scope>eu::core::EditorCameraState3</scope><name>on_scroll</name></member>
+      <member refid="structeu_1_1core_1_1EditorCameraState3_1a90af59bb4c855423eb4df8b5713cc247" prot="public" virt="pure-virtual"><scope>eu::core::EditorCameraState3</scope><name>on_scroll</name></member>
       <member refid="structeu_1_1core_1_1EditorCameraState3_1a660c2d06dc303add4699d83a9182f4be" prot="public" virt="non-virtual"><scope>eu::core::EditorCameraState3</scope><name>operator=</name></member>
       <member refid="structeu_1_1core_1_1EditorCameraState3_1ab754a2026811a11860fcd2041c93e58e" prot="public" virt="non-virtual"><scope>eu::core::EditorCameraState3</scope><name>operator=</name></member>
       <member refid="structeu_1_1core_1_1EditorCameraState3_1a0ce3f0a6f6831c57da6a0976d4bbac5c" prot="public" virt="pure-virtual"><scope>eu::core::EditorCameraState3</scope><name>update</name></member>

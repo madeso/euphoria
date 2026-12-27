@@ -158,7 +158,59 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/imgui/src/eu/imgui/ui.h" line="80" column="1" bodyfile="libs/imgui/src/eu/imgui/ui.h" bodystart="81" bodyend="83"/>
+        <location file="libs/imgui/src/eu/imgui/ui.h" line="83" column="1" bodyfile="libs/imgui/src/eu/imgui/ui.h" bodystart="84" bodyend="86"/>
+      </memberdef>
+      <memberdef kind="enum" id="namespaceeu_1_1imgui_1a38577da17398e4876eb6f4e5a5118356" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>Corner</name>
+        <qualifiedname>eu::imgui::Corner</qualifiedname>
+        <enumvalue id="namespaceeu_1_1imgui_1a38577da17398e4876eb6f4e5a5118356a46d3836487c2110c695e52750c5d76e4" prot="public">
+          <name>top_left</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1imgui_1a38577da17398e4876eb6f4e5a5118356af12ea736b05cb6002f1ebf1b8c052676" prot="public">
+          <name>top_right</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1imgui_1a38577da17398e4876eb6f4e5a5118356a369408ec984d94fb270ae125c6de1a5b" prot="public">
+          <name>bottom_left</name>
+          <initializer>= 2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1imgui_1a38577da17398e4876eb6f4e5a5118356ab88b8c9790136e01b8dfce869959cea3" prot="public">
+          <name>bottom_right</name>
+          <initializer>= 3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespaceeu_1_1imgui_1a38577da17398e4876eb6f4e5a5118356aadb115059e28d960fa8badfac5516667" prot="public">
+          <name>center</name>
+          <initializer>= 4</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/imgui/src/eu/imgui/ui.h" line="131" column="1" bodyfile="libs/imgui/src/eu/imgui/ui.h" bodystart="132" bodyend="138"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="func">
@@ -290,6 +342,60 @@
         </inbodydescription>
         <location file="libs/imgui/src/eu/imgui/ui.h" line="73" column="6" declfile="libs/imgui/src/eu/imgui/ui.h" declline="73" declcolumn="6"/>
       </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1imgui_1abc329a2589a6859430f5e03cf1f052b4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool eu::imgui::toggle</definition>
+        <argsstring>(const char *label, bool down, const std::optional&lt; ImVec2 &gt; &amp;button_size=std::nullopt)</argsstring>
+        <name>toggle</name>
+        <qualifiedname>eu::imgui::toggle</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>label</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>down</declname>
+        </param>
+        <param>
+          <type>const std::optional&lt; ImVec2 &gt; &amp;</type>
+          <declname>button_size</declname>
+          <defval>std::nullopt</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/imgui/src/eu/imgui/ui.h" line="75" column="6" declfile="libs/imgui/src/eu/imgui/ui.h" declline="75" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1imgui_1a80680a25e56fdb563a9f01ad0d75f84e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool eu::imgui::toggle</definition>
+        <argsstring>(const char *label, bool *state, const std::optional&lt; ImVec2 &gt; &amp;button_size=std::nullopt)</argsstring>
+        <name>toggle</name>
+        <qualifiedname>eu::imgui::toggle</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>label</declname>
+        </param>
+        <param>
+          <type>bool *</type>
+          <declname>state</declname>
+        </param>
+        <param>
+          <type>const std::optional&lt; ImVec2 &gt; &amp;</type>
+          <declname>button_size</declname>
+          <defval>std::nullopt</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/imgui/src/eu/imgui/ui.h" line="76" column="6" declfile="libs/imgui/src/eu/imgui/ui.h" declline="76" declcolumn="6"/>
+      </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1imgui_1a2055a379b690b5d98ec2e0196f4cf455" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool eu::imgui::header</definition>
@@ -311,7 +417,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/imgui/src/eu/imgui/ui.h" line="75" column="6" declfile="libs/imgui/src/eu/imgui/ui.h" declline="75" declcolumn="6"/>
+        <location file="libs/imgui/src/eu/imgui/ui.h" line="78" column="6" declfile="libs/imgui/src/eu/imgui/ui.h" declline="78" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1imgui_1a110f850b014b891f6c299d59460e3d34" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -329,7 +435,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/imgui/src/eu/imgui/ui.h" line="77" column="6" declfile="libs/imgui/src/eu/imgui/ui.h" declline="77" declcolumn="6"/>
+        <location file="libs/imgui/src/eu/imgui/ui.h" line="80" column="6" declfile="libs/imgui/src/eu/imgui/ui.h" declline="80" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1imgui_1aeb59e0910765c5828147565d66ee3e76" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -343,7 +449,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/imgui/src/eu/imgui/ui.h" line="78" column="6" declfile="libs/imgui/src/eu/imgui/ui.h" declline="78" declcolumn="6"/>
+        <location file="libs/imgui/src/eu/imgui/ui.h" line="81" column="6" declfile="libs/imgui/src/eu/imgui/ui.h" declline="81" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="namespaceeu_1_1imgui_1adcdd3a2a67ade50def4586600cbb2dcc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -370,7 +476,122 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/imgui/src/eu/imgui/ui.h" line="84" column="6" declfile="libs/imgui/src/eu/imgui/ui.h" declline="84" declcolumn="6"/>
+        <location file="libs/imgui/src/eu/imgui/ui.h" line="87" column="6" declfile="libs/imgui/src/eu/imgui/ui.h" declline="87" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1imgui_1ae402dd52f34352b6118bbe38a3f91bff" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool eu::imgui::begin_fixed_overlay</definition>
+        <argsstring>(Corner corner, const std::string &amp;title, float distance=10.0f, float distance_y=-1.0f)</argsstring>
+        <name>begin_fixed_overlay</name>
+        <qualifiedname>eu::imgui::begin_fixed_overlay</qualifiedname>
+        <param>
+          <type><ref refid="namespaceeu_1_1imgui_1a38577da17398e4876eb6f4e5a5118356" kindref="member">Corner</ref></type>
+          <declname>corner</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>title</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>distance</declname>
+          <defval>10.0f</defval>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>distance_y</declname>
+          <defval>-1.0f</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/imgui/src/eu/imgui/ui.h" line="142" column="1" declfile="libs/imgui/src/eu/imgui/ui.h" declline="142" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1imgui_1ad94593d300c526e2b6b3246acf5d8bc7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool eu::imgui::imgui_angle_slider</definition>
+        <argsstring>(const char *name, An *angle, const An &amp;mindeg, const An &amp;maxdeg)</argsstring>
+        <name>imgui_angle_slider</name>
+        <qualifiedname>eu::imgui::imgui_angle_slider</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>name</declname>
+        </param>
+        <param>
+          <type><ref refid="structeu_1_1An" kindref="compound">An</ref> *</type>
+          <declname>angle</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1An" kindref="compound">An</ref> &amp;</type>
+          <declname>mindeg</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structeu_1_1An" kindref="compound">An</ref> &amp;</type>
+          <declname>maxdeg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/imgui/src/eu/imgui/ui.h" line="153" column="1" declfile="libs/imgui/src/eu/imgui/ui.h" declline="153" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1imgui_1a6f6265681f5d801677ea6512d9378a01" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool eu::imgui::imgui_angle_slider</definition>
+        <argsstring>(const char *name, An *angle)</argsstring>
+        <name>imgui_angle_slider</name>
+        <qualifiedname>eu::imgui::imgui_angle_slider</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>name</declname>
+        </param>
+        <param>
+          <type><ref refid="structeu_1_1An" kindref="compound">An</ref> *</type>
+          <declname>angle</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/imgui/src/eu/imgui/ui.h" line="163" column="1" declfile="libs/imgui/src/eu/imgui/ui.h" declline="163" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="namespaceeu_1_1imgui_1a47babe4cce83c4be243947c06d9f4aae" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>bool</type>
+        <definition>bool eu::imgui::imgui_combo</definition>
+        <argsstring>(const char *label, T *data, std::vector&lt; std::pair&lt; const char *, T &gt; &gt; values)</argsstring>
+        <name>imgui_combo</name>
+        <qualifiedname>eu::imgui::imgui_combo</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>label</declname>
+        </param>
+        <param>
+          <type>T *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>std::vector&lt; std::pair&lt; const char *, T &gt; &gt;</type>
+          <declname>values</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/imgui/src/eu/imgui/ui.h" line="170" column="6" bodyfile="libs/imgui/src/eu/imgui/ui.h" bodystart="171" bodyend="205"/>
       </memberdef>
     </sectiondef>
     <briefdescription>

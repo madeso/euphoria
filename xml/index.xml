@@ -156,6 +156,7 @@
     <member refid="structeu_1_1core_1_1Camera_1a371e2add817bc7e67556b9ee750bf3dc" kind="variable"><name>near</name></member>
     <member refid="structeu_1_1core_1_1Camera_1a46cb9c536a84f6aedaadc720e57329ac" kind="variable"><name>far</name></member>
     <member refid="structeu_1_1core_1_1Camera_1a6b047d4d48342118b9bd48475586892f" kind="variable"><name>world_from_view</name></member>
+    <member refid="structeu_1_1core_1_1Camera_1a0e01dbe79f670bd8099713a38e7614ae" kind="function"><name>Create_Camera_Matrix</name></member>
   </compound>
   <compound refid="structeu_1_1core_1_1CameraFrame" kind="struct"><name>eu::core::CameraFrame</name>
     <member refid="structeu_1_1core_1_1CameraFrame_1a73357cc40c48fd9d4fcd0b645131233b" kind="variable"><name>rotation_angle</name></member>
@@ -411,7 +412,7 @@
     <member refid="structeu_1_1core_1_1EditorCamera3_1aa981e3026148377779bd0bbf226486bc" kind="function"><name>operator=</name></member>
     <member refid="structeu_1_1core_1_1EditorCamera3_1a00d39ac1e666942e53aefe22764098ad" kind="function"><name>update</name></member>
     <member refid="structeu_1_1core_1_1EditorCamera3_1aaff409c4d14716ee01a9fa13d98848cf" kind="function"><name>on_mouse_move</name></member>
-    <member refid="structeu_1_1core_1_1EditorCamera3_1a1dbc31a49890bd4b0d156024d885268b" kind="function"><name>on_scroll</name></member>
+    <member refid="structeu_1_1core_1_1EditorCamera3_1aa9f277cab897db5ea628d107e02deafa" kind="function"><name>on_scroll</name></member>
     <member refid="structeu_1_1core_1_1EditorCamera3_1a511c426a4ee2cbff3564218abeb905d7" kind="function"><name>on_key</name></member>
     <member refid="structeu_1_1core_1_1EditorCamera3_1af759d12dadaad085247be702f34bef46" kind="function"><name>on_camera_start</name></member>
     <member refid="structeu_1_1core_1_1EditorCamera3_1a8a38364f3ab185d112d85653d83c65cd" kind="function"><name>on_camera_stop</name></member>
@@ -434,7 +435,7 @@
     <member refid="structeu_1_1core_1_1EditorCameraState3_1a17bb1f2ee38eb59366795bf092ebdd21" kind="function"><name>on_mouse_move</name></member>
     <member refid="structeu_1_1core_1_1EditorCameraState3_1a9fd7c3aef11c71610cec739a4b901d2f" kind="function"><name>on_key</name></member>
     <member refid="structeu_1_1core_1_1EditorCameraState3_1a0ce3f0a6f6831c57da6a0976d4bbac5c" kind="function"><name>update</name></member>
-    <member refid="structeu_1_1core_1_1EditorCameraState3_1a713c02a6d6c27cfc0b723b48c9cb180b" kind="function"><name>on_scroll</name></member>
+    <member refid="structeu_1_1core_1_1EditorCameraState3_1a90af59bb4c855423eb4df8b5713cc247" kind="function"><name>on_scroll</name></member>
     <member refid="structeu_1_1core_1_1EditorCameraState3_1a0767d8129dcafed9eda77652c806f681" kind="function"><name>on_camera_start</name></member>
     <member refid="structeu_1_1core_1_1EditorCameraState3_1a35994c32b0ec187d735480223ab81e1e" kind="function"><name>on_camera_stop</name></member>
     <member refid="structeu_1_1core_1_1EditorCameraState3_1a660e3db62cd9cf78e21f664d8906448c" kind="function"><name>get_mouse</name></member>
@@ -1058,6 +1059,13 @@
     <member refid="structeu_1_1core_1_1PixelColor_1a9795f5529319253ef77eba656e161777" kind="variable"><name>g</name></member>
     <member refid="structeu_1_1core_1_1PixelColor_1a51c640a71f44270c608ef2afb4c7b7e5" kind="variable"><name>b</name></member>
     <member refid="structeu_1_1core_1_1PixelColor_1a8f5255ef191c7d6036d068827d5aff17" kind="variable"><name>a</name></member>
+  </compound>
+  <compound refid="structeu_1_1core_1_1Plane" kind="struct"><name>eu::core::Plane</name>
+    <member refid="structeu_1_1core_1_1Plane_1a55aea690bef31fe623bb6a798e2f0c8e" kind="variable"><name>normal</name></member>
+    <member refid="structeu_1_1core_1_1Plane_1aa017b2c3d74a3877117aa7dcd8dc7ba3" kind="variable"><name>distance</name></member>
+    <member refid="structeu_1_1core_1_1Plane_1a98590c97a995e3642c56c03cce6715f3" kind="function"><name>Plane</name></member>
+    <member refid="structeu_1_1core_1_1Plane_1ac6d6a90af7705b5fb8926dae4312a776" kind="function"><name>From_Normal_And_Point</name></member>
+    <member refid="structeu_1_1core_1_1Plane_1a8c76b5381fd65496924380b45b34ddc3" kind="function"><name>From_Points</name></member>
   </compound>
   <compound refid="structeu_1_1render_1_1PointLight" kind="struct"><name>eu::render::PointLight</name>
     <member refid="structeu_1_1render_1_1PointLight_1ac56977825dbec5534d170bbc2a2ea32b" kind="variable"><name>position</name></member>
@@ -1866,6 +1874,7 @@
     <member refid="namespaceeu_1a1601a5b817cb769a5a619671987fa7cc" kind="function"><name>u32_from_sizet</name></member>
     <member refid="namespaceeu_1a0cb59309596f905787702bd22a439fb2" kind="function"><name>int_from_sizet</name></member>
     <member refid="namespaceeu_1a94f7c0656e770b67769111f7e26762b4" kind="function"><name>int_from_unsigned_int</name></member>
+    <member refid="namespaceeu_1abc2b6e5fe5206485d1515de16191bcbb" kind="function"><name>float_from_sizet</name></member>
     <member refid="namespaceeu_1ae9f14fa6a157c82b0b3093bab0b826d8" kind="function"><name>linear_from_srgb</name></member>
     <member refid="namespaceeu_1a2605ab3ff129f9ee5dbf5836fdd1396d" kind="function"><name>linear_from_srgb</name></member>
     <member refid="namespaceeu_1a907eebbc98a54ba45bebc69ab3091033" kind="function"><name>linear_from_srgb</name></member>
@@ -1982,6 +1991,9 @@
     <member refid="namespaceeu_1_1colors_1afc7e463665a48798e286691cf8ee1366" kind="variable"><name>blue</name></member>
     <member refid="namespaceeu_1_1colors_1a38277f0b4d57e4928c6ecbee94892273" kind="variable"><name>red_vermillion</name></member>
     <member refid="namespaceeu_1_1colors_1af661c11b085276a57f80dc9a210ba373" kind="variable"><name>purple_redish</name></member>
+    <member refid="namespaceeu_1_1colors_1ac15535de3687775ee21624bee99f3aa4" kind="variable"><name>light_gray</name></member>
+    <member refid="namespaceeu_1_1colors_1a04e2e0e5fcdd76a217c7a4d0da53dc79" kind="variable"><name>gray</name></member>
+    <member refid="namespaceeu_1_1colors_1a761aec2aa9a7a347f0d3a18a41bc44fb" kind="variable"><name>dark_gray</name></member>
     <member refid="namespaceeu_1_1colors_1acd825bedd25795da4b2d0d03fc0ce56a" kind="function"><name>rgb</name></member>
     <member refid="namespaceeu_1_1colors_1af60a655e76c03881937d741243dc7d66" kind="function"><name>hsl</name></member>
   </compound>
@@ -1993,7 +2005,6 @@
     <member refid="group__geom-builder_1ga5e464d0d67d6ed4c57fed1a834e23741" kind="enum"><name>ExtractedAttributeType</name></member>
     <member refid="namespaceeu_1_1core_1aed290471159c1c537be8afc19208a8ae" kind="enum"><name>MouseButton</name></member>
     <member refid="namespaceeu_1_1core_1aed290471159c1c537be8afc19208a8aeafedb2d84cafe20862cb4399751a8a7e3" kind="enumvalue"><name>invalid</name></member>
-    <member refid="namespaceeu_1_1core_1aed290471159c1c537be8afc19208a8aea88f443429ac4dfe75fdb4f18f2c6df99" kind="enumvalue"><name>unbound</name></member>
     <member refid="namespaceeu_1_1core_1aed290471159c1c537be8afc19208a8aea811882fecd5c7618d7099ebbd39ea254" kind="enumvalue"><name>left</name></member>
     <member refid="namespaceeu_1_1core_1aed290471159c1c537be8afc19208a8aea4a548addbfb239bbd12f5afe11a4b6dc" kind="enumvalue"><name>middle</name></member>
     <member refid="namespaceeu_1_1core_1aed290471159c1c537be8afc19208a8aea7c4f29407893c334a6cb7a87bf045c0d" kind="enumvalue"><name>right</name></member>
@@ -2001,7 +2012,7 @@
     <member refid="namespaceeu_1_1core_1aed290471159c1c537be8afc19208a8aea8e683187a00e5d462a4aeee69e9d3d9c" kind="enumvalue"><name>x2</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511" kind="enum"><name>Key</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511afedb2d84cafe20862cb4399751a8a7e3" kind="enumvalue"><name>invalid</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a88f443429ac4dfe75fdb4f18f2c6df99" kind="enumvalue"><name>unbound</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aad921d60486366258809553a3db49a4a" kind="enumvalue"><name>unknown</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af5b438232daa2a9532d759b14a36bf57" kind="enumvalue"><name>return_key</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae0ebc3c409070d07f1df0f2f4132509e" kind="enumvalue"><name>escape</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5528770f4bce9c9b0ce9bbb8645aef45" kind="enumvalue"><name>backspace</name></member>
@@ -2010,13 +2021,13 @@
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3d5768a8c30c03b85cc24492e274bd45" kind="enumvalue"><name>exclaim</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a62afb0cdc261e382397dfb986f5c42c9" kind="enumvalue"><name>quotedbl</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a0800fc577294c34e0b28ad2839435945" kind="enumvalue"><name>hash</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a354f047ba64552895b016bbdd60ab174" kind="enumvalue"><name>percent</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a33c381af2d1e41fe40556f1663244b34" kind="enumvalue"><name>dollar</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a354f047ba64552895b016bbdd60ab174" kind="enumvalue"><name>percent</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa096fd08af89f16e286f268063c06af6" kind="enumvalue"><name>ampersand</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7a674c327bfa07f7c1204fb38ca6ef3b" kind="enumvalue"><name>quote</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a991d99fe8556bbb155078fa40c02d9c0" kind="enumvalue"><name>left_paren</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab478b8a3957bdf430d16502db501587d" kind="enumvalue"><name>right_paren</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a79cfab624c6f02057146c1cdadff2edf" kind="enumvalue"><name>asterix</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5bb3d7fe3608daf56c6301d00c582897" kind="enumvalue"><name>apostrophe</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5e9d20a4f6710771143245df9c705162" kind="enumvalue"><name>leftparen</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511afde3a39162e93ff68e3bad8511b8d505" kind="enumvalue"><name>rightparen</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a51e63a3da6425a39aecc045ec45f1ae8" kind="enumvalue"><name>asterisk</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad7d18cfb3a0d8293e2f5d94ea30e04d2" kind="enumvalue"><name>plus</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab6d00dc1ba038e5901cd6c06b2daa192" kind="enumvalue"><name>comma</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511adabe6e597b70e5760826aea1dcc564f7" kind="enumvalue"><name>minus</name></member>
@@ -2039,12 +2050,12 @@
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7b8dc4fb0fb55fc8eb69ff080c45ed7e" kind="enumvalue"><name>greater</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5494af1f14a8c19939968c3e9e2d4f79" kind="enumvalue"><name>question</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7d0db380a5b95a8ba1da0bca241abda1" kind="enumvalue"><name>at</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1476759ce86d46d41e079a8584b7a4f9" kind="enumvalue"><name>left_bracket</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a89629108496d0dbff2de8cb939ab17a9" kind="enumvalue"><name>leftbracket</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac57aeddaffce62fead6be61022eb1340" kind="enumvalue"><name>backslash</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7ffe0bf6f1b9c2223bda0e8a37dffe78" kind="enumvalue"><name>right_bracket</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5351654db28524ade81d320f54943d43" kind="enumvalue"><name>rightbracket</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1e4d1d8e9a5c4437184eefbf8885a3fd" kind="enumvalue"><name>caret</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab81453378a0c6e5389111178cf249c11" kind="enumvalue"><name>underscore</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4d0c5097c9c68673bd38d87353aa3637" kind="enumvalue"><name>backquote</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a386a023bd38fab85cb531824bfe9a879" kind="enumvalue"><name>grave</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a0cc175b9c0f1b6a831c399e269772661" kind="enumvalue"><name>a</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a92eb5ffee6ae2fec3ad71c777531578f" kind="enumvalue"><name>b</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4a8a08f09d37b73795649038408b5f33" kind="enumvalue"><name>c</name></member>
@@ -2071,6 +2082,12 @@
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a9dd4e461268c8034f5c8564e155c67a6" kind="enumvalue"><name>x</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a415290769594460e2e485922904f345d" kind="enumvalue"><name>y</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511afbade9e36a3f36d3d676c1b808451dd7" kind="enumvalue"><name>z</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aea6e262a6f87fe7bafd0ae5648c09541" kind="enumvalue"><name>leftbrace</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a20826a3cb51d6c7d9c219c7f4bf4e5c9" kind="enumvalue"><name>pipe</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a18d49205bd2c40682e4240f10242af9d" kind="enumvalue"><name>rightbrace</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8a30532e2e4fbac1d59983c62d910902" kind="enumvalue"><name>tilde</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5732df9ee14926851255e2f029258063" kind="enumvalue"><name>delete_key</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a36c2f310fbf1721666c750ffc33dc9fa" kind="enumvalue"><name>plusminus</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4b6f5bb8c345f4dbe4a50ee0e9bc15ae" kind="enumvalue"><name>capslock</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511abd19836ddb62c11c55ab251ccaca5645" kind="enumvalue"><name>f1</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3667f6a0c97490758d7dc9659d01ea34" kind="enumvalue"><name>f2</name></member>
@@ -2084,39 +2101,38 @@
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a82b5f6802b727b0d948d38cbccd48904" kind="enumvalue"><name>f10</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af344a40a52a94ab7903e6b35896b543e" kind="enumvalue"><name>f11</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8039b4e0e6fe78bee7d3e5cfbfa343f0" kind="enumvalue"><name>f12</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a58f26ac305986a702312d42b4dd87761" kind="enumvalue"><name>print_screen</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a52752d17cb8e9c551c3a736c45e1ddf1" kind="enumvalue"><name>scroll_lock</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7e6f4226c4e851040c45e41c844ce43d" kind="enumvalue"><name>printscreen</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1896a4186814026019d95513b886a263" kind="enumvalue"><name>scrolllock</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aec1b81965109165de6b38cd92c1e39f9" kind="enumvalue"><name>pause</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae0df5f3dfd2650ae5be9993434e2b2c0" kind="enumvalue"><name>insert</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a106a6c241b8797f52e1e77317b96a201" kind="enumvalue"><name>home</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af8e72578226499b7311f292f1deba130" kind="enumvalue"><name>page_up</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5732df9ee14926851255e2f029258063" kind="enumvalue"><name>delete_key</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a0f4c47b0f07d476f6741ec5cae65c52e" kind="enumvalue"><name>pageup</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7f021a1415b86f2d013b2618fb31ae53" kind="enumvalue"><name>end</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad8a0a6a1d9f3b78b1af0293cf6ac5dd7" kind="enumvalue"><name>page_down</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1cf3a72a0c960aed0332d36bdcb4838c" kind="enumvalue"><name>pagedown</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7c4f29407893c334a6cb7a87bf045c0d" kind="enumvalue"><name>right</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a811882fecd5c7618d7099ebbd39ea254" kind="enumvalue"><name>left</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a74e8333ad11685ff3bdae589c8f6e34d" kind="enumvalue"><name>down</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a46c48bec0d282018b9d167eef7711b2c" kind="enumvalue"><name>up</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af7afbc5b5e5b6bfb0e68b09b6bb925b8" kind="enumvalue"><name>numlock_clear</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a84498e102b2629d3e7f0abf81229d8c0" kind="enumvalue"><name>keypad_divide</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a05c9c30bfd5524696356470aa1d982fd" kind="enumvalue"><name>keypad_multiply</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a17b2defd80df9a50a7734bdb01de32d1" kind="enumvalue"><name>keypad_minus</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8c1106bd91ab68a34e4f25520e91b80f" kind="enumvalue"><name>keypad_plus</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af4b43f2b9d5df358690103e431d59e85" kind="enumvalue"><name>keypad_enter</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a17bc3c0912747ca8a45c80ec4d4ac6ba" kind="enumvalue"><name>keypad_1</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae4c3b569ae10cff6dba7b05c936e1fa2" kind="enumvalue"><name>keypad_2</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a179845d0887a3aca46758bd17c15ca64" kind="enumvalue"><name>keypad_3</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a9f4cd05501c727e4075f74d3137d666e" kind="enumvalue"><name>keypad_4</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a95fd44d33428a56fc923be3cfdce1403" kind="enumvalue"><name>keypad_5</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa49dd2274f0196b2bde955621f45457b" kind="enumvalue"><name>keypad_6</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3ea17710316bd14054997ebded7c1177" kind="enumvalue"><name>keypad_7</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511abc57af92a24bd0ebed4d085051037685" kind="enumvalue"><name>keypad_8</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa765ab8dcd135525d71fd76618138de2" kind="enumvalue"><name>keypad_9</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511abeb8e3002141008ad395a4179160c59c" kind="enumvalue"><name>keypad_0</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4f6431b7d5fd7aeabaa6fbb0d90b0451" kind="enumvalue"><name>keypad_period</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4380778381485d959c8e6b62cf434694" kind="enumvalue"><name>numlockclear</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab4aa4be15f0d6f7d01e5b99457af36a5" kind="enumvalue"><name>kp_divide</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a455cab8d18d83a0c65f0c99090c9e219" kind="enumvalue"><name>kp_multiply</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a70a27829cd0a2558f66fcbc15602173b" kind="enumvalue"><name>kp_minus</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a35de3f7c4441cbf0166c72e774cc1082" kind="enumvalue"><name>kp_plus</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a982eba1eb0587d77a8e4a90bcbe9a47d" kind="enumvalue"><name>kp_enter</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa8cddb313644d2651ef4bb2600a71909" kind="enumvalue"><name>kp_1</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae26b856adbbf09ce49352848767659bc" kind="enumvalue"><name>kp_2</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac2fa17c5ee2c2b0ad6cfc25388fc1009" kind="enumvalue"><name>kp_3</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae0d47075596fe028964bb384d051ae85" kind="enumvalue"><name>kp_4</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a83587bde886b4e2a02376472328fd171" kind="enumvalue"><name>kp_5</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511afd321fadd8b5036473217b0c90e7de61" kind="enumvalue"><name>kp_6</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a226b023941b9454c931602be985769db" kind="enumvalue"><name>kp_7</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af0a3c1c88ce0c97307aecfd7b4edfff8" kind="enumvalue"><name>kp_8</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3463594f33d409bd8fa41cc29fd7a9d6" kind="enumvalue"><name>kp_9</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a63cc83b4935eba67fbc8e45cd1c3b780" kind="enumvalue"><name>kp_0</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac1df79f96fca689bc44cb06e57edb329" kind="enumvalue"><name>kp_period</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3676d55f84497cbeadfc614c1b1b62fc" kind="enumvalue"><name>application</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a62cd275989e78ee56a81f0265a87562e" kind="enumvalue"><name>power</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa1690a2472ae0f31ec9b97f32b8e3208" kind="enumvalue"><name>keypad_equals</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2368dd8b3b1a4f24d538805a41288d61" kind="enumvalue"><name>kp_equals</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a89b45ff321063b749efc5b5b3aa79930" kind="enumvalue"><name>f13</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1323fd7c68edb36766c982e6343cfdb4" kind="enumvalue"><name>f14</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad3c8a0832878a5e1d4e873e57b7f4238" kind="enumvalue"><name>f15</name></member>
@@ -2141,87 +2157,99 @@
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2f73afad7f2480e30b484a13d08c8c95" kind="enumvalue"><name>paste</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aea170e2cafb1337755c8b3d5ae4437f4" kind="enumvalue"><name>find</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511adef9cbe59ce34853e7081f62b095e348" kind="enumvalue"><name>mute</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a99d8c19a76f587b7c476c802950bea5d" kind="enumvalue"><name>volume_up</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5484a052412a1490792614e316964a73" kind="enumvalue"><name>volume_down</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af75fdd5fa07ad16983db91aeb7b107d3" kind="enumvalue"><name>keypad_comma</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a151361ebcd263377885aae27b3d4a786" kind="enumvalue"><name>keypad_equals_as_400</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a162cc4be50aabbf411b0a0e2de3a23dc" kind="enumvalue"><name>alt_erase</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7792d8447b80620d399b18abae3a0b54" kind="enumvalue"><name>volumeup</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6c72ae3125b5dc64e83c7fd75a48dd64" kind="enumvalue"><name>volumedown</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae5de42527d129589e94676ea75a4223b" kind="enumvalue"><name>kp_comma</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab1b8f73a15e6befe18d78b33c65d681f" kind="enumvalue"><name>kp_equalsas400</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a265cee3279f1d05b552201d8e1918a06" kind="enumvalue"><name>alterase</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a96d8a9396af0ae17e48837c797947d79" kind="enumvalue"><name>sysreq</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a10aec35353f9c4096a71c38654c3d402" kind="enumvalue"><name>cancel</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a01bc6f8efa4202821e95f4fdf6298b30" kind="enumvalue"><name>clear</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ada63586c8e4bfc904f1d33b0dc6d4827" kind="enumvalue"><name>prior</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad00428c981df1d3de6841a851f1ee13b" kind="enumvalue"><name>second_return</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a734897d43379f5150758666bc29aeafa" kind="enumvalue"><name>return2</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa0f0bc95016c862498bbad29d1f4d9d4" kind="enumvalue"><name>separator</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac68271a63ddbc431c307beb7d2918275" kind="enumvalue"><name>out</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511afd154ffe305c26b5004231ff709bd1b8" kind="enumvalue"><name>oper</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad8f5b82256b8f92d6da9bbfc1d23260f" kind="enumvalue"><name>clear_again</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7c8e8f5624970a09cb0f7c2e9c2b93d5" kind="enumvalue"><name>clearagain</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a58ccbec034a34a25419e4a806de37d51" kind="enumvalue"><name>crsel</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4e94d941c8b169755652c101776717d4" kind="enumvalue"><name>exsel</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511adc56237d3cda808829afcba72dfc5e41" kind="enumvalue"><name>keypad_00</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aff9c143e233b8a60697fc09d5ec24e6b" kind="enumvalue"><name>keypad_000</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7a14c237a3b99587fb7662c69750efb4" kind="enumvalue"><name>thousandseparator</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a0d7df0f43999fdd9f72b7a99f8acc0b6" kind="enumvalue"><name>kp_00</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa250088ca0bb4ad205d7bdcfda4644de" kind="enumvalue"><name>kp_000</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511adf15b3b015edf6d6813fac57a5412e40" kind="enumvalue"><name>thousandsseparator</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a39b284e4b726982b1d9952dddc948369" kind="enumvalue"><name>decimalseparator</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab80f57dd88ee2ba2fcc43a2ca46724f9" kind="enumvalue"><name>currency_unit</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a63948f156f5644e985b4e5ca35fa83f4" kind="enumvalue"><name>currency_subunit</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5df49ed88d7694d9a806bc1fd0667512" kind="enumvalue"><name>keypad_leftparen</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aae8bd25485e2bdfde20ae3fc748d042c" kind="enumvalue"><name>keypad_rightparen</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a421b1c86b07082263e8f2cc9d6c2690b" kind="enumvalue"><name>keypad_leftbrace</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af5ea50d6e3b1ac0fd2eab877eefd5946" kind="enumvalue"><name>keypad_rightbrace</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af2be34d16751ee69678144a5468f8285" kind="enumvalue"><name>keypad_tab</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af05721879aedbb4bf965544a51d3168d" kind="enumvalue"><name>keypad_backspace</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3edefbc2243830f186d5e529335bee0a" kind="enumvalue"><name>keypad_a</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa90b6f98c68c3100a49b34ceb445889c" kind="enumvalue"><name>keypad_b</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a34517efdd2ab78d75e44a9d8be8ea4b6" kind="enumvalue"><name>keypad_c</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2bf1d0f71b7e8e02b3ae51336dbbdad6" kind="enumvalue"><name>keypad_d</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1816098ac0dbb6c6865bfda3aea92e9c" kind="enumvalue"><name>keypad_e</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae9983393a152be074ccf663601c158f7" kind="enumvalue"><name>keypad_f</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a582c124792a25d67aa7b45d232d0cf57" kind="enumvalue"><name>keypad_xor</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4ff95c19ed677e867774618beea2a55f" kind="enumvalue"><name>keypad_power</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af31112c75dd8a9b7c133a1db47327a97" kind="enumvalue"><name>keypad_percent</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8fb8e6f90ed5ed4437ea3c454c0ef978" kind="enumvalue"><name>keypad_less</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a63589de3ba1f05a9b17ec0a5b4d3bbb8" kind="enumvalue"><name>keypad_greater</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ace0a407b98e59f668445e9350334da6a" kind="enumvalue"><name>keypad_ampersand</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac7a030eb6a836416d9e33805a6347fed" kind="enumvalue"><name>keypad_double_ampersand</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a471b6daf13bdb4fcf33f0369ad860dc1" kind="enumvalue"><name>keypad_vertical_bar</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511acf0fb9df03dad2f933ee1c4ccbec513e" kind="enumvalue"><name>keypad_double_verticle_bar</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a915ef00f67ffcb4782b715f2543762e2" kind="enumvalue"><name>keypad_colon</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a693389c72fc0b3e9b148a15c5e5bbdd3" kind="enumvalue"><name>keypad_hash</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a919965bec64181f371f6df76a7d2ee0c" kind="enumvalue"><name>keypad_space</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8f3782a5894062f46b934a4dfbb34228" kind="enumvalue"><name>keypad_at</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a536b1b191a70c5e0dbe8aa61ff52bac5" kind="enumvalue"><name>keypad_exclam</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3433b42e02acf6687743ad49bb401672" kind="enumvalue"><name>keypad_mem_store</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a091e955d23525c2749d664c07e8a6af1" kind="enumvalue"><name>keypad_mem_recall</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6f29fd773a9e9416863272ca00016626" kind="enumvalue"><name>keypad_mem_clear</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7a207be070761f371517fa05d447b38c" kind="enumvalue"><name>keypad_mem_add</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a80dfe89b5bcd51c9456d0d21e1f48fc7" kind="enumvalue"><name>keypad_mem_subtract</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511afab582440764875a490035d006a1358b" kind="enumvalue"><name>keypad_mem_multiply</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa84b1a542e74800397146a17b01aa027" kind="enumvalue"><name>keypad_mem_divide</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ade945dc2af4edc81f2efdaa6f98399ff" kind="enumvalue"><name>keypad_plus_minus</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a818ac9572bf30fad6b58e46c184d871d" kind="enumvalue"><name>keypad_clear</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a0888dfc87d5cc2a0a22ff2a8c466f452" kind="enumvalue"><name>keypad_clear_entry</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aaa4a0574613e428781786692279bd818" kind="enumvalue"><name>keypad_binary</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2cf82bc3e568d0f77b324cde84aad3ed" kind="enumvalue"><name>keypad_octal</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae1377c55dc3f1ff135b677e16751f564" kind="enumvalue"><name>keypad_decimal</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a53625c0b0d5d544ea5742154e2d1332e" kind="enumvalue"><name>keypad_hexadecimal</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a75707dc8c6dff5c32682116e66641243" kind="enumvalue"><name>ctrl_left</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511abc9e94a9606c06cd9d0dcff07b6148ec" kind="enumvalue"><name>shift_left</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a87ef7ffb504eaa5c7307a8a739974767" kind="enumvalue"><name>alt_left</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a856e640242b281ea893d1da181732fe1" kind="enumvalue"><name>gui_left</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a033f0c6889986548aba3cebcbd15ce12" kind="enumvalue"><name>ctrl_right</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a066380d27185d48e0c5e3c5a521a8e1d" kind="enumvalue"><name>shift_right</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a66c27042ffabee2b8d1c35e64fd0dc16" kind="enumvalue"><name>alt_right</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab4b7dc402cbae5f31481a402bd363f58" kind="enumvalue"><name>gui_right</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6b031b6f804b8b0cd5abab65a7aa02c3" kind="enumvalue"><name>currencyunit</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511acfe49ac8c14289dcced55f82ffde76a9" kind="enumvalue"><name>currencysubunit</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa8496ac1d3e1cf8ab3c3463ca530fd22" kind="enumvalue"><name>kp_leftparen</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511afa60c98ab63b8c2067dd7f4f5300aed1" kind="enumvalue"><name>kp_rightparen</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad6e53bf8d5b9e378ec22ceefcdd6cd3b" kind="enumvalue"><name>kp_leftbrace</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af8261638fe6208b7b4dcdee6e72bac19" kind="enumvalue"><name>kp_rightbrace</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa764d6cb5848d1adf6222d0b20033872" kind="enumvalue"><name>kp_tab</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a0948edc48fd1c1cdac6fdcfd408ed720" kind="enumvalue"><name>kp_backspace</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa98621cd90e160d33d53efa2c9c372cb" kind="enumvalue"><name>kp_a</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab8b652711e52b11f7a043bc2c1dd269c" kind="enumvalue"><name>kp_b</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac39458a41dda1bf814a87752899edd47" kind="enumvalue"><name>kp_c</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511af8d9048269db1b8212f952c44f1d285f" kind="enumvalue"><name>kp_d</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a06def34d58cf8f1ffb7280ca3b9ca953" kind="enumvalue"><name>kp_e</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7db0c1f30bcdb8dbbbd612d4fd06e8e5" kind="enumvalue"><name>kp_f</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6ac43b2526a88f37ce4d4e2126158598" kind="enumvalue"><name>kp_xor</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2a12e84813ebef2993ce1c4946451b5c" kind="enumvalue"><name>kp_power</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a944e477ea98c2326e130b01502db23c5" kind="enumvalue"><name>kp_percent</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a04ccac9cbfcbb49054a933638b6c5399" kind="enumvalue"><name>kp_less</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5a3a21af96af1d16394b3c159df2fdfd" kind="enumvalue"><name>kp_greater</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a077ea33a1f7413c438c4c0df77a8d6b8" kind="enumvalue"><name>kp_ampersand</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a51ff3027f0b104597855f62dc79648e3" kind="enumvalue"><name>kp_dblampersand</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3f540dcd9bb09341aac903954f22d02d" kind="enumvalue"><name>kp_verticalbar</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6801656f41276a37e808859da56b7ddc" kind="enumvalue"><name>kp_dblverticalbar</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4c6d2ab7f2ea910a32a4402c63dcd708" kind="enumvalue"><name>kp_colon</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3ee4fad9790c78768cf9948d972fc1ba" kind="enumvalue"><name>kp_hash</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a37721c5804a42fdb43e78d3001358607" kind="enumvalue"><name>kp_space</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8d6b14dbbdc70720e4c7c04246fae617" kind="enumvalue"><name>kp_at</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1a3b1dc34a147cd6631762a70fd4b973" kind="enumvalue"><name>kp_exclam</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a63ae25a53b2364f497737accdd464a44" kind="enumvalue"><name>kp_memstore</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1e7eef06ce20f45faa97825beaf8c4e1" kind="enumvalue"><name>kp_memrecall</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6c2f5ffab25348785c1e388574c958c1" kind="enumvalue"><name>kp_memclear</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ada9efa68dd848b3b66fe987442b10fa4" kind="enumvalue"><name>kp_memadd</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ace6dc1a35a21b6fd37cb985586678893" kind="enumvalue"><name>kp_memsubtract</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab9e1a973b61020b12bf137df76ea65c3" kind="enumvalue"><name>kp_memmultiply</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a86625ed7933e10ec3af2202b3cdade19" kind="enumvalue"><name>kp_memdivide</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa5eff5200cb25c04db738e11a9810a76" kind="enumvalue"><name>kp_plusminus</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5adbd7dfba677e9734e5513590e180c9" kind="enumvalue"><name>kp_clear</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a84164403111521abdb61b210935aac6f" kind="enumvalue"><name>kp_clearentry</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a024754f950b6ca0337eab366920d9fe8" kind="enumvalue"><name>kp_binary</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad1f9fb04d46ba0ad787831caebea018b" kind="enumvalue"><name>kp_octal</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a07b70623c3f36626917d080ac89e331c" kind="enumvalue"><name>kp_decimal</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a37d3eaa2c8b56d33470c4aabf9c005e4" kind="enumvalue"><name>kp_hexadecimal</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a50b7273b7cecf50d1b1ae5dbd7306026" kind="enumvalue"><name>lctrl</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3774c4131e6d971a4609a9051f9cd6bd" kind="enumvalue"><name>lshift</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a022b5c9af5ee9d387c424f64472d78d3" kind="enumvalue"><name>lalt</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a0abe4e36454aea8dd3f09d5a62c22d12" kind="enumvalue"><name>lgui</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6eee64fdecf4b9d2c047bfb43190af1a" kind="enumvalue"><name>rctrl</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8afa234dd0ca71bc10dd8b274f18b022" kind="enumvalue"><name>rshift</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab7524c79b1d7dc68395fd2a9f44af2f6" kind="enumvalue"><name>ralt</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aea0cdcbf6451a12ea47f6f526d34f8b8" kind="enumvalue"><name>rgui</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a15d61712450a686a7f365adf4fef581f" kind="enumvalue"><name>mode</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511afa16e068dac7219686fab7d06d1d695c" kind="enumvalue"><name>audio_next</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7aa2ae95892023509aadd893b8ff568f" kind="enumvalue"><name>audio_prev</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a68f7f43267bac4f6940a98b19c2009bc" kind="enumvalue"><name>audio_stop</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aaac7e24d1d578085cb395c81c1351ea7" kind="enumvalue"><name>audio_play</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a6df64b47a5cce4035b8028129b15ed4d" kind="enumvalue"><name>audio_mute</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac9fab33e9458412c527c3fe8a13ee37d" kind="enumvalue"><name>sleep</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a37b90b7e32ba137d26fd61f2ebaa8cae" kind="enumvalue"><name>wake</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5b528c4ed5bd33fbcebce6ea1e839281" kind="enumvalue"><name>channel_increment</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3cb20845ca37cbfe363337adc7295f7e" kind="enumvalue"><name>channel_decrement</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac5649629c52b5e31b4111ac228bcc725" kind="enumvalue"><name>media_play</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a88fdd77227712bea270ea88a2150997c" kind="enumvalue"><name>media_pause</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5c4df8ecbf01d2e158fb6e3913e09a44" kind="enumvalue"><name>media_record</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad0979b2a57613385ecf4648db2ecfadf" kind="enumvalue"><name>media_fast_forward</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aadd2f9a71b63ff7c043e01f11aee8625" kind="enumvalue"><name>media_rewind</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa2e141c792af9404548967096875cc5a" kind="enumvalue"><name>media_next_track</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a25233cc59594efbdb75dc6fa2ded760e" kind="enumvalue"><name>media_previous_track</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a8b6626fc61f096e2adbab51b18991ab4" kind="enumvalue"><name>media_stop</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2a5b4a4c1e326669457ea2756a5cd057" kind="enumvalue"><name>media_eject</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac7a24d661d230a2022acc287b7b6ec53" kind="enumvalue"><name>media_play_pause</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a16aa99c9cea437cb3f17025a185f34d6" kind="enumvalue"><name>media_select</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4eae35f1b35977a00ebd8086c259d4c9" kind="enumvalue"><name>www</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ab83a886a5c437ccd9ac15473fd6f1788" kind="enumvalue"><name>mail</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a4880766485de7821db13940395a913c8" kind="enumvalue"><name>calculator</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511adf53ca268240ca76670c8566ee54568a" kind="enumvalue"><name>computer</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a09c15e8b3264a90741d2763a8aae32e7" kind="enumvalue"><name>ac_new</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7aae566aca66df885b181a01d0478cc0" kind="enumvalue"><name>ac_open</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a421541d87199630351f275698b05856c" kind="enumvalue"><name>ac_close</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a91da7c1ea6699a10dd9c8ee1a1a8ad5c" kind="enumvalue"><name>ac_exit</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2bf13b9ea0997756b541876f01773afc" kind="enumvalue"><name>ac_save</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae70bf0918a5d5b34dd6a93db04aae93d" kind="enumvalue"><name>ac_print</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a5175935896534828a370834a1dfde13c" kind="enumvalue"><name>ac_properties</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511afe7b2bc09c54c335951bbe5e2eab993f" kind="enumvalue"><name>ac_search</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac0a714203c4bc13cf4a820c1ec4257e1" kind="enumvalue"><name>ac_home</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1e835fa294fd7384744bc67d60025052" kind="enumvalue"><name>ac_back</name></member>
@@ -2229,14 +2257,17 @@
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a69eaf4304d2d3e7c152251b18f5350fc" kind="enumvalue"><name>ac_stop</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a00be9ded8274d6f69b8312cbe3ea7448" kind="enumvalue"><name>ac_refresh</name></member>
     <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ad9cd88802233d830123471f272920d9c" kind="enumvalue"><name>ac_bookmarks</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ae344c7097a6e4dc3ba6176425a8d2467" kind="enumvalue"><name>brightness_down</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a7579840986300d170f41b29ad170e972" kind="enumvalue"><name>brightness_up</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a33cff0baff7e4c539ca0c51396ca9c23" kind="enumvalue"><name>displayswitch</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a87a81538dce4723615b226d225c9bebb" kind="enumvalue"><name>keyboard_illum_toggle</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a47014c5792f44cd089cadfc42d54bc44" kind="enumvalue"><name>keyboard_illum_down</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3b19f18e73c0a51ece64b7e67877a858" kind="enumvalue"><name>keyboard_illum_up</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa562c32c37bf0b775ddae04b93e2b6c3" kind="enumvalue"><name>eject</name></member>
-    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511ac9fab33e9458412c527c3fe8a13ee37d" kind="enumvalue"><name>sleep</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa2fdcdff2b934cfd35590b8700dbc413" kind="enumvalue"><name>softleft</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a2fbc3433eb8373fa804a9d0c8d81447d" kind="enumvalue"><name>softright</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a53b9e9679a8ea25880376080b76f98ad" kind="enumvalue"><name>call</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a01eaad892d7c128c8905fbf9a6bd4036" kind="enumvalue"><name>endcall</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a24582bb824d38b247407781c25ab4fbe" kind="enumvalue"><name>left_tab</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a3eb153d485171a3c8f3dd9e476d23cda" kind="enumvalue"><name>level5_shift</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a1d3410fb883e4928732e700fd8aefb92" kind="enumvalue"><name>multi_key_compose</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aa0db935173dbedc613d482f5be5f8b37" kind="enumvalue"><name>lmeta</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511abc6345f9704e8e8c0120fa4490f98045" kind="enumvalue"><name>rmeta</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511aef3a5e2a3755e4f692f4581507ea5a5d" kind="enumvalue"><name>lhyper</name></member>
+    <member refid="namespaceeu_1_1core_1a6fca7b841e42734cd5c01e04fc9e6511a33a360e7c19d3ed2103430897644bf56" kind="enumvalue"><name>rhyper</name></member>
     <member refid="namespaceeu_1_1core_1ac6ba3b45c0b06a3cb796609fb6090aee" kind="enum"><name>ViewportStyle</name></member>
     <member refid="namespaceeu_1_1core_1ac6ba3b45c0b06a3cb796609fb6090aeea7173167764af0807c3780c7db0a4ecd0" kind="enumvalue"><name>black_bars</name></member>
     <member refid="namespaceeu_1_1core_1ac6ba3b45c0b06a3cb796609fb6090aeead3e78e3d3b68cb0fbd9f66dcaef93cea" kind="enumvalue"><name>extended</name></member>
@@ -2251,12 +2282,14 @@
     <member refid="group__vertex-layout_1ga510273e803bc110171edbb624cd2e937" kind="typedef"><name>VertexTypes</name></member>
     <member refid="group__render_1gaa8a92d69f9c06e336ae26cc1aaedcb7b" kind="function"><name>create_vectors</name></member>
     <member refid="group__render_1gaa8ee1ba48f4c4af22e60847820f7f4e3" kind="function"><name>create_view_from_world_mat</name></member>
-    <member refid="group__render_1gaef4a76687cdbd5ce5b35e0856499e801" kind="function"><name>compile</name></member>
-    <member refid="group__render_1gaf4df8ea3c3d15d907f4cf9f014cab61a" kind="function"><name>compile</name></member>
+    <member refid="group__render_1ga43392049dd7b99f60429d63497ff6fae" kind="function"><name>compile_camera</name></member>
+    <member refid="group__render_1ga7cc39aaf7f6bd4334c25bedc02e85ea6" kind="function"><name>compile_camera</name></member>
     <member refid="group__render_1ga27194f2a64ec77e4e108aae63bf6da8c" kind="function"><name>screen_from_world</name></member>
     <member refid="namespaceeu_1_1core_1a00f62e2104ee55008b72c4975a9b44e7" kind="function"><name>to_string</name></member>
+    <member refid="namespaceeu_1_1core_1a9059a3a36aa685e2a142996e52bf71b8" kind="function"><name>from_mouse_to_unit_ray</name></member>
     <member refid="namespaceeu_1_1core_1af94c14f2ea5d459dc72b5e5f51eb66b6" kind="function"><name>get_intersection</name></member>
     <member refid="namespaceeu_1_1core_1ac74e5963b1d950c629b6d8600e7b1ed4" kind="function"><name>get_intersection</name></member>
+    <member refid="namespaceeu_1_1core_1afaa7e12e703618bce026e101bbb959b5" kind="function"><name>get_intersection</name></member>
     <member refid="namespaceeu_1_1core_1a4f9d9d19b866d718c4f83c0d467064a9" kind="function"><name>color_from_rgba</name></member>
     <member refid="group__geom-builder_1gace7a5ef0ddf784784e402eca80626dd8" kind="function"><name>extract_geom</name></member>
     <member refid="namespaceeu_1_1core_1ab5a041b170ca16c0ddda499e604b2f32" kind="function"><name>paste_image</name></member>
@@ -2342,16 +2375,28 @@
     <member refid="namespaceeu_1_1imgui_1aa7acc5fec08f927270f833aec9030bf3" kind="enum"><name>ProgressSize</name></member>
     <member refid="namespaceeu_1_1imgui_1aa7acc5fec08f927270f833aec9030bf3afea087517c26fadd409bd4b9dc642555" kind="enumvalue"><name>normal</name></member>
     <member refid="namespaceeu_1_1imgui_1aa7acc5fec08f927270f833aec9030bf3aeb5c1399a871211c7e7ed732d15e3a8b" kind="enumvalue"><name>small</name></member>
+    <member refid="namespaceeu_1_1imgui_1a38577da17398e4876eb6f4e5a5118356" kind="enum"><name>Corner</name></member>
+    <member refid="namespaceeu_1_1imgui_1a38577da17398e4876eb6f4e5a5118356a46d3836487c2110c695e52750c5d76e4" kind="enumvalue"><name>top_left</name></member>
+    <member refid="namespaceeu_1_1imgui_1a38577da17398e4876eb6f4e5a5118356af12ea736b05cb6002f1ebf1b8c052676" kind="enumvalue"><name>top_right</name></member>
+    <member refid="namespaceeu_1_1imgui_1a38577da17398e4876eb6f4e5a5118356a369408ec984d94fb270ae125c6de1a5b" kind="enumvalue"><name>bottom_left</name></member>
+    <member refid="namespaceeu_1_1imgui_1a38577da17398e4876eb6f4e5a5118356ab88b8c9790136e01b8dfce869959cea3" kind="enumvalue"><name>bottom_right</name></member>
+    <member refid="namespaceeu_1_1imgui_1a38577da17398e4876eb6f4e5a5118356aadb115059e28d960fa8badfac5516667" kind="enumvalue"><name>center</name></member>
     <member refid="namespaceeu_1_1imgui_1a3fcd3b4f33593d5e59a2c78a1cbcc0ab" kind="function"><name>calculate_app_scale</name></member>
     <member refid="namespaceeu_1_1imgui_1a427d1b1c25576910f8c887de7fa30e83" kind="function"><name>rescale_window</name></member>
     <member refid="namespaceeu_1_1imgui_1a533ffd5037b3df19cf5cd73ae07ce210" kind="function"><name>setup_scale</name></member>
     <member refid="namespaceeu_1_1imgui_1acf8a4e642b869547f693d356fd41dac5" kind="function"><name>setup_colors</name></member>
     <member refid="namespaceeu_1_1imgui_1aed434ce1a8e6ff988c484e07ea268ad9" kind="function"><name>button</name></member>
     <member refid="namespaceeu_1_1imgui_1acf2b74165e5994a44d51640ebaad5b78" kind="function"><name>centered_button</name></member>
+    <member refid="namespaceeu_1_1imgui_1abc329a2589a6859430f5e03cf1f052b4" kind="function"><name>toggle</name></member>
+    <member refid="namespaceeu_1_1imgui_1a80680a25e56fdb563a9f01ad0d75f84e" kind="function"><name>toggle</name></member>
     <member refid="namespaceeu_1_1imgui_1a2055a379b690b5d98ec2e0196f4cf455" kind="function"><name>header</name></member>
     <member refid="namespaceeu_1_1imgui_1a110f850b014b891f6c299d59460e3d34" kind="function"><name>begin_disabled</name></member>
     <member refid="namespaceeu_1_1imgui_1aeb59e0910765c5828147565d66ee3e76" kind="function"><name>end_disabled</name></member>
     <member refid="namespaceeu_1_1imgui_1adcdd3a2a67ade50def4586600cbb2dcc" kind="function"><name>progress</name></member>
+    <member refid="namespaceeu_1_1imgui_1ae402dd52f34352b6118bbe38a3f91bff" kind="function"><name>begin_fixed_overlay</name></member>
+    <member refid="namespaceeu_1_1imgui_1ad94593d300c526e2b6b3246acf5d8bc7" kind="function"><name>imgui_angle_slider</name></member>
+    <member refid="namespaceeu_1_1imgui_1a6f6265681f5d801677ea6512d9378a01" kind="function"><name>imgui_angle_slider</name></member>
+    <member refid="namespaceeu_1_1imgui_1a47babe4cce83c4be243947c06d9f4aae" kind="function"><name>imgui_combo</name></member>
   </compound>
   <compound refid="namespaceeu_1_1io" kind="namespace"><name>eu::io</name>
     <member refid="namespaceeu_1_1io_1af1eaadaf42c3183baed23e8545e34ed6" kind="function"><name>string_from_file</name></member>
@@ -2617,6 +2662,8 @@
   <compound refid="loadedfont_8h" kind="file"><name>loadedfont.h</name>
   </compound>
   <compound refid="mousebehaviour_8h" kind="file"><name>mousebehaviour.h</name>
+  </compound>
+  <compound refid="plane_8h" kind="file"><name>plane.h</name>
   </compound>
   <compound refid="scurve_8h" kind="file"><name>scurve.h</name>
   </compound>
@@ -2963,8 +3010,8 @@
     <member refid="group__render_1ga09d681306d395fb2cf599d47d8921788" kind="variable"><name>default_light_curve</name></member>
     <member refid="group__render_1gaa8a92d69f9c06e336ae26cc1aaedcb7b" kind="function"><name>create_vectors</name></member>
     <member refid="group__render_1gaa8ee1ba48f4c4af22e60847820f7f4e3" kind="function"><name>create_view_from_world_mat</name></member>
-    <member refid="group__render_1gaef4a76687cdbd5ce5b35e0856499e801" kind="function"><name>compile</name></member>
-    <member refid="group__render_1gaf4df8ea3c3d15d907f4cf9f014cab61a" kind="function"><name>compile</name></member>
+    <member refid="group__render_1ga43392049dd7b99f60429d63497ff6fae" kind="function"><name>compile_camera</name></member>
+    <member refid="group__render_1ga7cc39aaf7f6bd4334c25bedc02e85ea6" kind="function"><name>compile_camera</name></member>
     <member refid="group__render_1ga27194f2a64ec77e4e108aae63bf6da8c" kind="function"><name>screen_from_world</name></member>
     <member refid="group__render_1gace91e1fc1410ed34729843441b95da78" kind="function"><name>draw_frustum</name></member>
     <member refid="group__render_1ga750fd17d78e17bcaf8571acac0fc519b" kind="function"><name>vec_from_lin</name></member>

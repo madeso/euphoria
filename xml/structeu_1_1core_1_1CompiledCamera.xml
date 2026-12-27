@@ -17,7 +17,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="46" column="4" bodyfile="libs/core/src/eu/core/camera.h" bodystart="46" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/camera.h" line="48" column="4" bodyfile="libs/core/src/eu/core/camera.h" bodystart="48" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1core_1_1CompiledCamera_1aaf375086da4ea79343ae7e54f1cc294e" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1m4" kindref="compound">m4</ref></type>
@@ -32,7 +32,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="49" column="4" bodyfile="libs/core/src/eu/core/camera.h" bodystart="49" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/camera.h" line="51" column="4" bodyfile="libs/core/src/eu/core/camera.h" bodystart="51" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1core_1_1CompiledCamera_1a1c3b868304942f7cbc3497f7b9daf8f0" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1m4" kindref="compound">m4</ref></type>
@@ -46,7 +46,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="51" column="8" bodyfile="libs/core/src/eu/core/camera.h" bodystart="51" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/camera.h" line="53" column="8" bodyfile="libs/core/src/eu/core/camera.h" bodystart="53" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1core_1_1CompiledCamera_1aad29a7512d10c47317a6b14258acab3e" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1m4" kindref="compound">m4</ref></type>
@@ -60,7 +60,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="52" column="8" bodyfile="libs/core/src/eu/core/camera.h" bodystart="52" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/camera.h" line="54" column="8" bodyfile="libs/core/src/eu/core/camera.h" bodystart="54" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1core_1_1CompiledCamera_1ae2362c0a1e4b8ec9ea99511334a26831" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1v3" kindref="compound">v3</ref></type>
@@ -74,7 +74,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="54" column="4" bodyfile="libs/core/src/eu/core/camera.h" bodystart="54" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/camera.h" line="56" column="4" bodyfile="libs/core/src/eu/core/camera.h" bodystart="56" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structeu_1_1core_1_1CompiledCamera_1a690a8a87d9b003b9f01e6c39c399e3ff" prot="public" static="no" mutable="no">
         <type><ref refid="structeu_1_1n3" kindref="compound">n3</ref></type>
@@ -88,7 +88,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="libs/core/src/eu/core/camera.h" line="55" column="4" bodyfile="libs/core/src/eu/core/camera.h" bodystart="55" bodyend="-1"/>
+        <location file="libs/core/src/eu/core/camera.h" line="57" column="4" bodyfile="libs/core/src/eu/core/camera.h" bodystart="57" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -131,7 +131,7 @@
         <link refid="structeu_1_1v3"/>
       </node>
     </collaborationgraph>
-    <location file="libs/core/src/eu/core/camera.h" line="43" column="1" bodyfile="libs/core/src/eu/core/camera.h" bodystart="44" bodyend="56"/>
+    <location file="libs/core/src/eu/core/camera.h" line="45" column="1" bodyfile="libs/core/src/eu/core/camera.h" bodystart="46" bodyend="58"/>
     <listofallmembers>
       <member refid="structeu_1_1core_1_1CompiledCamera_1a0b54fbc8dbe22f6ce39c541d01f93c49" prot="public" virt="non-virtual"><scope>eu::core::CompiledCamera</scope><name>clip_from_view</name></member>
       <member refid="structeu_1_1core_1_1CompiledCamera_1a1c3b868304942f7cbc3497f7b9daf8f0" prot="public" virt="non-virtual"><scope>eu::core::CompiledCamera</scope><name>clip_from_world</name></member>

@@ -459,6 +459,24 @@
         </inbodydescription>
         <location file="libs/base/src/eu/base/cint.h" line="31" column="15" bodyfile="libs/base/src/eu/base/cint.h" bodystart="31" bodyend="34"/>
       </memberdef>
+      <memberdef kind="function" id="namespaceeu_1abc2b6e5fe5206485d1515de16191bcbb" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float eu::float_from_sizet</definition>
+        <argsstring>(std::size_t i)</argsstring>
+        <name>float_from_sizet</name>
+        <qualifiedname>eu::float_from_sizet</qualifiedname>
+        <param>
+          <type>std::size_t</type>
+          <declname>i</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libs/base/src/eu/base/cint.h" line="36" column="17" bodyfile="libs/base/src/eu/base/cint.h" bodystart="36" bodyend="39"/>
+      </memberdef>
       <memberdef kind="function" id="namespaceeu_1ae9f14fa6a157c82b0b3093bab0b826d8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>float</type>
         <definition>float eu::linear_from_srgb</definition>
