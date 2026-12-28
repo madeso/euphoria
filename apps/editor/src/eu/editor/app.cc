@@ -103,8 +103,9 @@ App::App()
 
     pending_files.extensions = std::vector<std::string>
     {
-        ".obj",
-        ".fbx"
+        ".glb"
+        // ".obj",
+        // ".fbx"
     };
 }
 
@@ -285,7 +286,7 @@ AppState App::create()
 
     add_library("world");
     add_library("FBX");
-    // add_library("Models");
+    add_library("Models");
 
     LOG_INFO("Editor started");
     return AppState::continue_running;

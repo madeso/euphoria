@@ -42,6 +42,7 @@ namespace eu::editor
     )
     {
         auto listed_files = internal::list_files(directory);
+        LOG_INFO("Found {} files in {}", listed_files.size(), directory);
         for(const auto& relative_file: listed_files)
         {
             if(relative_file.is_regular_file() == false) { continue; }
