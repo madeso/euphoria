@@ -156,25 +156,7 @@ namespace eu::editor::guizmo
 
         if (was_modified)
         {
-            float matrix_position[3];
-            float matrix_rotation[3];
-            float matrix_scale[3];
-
-            ImGuizmo::DecomposeMatrixToComponents
-            (
-                model_to_modify.get_column_major_data_ptr(),
-                matrix_position, matrix_rotation, matrix_scale
-            );
-
-            *new_rotation = Q::From
-            (
-                Ypr
-                {
-                    .yaw=An::from_degrees(matrix_rotation[2]),
-                    .pitch=An::from_degrees(matrix_rotation[1]),
-                    .roll=An::from_degrees(matrix_rotation[0])
-                }
-            );
+            *new_rotation = transform_from_matrix(model_to_modify).rotation;
         }
 
         return was_modified;

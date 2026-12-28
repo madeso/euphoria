@@ -410,14 +410,15 @@ namespace eu::editor
 
             if (has_been_rotated)
             {
-                const auto change = Q::From_To(original_rotation, rotation);
+                const auto change = Q::From_To(original_rotation, rotation).get_normalized();
+                const auto delta =
+                    matrix_from_transform(Transform{ .position = position, .rotation = change, .scale = {1, 1, 1} })
+                    * m4::From_Translation(-position);
 
                 for (auto selection : selections)
                 {
                     auto act = meshes[selection]->actor;
-                    auto trans = transform_from_matrix(act->transform);
-                    trans.rotation = (trans.rotation * change).get_normalized();
-                    act->transform = matrix_from_transform(trans);
+                    act->transform = delta * act->transform;
                 }
             }
         }
