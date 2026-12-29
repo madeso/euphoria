@@ -1339,6 +1339,30 @@ App::on_lister_window()
 void
 App::on_environment_window()
 {
+    if (const auto prop = eu::imgui::PropTable::Begin())
+    {
+        prop.color("Ambient color", &world->lights.ambient_color);
+        prop.drag("Ambient strength", &world->lights.ambient_strength);
+
+        auto& lights = world->lights.directional_lights;
+        bool has_lights = lights.size() == 1;
+        const auto changed = prop.check("Directional light", &has_lights);
+        if (changed)
+        {
+            lights.clear();
+            if (has_lights)
+            {
+                render::DirectionalLight l;
+                lights.emplace_back(l);
+            }
+        }
+        if (has_lights)
+        {
+            prop.drag("Diffuse", &lights[0].diffuse_strength);
+            prop.drag("Specular", &lights[0].specular_strength);
+            prop.drag("Rotation", &lights[0].rotation);
+        }
+    }
 #if 0
     world->lights.
     ImGui::Combo
